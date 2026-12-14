@@ -6,17 +6,20 @@ The Hong Kong University of Science and Technology (HKUST)<br>
 
 [中文说明](README.zh.md) · [Proof outline](PROOF.md) · [中文证明与实验](20261214_TuranDense.md) · [Verification logs](checks/)
 
-How much does selecting an induced subgraph add to a seven-vertex certificate? We exhibit a fixed set of flag matrices where three selection rules strictly improve on **every** choice of signed weights on pointed five-vertex types. A separate run with different matrices gives a slightly smaller numerical bound even with all three rules switched off.
+## Revised bound and fixed-matrix separation
 
-For the ordinary edge Turán density of the tetrahedron, our smaller candidate upper bound is
+Our [affine certificate and proof](affine/README.md) for ordinary tetrahedron density give the computer-assisted candidate bound
 
 $$
-\pi(K_4^{(3)}) \le \frac{2229843611709}{3997662901304} \approx 0.5577868036301025.
+\pi(K_4^{(3)}) \le \frac{301237472486587007}{540371501481299682}
+\approx 0.5574636553941432.
 $$
 
-The verification uses integer arithmetic and a mathematical reduction described in the proof notes. Lean covers selected lemmas. The conjectured value is $5/9$. Lower upper bounds have already been reported.
+We retain [Brian Daley's Step 3](https://github.com/brian-egra/turan-tetrahedron-0557467) Gram factors, keep a common unknown density in the variational terms, refit signed weights and add 16 induced-subgraph cuts. A 28-row witness shows a strict improvement over arbitrary five-point stationarity weights on this fixed background. The unfiltered optimum threshold for this row test lies between 0.557463710 and 0.557463716. The conjecture remains open. The result awaits independent review.
 
-## Two experiments
+Run **OMP_NUM_THREADS=16 ./affine/run.sh** and **lean affine/Affine.lean** for this update. See [instructions and attribution](affine/README.md) and [replay log](affine/replay.log). Lean checks selected algebraic lemmas.
+
+## Earlier experiments on the Jeong et al. model
 
 | Certificate | What varies | Result |
 |---|---|---|
@@ -29,19 +32,20 @@ The obstruction uses 64 extension rows whose positive integer multiplicities can
 
 ## Context as of 14 December 2026
 
-The smaller certificate improves on the [Jeong–Park–Im–Lee–Yang v2 baseline](https://arxiv.org/pdf/2609.27495v2) by about $2.17305\times10^{-6}$. Our verification has a different scope. Their [Lean project](https://github.com/taeyool/tetrahedron-turan) proves the actual Turán-density inequality.
+The smaller of the two earlier certificates improves on the [Jeong–Park–Im–Lee–Yang v2 baseline](https://arxiv.org/pdf/2609.27495v2) by about $2.17305\times10^{-6}$. Our verification has a different scope. Their [Lean project](https://github.com/taeyool/tetrahedron-turan) proves the actual Turán-density inequality.
 
 | Source | Reported upper bound (approx.) | Evidence in the source |
 |---|---:|---|
 | [Jeong et al., v2](https://github.com/taeyool/tetrahedron-turan) | 0.557788976679 | End-to-end Lean proof |
-| This repository | 0.557786803630 | Integer scans and selected Lean lemmas |
+| Earlier experiments here | 0.557786803630 | Integer scans and selected Lean lemmas |
 | [Hashimoto](https://github.com/ramuza0113-sketch/tetrahedron-turan-lean4/tree/b9599a38c62e0f333ab3509899ddd27a6058dc8a) | 0.557734819949 | Integer verifier and Lean lemmas |
 | [Lidický and Volec, Table 2 and §4.4](https://arxiv.org/pdf/2610.33850#page=4) | 0.557522 | The paper describes interval verification |
 | [Daley](https://github.com/brian-egra/turan-tetrahedron-0557467/tree/55621b5a6453d3f10259356152d9dcf6bf6cc77c) | 0.557466816168 | [Rational certificate summary](https://github.com/brian-egra/turan-tetrahedron-0557467/blob/55621b5a6453d3f10259356152d9dcf6bf6cc77c/verifier/step3_exact_cert.json), integer verifiers and Lean lemmas |
+| [This update](affine/README.md) | 0.557463655394 | Integer scans, full permutation cross-checks and partial Lean lemmas |
 
-We have re-run the checks for our two certificates. We have not independently audited the other results. Lidický and Volec also list 0.55733 from Fujisawa, Kiem, Pokutta and Spiegel as a [private communication, reference 30](https://arxiv.org/pdf/2610.33850#page=15). This selection of sources establishes no priority claim.
+We replayed Daley's original verifier and our certificates. Other entries follow their sources. Lidický and Volec also list 0.55733 from Fujisawa, Kiem, Pokutta and Spiegel as a [private communication, reference 30](https://arxiv.org/pdf/2610.33850#page=15). This selection of sources establishes no priority claim.
 
-## Reproduce
+## Reproduce the earlier experiments
 
 Use little-endian Linux with Python 3.12, a C++17 compiler available as both `g++` and `c++`, GNU coreutils and Lean 4.19.0. Allow at least 1 GiB of temporary disk per scan. Keep Python assertions enabled.
 
@@ -58,7 +62,7 @@ Each scan covers 477,965 labeled six-vertex systems with 964 representatives, th
 
 The two scans took 72.316 s and 71.794 s when run concurrently with 32 threads each on x86-64 Linux, g++ 13.3.0, Python 3.12.3, NumPy 1.26.4 and SciPy 1.12.0. The [Lean log](checks/lean.log) records per-file times. The script runs the checks sequentially.
 
-## What is checked
+## What the earlier checks cover
 
 * [verify.py](verify.py) instruments the upstream C++ verifier in a temporary directory. Two implementations compare raw maxima using some common inputs. The first supplies all row numerators for the corrected scans. Cross multiplication compares fractions exactly. [barrier.py](barrier.py) reconstructs the obstruction from the 64 masks.
 * [Dense.lean](Dense.lean) handles pullbacks, restriction and auxiliary finite inequalities. [Aggregate.lean](Aggregate.lean) formalizes the summation step. [BarrierNumbers.lean](BarrierNumbers.lean) checks expanded integer identities. The graph-to-coefficient translation, full enumeration, connection to the expanded identities and real extremal argument remain outside Lean.

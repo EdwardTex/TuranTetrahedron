@@ -1,0 +1,4 @@
+'Affine.recenter' depends on axioms: [propext, Quot.sound]
+'Affine.interpolate' depends on axioms: [propext, Quot.sound]
+'Affine.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine.comparisons' does not depend on any axioms

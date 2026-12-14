@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this repository and the upstream work by Jeong, Park, Im, Lee and Yang."
+message: "Please cite this repository and the upstream work by Brian Daley and by Jeong, Park, Im, Lee and Yang."
 title: "Seven-vertex certificates for Turán's tetrahedron problem"
 authors:
   - family-names: Tian

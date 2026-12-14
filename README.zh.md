@@ -6,15 +6,20 @@
 
 [English](README.md) · [中文证明与实验](20261214_TuranDense.md) · [英文证明提纲](PROOF.md) · [核验日志](checks/)
 
-我们研究普通三均匀超图的四面体 Turán 密度。两份证书中，较小的候选上界是
+## 最新上界及固定矩阵下的分离
+
+[新证书及完整中文证明](affine/README.zh.md) 给出的计算辅助候选上界为
 
 $$
-\pi(K_4^{(3)})\le \frac{2229843611709}{3997662901304}\approx 0.5577868036301025.
+\pi(K_4^{(3)})\le \frac{301237472486587007}{540371501481299682}
+\approx 0.5574636553941432.
 $$
 
-它比 [Jeong 等人第二版论文](https://arxiv.org/pdf/2609.27495v2) 的数值低约 $2.17305\times10^{-6}$。已有其他工作报告了更小的上界。这里的 Lean 证明只覆盖部分环节，四面体猜想的目标值 $5/9$ 仍未达到。
+保留 [Brian Daley 第三步](https://github.com/brian-egra/turan-tetrahedron-0557467) 的全部 Gram 因子，二阶项和五点驻定项使用同一未知密度，重调权重并加入 16 个稠密子图筛选。28 行见证及对照证书将相同矩阵下无筛选逐行方法的最优阈值限定在 $[0.557463710,0.557463716]$。四面体猜想尚未解决，结果待外部复核。
 
-## 固定背景下的严格分离
+新证书运行 **OMP_NUM_THREADS=16 ./affine/run.sh** 和 **lean affine/Affine.lean**。见[核验记录](affine/replay.log)及[方法来源](affine/README.zh.md)。Lean 覆盖部分代数引理。
+
+## 早期基于 Jeong 等模型的实验
 
 将七点证书中的旗矩阵、全局驻定乘子和归一化固定为 [candidate.json](candidate.json) 的取值。若只调整带根五点类型上的 90 个实数权重，并要求每行分母为正，逐行最大值必然严格大于 $0.557787487$。[64 行见证](barrier.json) 的正整数重数恰好消去全部 90 列，同时保留严格正的加权余量。
 
@@ -29,19 +34,20 @@ $$
 
 ## 公开结果的比较
 
-以下记录截至 2026 年 12 月 14 日查到的部分来源。我们复跑了本仓库的两份证书，其他工作按原文或作者的公开仓库列出，未逐项独立验证。
+以下记录截至 2026 年 12 月 14 日查到的部分来源。我们复跑了本仓库的证书以及 Daley 的原始验证器，其他工作按原文或作者的公开仓库列出，未逐项独立验证。
 
 |来源|报告的上界约值|证据范围|
 |---|---:|---|
 |[Jeong 等](https://github.com/taeyool/tetrahedron-turan)|0.557788976679|完整 Turán 密度定理的 Lean 证明|
-|本仓库|0.557786803630|全量整数检查和局部 Lean 证明|
+|本仓库早期结果|0.557786803630|全量整数检查和局部 Lean 证明|
 |[Hashimoto](https://github.com/ramuza0113-sketch/tetrahedron-turan-lean4/tree/b9599a38c62e0f333ab3509899ddd27a6058dc8a)|0.557734819949|整数检查和 Lean 引理|
 |[Lidický 和 Volec，表 2 与第 4.4 节](https://arxiv.org/pdf/2610.33850#page=4)|0.557522|论文说明使用区间算术核验|
 |[Daley](https://github.com/brian-egra/turan-tetrahedron-0557467/tree/55621b5a6453d3f10259356152d9dcf6bf6cc77c)|0.557466816168|[有理数证书记录](https://github.com/brian-egra/turan-tetrahedron-0557467/blob/55621b5a6453d3f10259356152d9dcf6bf6cc77c/verifier/step3_exact_cert.json)、整数检查和 Lean 引理|
+|[本次更新](affine/README.zh.md)|0.557463655394|整数检查、全部排列交叉复核和局部 Lean 证明|
 
 Lidický 和 Volec 另在[文献 30](https://arxiv.org/pdf/2610.33850#page=15) 标明，表中 0.55733 来自 Fujisawa、Kiem、Pokutta 和 Spiegel 的私人通信。这里单列其证据来源。我们不主张世界纪录或方法首创。
 
-## 复现
+## 早期实验复现
 
 使用小端 Linux、Python 3.12、C++17 编译器（可通过 `c++` 和 `g++` 调用）、GNU coreutils、Lean 4.19.0。每次扫描预留至少 1 GiB 临时磁盘空间。保持 Python 断言开启。
 

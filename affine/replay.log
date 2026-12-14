@@ -1,0 +1,22 @@
+Upstream Brian Daley 55621b5a6453d3f10259356152d9dcf6bf6cc77c
+OpenMP threads 104
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Python 3.12.3 NumPy 1.26.4
+endpoint 557463656 base scan and full permutation audit passed
+[1.65656s] AUDIT A2 PASSED: 31,588,352 extensions -> 0 missing, 0 unhit; 500/500 full S_7 orbit uniqueness PASSED!
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+endpoint 1000000000 base scan and full permutation audit passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+barrier rows 28 nonzero-support types 28 mean surplus at threshold 5.329674475244078e-09
+filters 16 direct-mask and catalog counts agree on all rows
+q 557463656 minimum slack 654773373821047680 / 1008000000000000000000000000 row 1295528 mask 34326196288
+q 1000000000 minimum slack 266522465520331608000000000 / 1008000000000000000000000000 row 150 mask 688160833
+exact upper bound 301237472486587007/540371501481299682 decimal 0.5574636553941432 witness 764106
+endpoint 557463716 base scan and full permutation audit passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+control q 557463716 minimum slack 164828352667679040 / 1008000000000000000000000000
+endpoint 1000000000 base scan and full permutation audit passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+control q 1000000000 minimum slack 266483471931794712000000000 / 1008000000000000000000000000
+PASS 1295600 models at both endpoints, seconds 66.78
+Total wall seconds 86
