@@ -1,0 +1,24 @@
+Dense.lean
+'Dense.pullback' does not depend on any axioms
+'Dense.filter' depends on axioms: [propext, Quot.sound]
+'Dense.twoSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dense.obstruction' depends on axioms: [propext, Quot.sound]
+'Dense.positiveRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m0.823s
+user	0m1.009s
+sys	0m0.065s
+Aggregate.lean
+'WeightedStationarity.upper' depends on axioms: [propext, Quot.sound]
+'WeightedStationarity.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m0.379s
+user	0m0.365s
+sys	0m0.071s
+BarrierNumbers.lean
+'BarrierNumbers.surplus' does not depend on any axioms
+'BarrierNumbers.separated' does not depend on any axioms
+
+real	0m3.436s
+user	0m3.836s
+sys	0m0.103s

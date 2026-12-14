@@ -1,0 +1,11 @@
+sha256 9ec16878f7a895ae1a21e219f45b50a932dcd9510f8e8fc5954335870e4144a7
+six vertices: covered 477965 labeled tetrahedron-free graphs by 964 representatives
+nonnegative multipliers over 10^12 [0 0 0]
+raw 13051375 max 180420948762300000 / 322560000000000000 = 0.559341 mask 33554400
+raw coefficient maximum (both scans) 180420948762300000 / 322560000000000000
+same certificate without filters 2229843611709/3997662901304 0.5577868036301025 witness (0, 179814588848213760, 0, -61348840770)
+counts at unfiltered maximum [[0, 0], [0, 0], [0, 0]]
+rows 13051375 tight rows 1 witness g,N,A,B (0, 179814588848213760, 0, -61348840770)
+bound 2229843611709/3997662901304 decimal 0.5577868036301025 improvement 8.625792666209997e-07
+elapsed seconds 71.794
+PASS
