@@ -83,6 +83,6 @@ cd generalized-fdf
 ./verify.sh --cache
 ```
 
-The first run needs network access to fetch dependencies and the relevant Mathlib cache. With dependencies in place, run `./verify.sh`. It builds the library and invokes `lake env lean Audit.lean`. The audit checks the transitive axiom dependencies of all safe declarations in the imported project modules. It fails on anything outside `propext`, `Classical.choice`, and `Quot.sound`. It also prints the open proposition and the axiom lists of selected results. The separate [ordinary-density certificate](../fusion/README.md) has its own verification procedure.
+The first run needs network access to fetch dependencies and the relevant Mathlib cache. With dependencies in place, run `./verify.sh`. It builds the library and invokes `lake env lean Audit.lean`. The audit checks the transitive axiom dependencies of all safe declarations in the imported project modules. It fails on anything outside `propext`, `Classical.choice`, and `Quot.sound`. It regenerates all three home-page SVGs from the [checked examples](GeneralizedFDF/Illustrations.lean) with [Render.lean](Render.lean) and compares them byte for byte. It also prints the open proposition and the axiom lists of selected results. The separate [ordinary-density certificate](../fusion/README.md) has its own verification procedure.
 
-[Verification log](verify.log) · A clean rebuild of this project with the pinned dependencies already cached took 99.252 seconds on Linux x86-64, including the audit of 313 safe declarations on 15 December 2026.
+[Verification log](verify.log) · A clean rebuild of this project with the pinned dependencies already cached took 102.646 seconds on Linux x86-64, including the audit of 345 safe declarations on 15 December 2026.

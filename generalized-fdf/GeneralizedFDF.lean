@@ -1,3 +1,4 @@
+import GeneralizedFDF.Illustrations
 import GeneralizedFDF.Compensation
 import GeneralizedFDF.Model
 import GeneralizedFDF.Multipartite

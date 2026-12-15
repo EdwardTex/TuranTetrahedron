@@ -6,7 +6,60 @@ The Hong Kong University of Science and Technology (HKUST)<br>
 
 [中文说明](README.zh.md) · [Ordinary density certificate](fusion/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
 
-Turán's conjecture asks whether the maximum asymptotic edge density of a tetrahedron-free 3-uniform hypergraph is $5/9$. We study two questions with different sets of admissible objects.
+## Four points, three questions
+
+Write A, B, C and D on a sheet of paper. Circle any three letters to pick a **face**. Order does not matter, so ABC and CBA are the same face. Four points give four possible faces. Together they form a **tetrahedron**, a triangular pyramid.
+
+All three pictures keep the same three faces. See if you can explain why ACD is missing each time. The left panel shows the four points. The right panel checks the faces one by one. **Green ✓ means kept. Orange × means left out.**
+
+### 1. Turán’s tetrahedron conjecture · Pick the faces yourself
+
+![The three faces ABC, ABD and BCD meet at B. The back face ACD is missing.](generalized-fdf/figures/turan.svg)
+
+Imagine B as the tip of a pyramid pointing toward you. Once you pick ABC, ABD and BCD, adding the back face ACD would close the pyramid. You can keep at most three faces here.
+
+**What do we want to prove?** Take a large set of points. **Every four points must be missing at least one face.** What fraction of all triples can we keep as the number of points grows?
+
+The conjectured limit is $5/9$, about **55.6%**. Why did we get $3/4$ above? With four points there is just one group to check. With many points each face belongs to many groups of four, and all of them must pass the test at once.
+
+### 2. The Fon-der-Flaass (FDF) conjecture · Let arrows pick the faces
+
+Between any two points draw one arrow or leave the pair blank. The original problem forbids a cycle of four arrows with both diagonals blank. To compare it with the first question, we count the faces we keep.
+
+**Look at just three points at a time.** Every point must touch an arrow, and no point may send arrows to both of the others. Keep the face exactly when it passes both tests.
+
+![ABC and BCD form directed triangles. In ABD both arrows point to B. In ACD both arrows start at C.](generalized-fdf/figures/fdf.svg)
+
+- ABC and BCD each form a loop of three arrows. Keep both.
+- In ABD, A and D both point to B. Two arrows may end at the same point, so keep ABD.
+- In ACD, C points to both A and D. The second test rules it out automatically.
+
+**What do we want to prove?** In the limit the arrows keep at most $5/9$ of all triples. The original convention counts the faces left out, so the same target is at least $4/9$. [Bettens’s preprint](https://doi.org/10.5281/zenodo.24508905) reports a proof of the original problem.
+
+**Where does $5/9$ come from?** Divide the points equally into red, blue and yellow groups. Leave pairs within each group blank. Draw all arrows between groups in the direction red → blue → yellow → red. Three independent color draws give 27 equally likely sequences.
+
+|Which sequences pass?|How many?|
+|---|---:|
+|One of each color, forming a three-arrow loop|$3\times2\times1=6$|
+|Two of one color and one of the color it points to, such as red, red, blue|$3\times3=9$|
+
+That gives $(6+9)/27=5/9$. As the groups grow, the fraction for three **distinct** points approaches the same number. This shows how to approach the target in the first question. We still need to rule out every way of picking faces that might beat it in the limit.
+
+### 3. The generalized FDF conjecture · Allow four-cycles and remove faces
+
+![A directed square goes from A to B to C to D and back to A. All four triples pass the arrow tests. We remove ACD by choice.](generalized-fdf/figures/generalized.svg)
+
+Now allow the square on the left. Look at ACD again. This time it is **C → D → A**, so it passes both tests. All four faces qualify, giving a whole tetrahedron! We choose to remove ACD. On a larger graph we must leave at least one face out of every group of four.
+
+**What do we want to prove?** If we allow these cycles and choose any subset of the qualifying faces that avoids tetrahedra, is the fraction we keep still at most $5/9$?
+
+This repository studies the **weighted version**. Think of each letter as a bag of points. A larger bag is more likely to be drawn. Draw a bag three times independently. Repeated draws of a bag stand for different points inside it, with no arrows between them. Every four draws must still miss a face, even when bags repeat. With four equally likely bags in the picture, 36 of the 64 ordered draws qualify. Removing the six orders of ACD leaves 30. The fraction $30/64$ uses a different sample space from $3/4$ on four distinct letters.
+
+[Lean checks for the examples](generalized-fdf/GeneralizedFDF/Illustrations.lean) · [Drawings from the same data](generalized-fdf/Render.lean) · [Cases proved so far](generalized-fdf/README.md)
+
+**How do the questions fit together?** Original FDF fixes the rule for keeping faces. Generalized FDF allows directed squares and deletions. Turán allows any choice of faces, with no arrows required. A bound for the arrow games still leaves the choices that arrows cannot describe.
+
+## Research status
 
 | Problem | Result in this repository | Verification |
 |---|---|---|

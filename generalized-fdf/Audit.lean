@@ -42,4 +42,9 @@ run_cmd do
 #print axioms GeneralizedFDF.Model.zero_gap_bound
 #print axioms GeneralizedFDF.Model.counterexample_constraints
 #print axioms GeneralizedFDF.separation
+#print axioms GeneralizedFDF.Pictures.first
+#print axioms GeneralizedFDF.Pictures.second
+#print axioms GeneralizedFDF.Pictures.third
+#print axioms GeneralizedFDF.Pictures.samples
+#print axioms GeneralizedFDF.Pictures.fractions
 #print GeneralizedFDF.Conjecture

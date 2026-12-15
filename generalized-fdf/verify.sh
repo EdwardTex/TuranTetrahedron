@@ -13,4 +13,11 @@ esac
 lake env lean --version
 lake build GeneralizedFDF
 lake env lean Audit.lean
+out=$(mktemp -d)
+trap 'rm -rf -- "$out"' EXIT
+lake env lean --run Render.lean "$out"
+for fig in turan fdf generalized; do
+  cmp "figures/$fig.svg" "$out/$fig.svg"
+done
+echo "All three home-page diagrams match the verified tables"
 echo 'Generalized FDF checks passed'

@@ -1,0 +1,43 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='264' viewBox='0 0 1080 264'>
+<title>Generalized FDF</title>
+<rect width='1080' height='264' rx='20' fill='#f1f6fa'/>
+<path d='M20 0 H302 V264 H20 Q0 264 0 244 V20 Q0 0 20 0' fill='#102c46'/>
+<g font-family='DejaVu Sans,Arial,sans-serif' font-weight='bold'>
+<path d='M68,49 L199,49' stroke='#86edda' stroke-width='4'/><polygon points='213,49 196,41 196,57' fill='#86edda'/>
+<path d='M234,49 L234,180' stroke='#86edda' stroke-width='4'/><polygon points='234,194 242,177 226,177' fill='#86edda'/>
+<path d='M234,215 L103,215' stroke='#86edda' stroke-width='4'/><polygon points='89,215 106,223 106,207' fill='#86edda'/>
+<path d='M68,215 L68,84' stroke='#86edda' stroke-width='4'/><polygon points='68,70 60,87 76,87' fill='#86edda'/>
+<circle cx='68' cy='49' r='18' fill='#f8fbff'/><text x='68' y='56' text-anchor='middle' fill='#102c46' font-size='20'>A</text>
+<circle cx='234' cy='49' r='18' fill='#f8fbff'/><text x='234' y='56' text-anchor='middle' fill='#102c46' font-size='20'>B</text>
+<circle cx='234' cy='215' r='18' fill='#f8fbff'/><text x='234' y='222' text-anchor='middle' fill='#102c46' font-size='20'>C</text>
+<circle cx='68' cy='215' r='18' fill='#f8fbff'/><text x='68' y='222' text-anchor='middle' fill='#102c46' font-size='20'>D</text>
+<polygon points='405,42 346,149 464,149' fill='#d1f3eb'  stroke-width='3'/>
+<path d='M405,42 L363,119' stroke='#087368' stroke-width='4'/><polygon points='357,131 372,120 358,113' fill='#087368'/>
+<path d='M346,149 L429,149' stroke='#087368' stroke-width='4'/><polygon points='443,149 426,141 426,157' fill='#087368'/>
+<circle cx='405' cy='42' r='18' fill='#153450'/><text x='405' y='49' text-anchor='middle' fill='#ffffff' font-size='20'>A</text>
+<circle cx='346' cy='149' r='18' fill='#153450'/><text x='346' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>B</text>
+<circle cx='464' cy='149' r='18' fill='#153450'/><text x='464' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>C</text>
+<g transform='translate(361 215)'><circle r='15' fill='#087368'/><path d='M-7,0 L-2,5 L8,-6' stroke='white' fill='none' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></g><text x='425' y='224' text-anchor='middle' fill='#087368' font-size='25'>ABC</text>
+<polygon points='595,42 536,149 654,149' fill='#d1f3eb'  stroke-width='3'/>
+<path d='M595,42 L553,119' stroke='#087368' stroke-width='4'/><polygon points='547,131 562,120 548,113' fill='#087368'/>
+<path d='M654,149 L612,73' stroke='#087368' stroke-width='4'/><polygon points='606,61 607,79 621,72' fill='#087368'/>
+<circle cx='595' cy='42' r='18' fill='#153450'/><text x='595' y='49' text-anchor='middle' fill='#ffffff' font-size='20'>A</text>
+<circle cx='536' cy='149' r='18' fill='#153450'/><text x='536' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>B</text>
+<circle cx='654' cy='149' r='18' fill='#153450'/><text x='654' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>D</text>
+<g transform='translate(551 215)'><circle r='15' fill='#087368'/><path d='M-7,0 L-2,5 L8,-6' stroke='white' fill='none' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></g><text x='615' y='224' text-anchor='middle' fill='#087368' font-size='25'>ABD</text>
+<polygon points='785,42 726,149 844,149' fill='#d1f3eb'  stroke-width='3'/>
+<path d='M785,42 L743,119' stroke='#087368' stroke-width='4'/><polygon points='737,131 752,120 738,113' fill='#087368'/>
+<path d='M726,149 L809,149' stroke='#087368' stroke-width='4'/><polygon points='823,149 806,141 806,157' fill='#087368'/>
+<circle cx='785' cy='42' r='18' fill='#153450'/><text x='785' y='49' text-anchor='middle' fill='#ffffff' font-size='20'>B</text>
+<circle cx='726' cy='149' r='18' fill='#153450'/><text x='726' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>C</text>
+<circle cx='844' cy='149' r='18' fill='#153450'/><text x='844' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>D</text>
+<g transform='translate(741 215)'><circle r='15' fill='#087368'/><path d='M-7,0 L-2,5 L8,-6' stroke='white' fill='none' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></g><text x='805' y='224' text-anchor='middle' fill='#087368' font-size='25'>BCD</text>
+<polygon points='975,42 916,149 1034,149' fill='#ffe3d6'  stroke-width='3'/>
+<path d='M916,149 L999,149' stroke='#b33d21' stroke-width='4'/><polygon points='1013,149 996,141 996,157' fill='#b33d21'/>
+<path d='M1034,149 L992,73' stroke='#b33d21' stroke-width='4'/><polygon points='986,61 987,79 1001,72' fill='#b33d21'/>
+<circle cx='975' cy='42' r='18' fill='#153450'/><text x='975' y='49' text-anchor='middle' fill='#ffffff' font-size='20'>A</text>
+<circle cx='916' cy='149' r='18' fill='#153450'/><text x='916' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>C</text>
+<circle cx='1034' cy='149' r='18' fill='#153450'/><text x='1034' y='156' text-anchor='middle' fill='#ffffff' font-size='20'>D</text>
+<g transform='translate(931 215)'><circle r='15' fill='#b33d21'/><path d='M-6,-6 L6,6 M6,-6 L-6,6' stroke='white' fill='none' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></g><text x='995' y='224' text-anchor='middle' fill='#b33d21' font-size='25'>ACD</text>
+</g>
+</svg>

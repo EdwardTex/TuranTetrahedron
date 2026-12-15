@@ -83,6 +83,6 @@ cd generalized-fdf
 ./verify.sh --cache
 ```
 
-首次运行需联网下载依赖和相应 Mathlib 缓存。依赖就绪后可运行 `./verify.sh`。脚本构建库并执行 `lake env lean Audit.lean`。审计检查所有导入的项目模块中安全声明的传递公理依赖。若依赖超出 `propext`、`Classical.choice` 和 `Quot.sound`，检查将失败。脚本还会打印开放命题的定义和选定定理的公理列表。[一般四面体密度证书](../fusion/README.md)另有复核流程。
+首次运行需联网下载依赖和相应 Mathlib 缓存。依赖就绪后可运行 `./verify.sh`。脚本构建库并执行 `lake env lean Audit.lean`。审计检查所有导入的项目模块中安全声明的传递公理依赖。若依赖超出 `propext`、`Classical.choice` 和 `Quot.sound`，检查将失败。脚本还会用 [Lean 绘图代码](Render.lean) 从[已验证的例子](GeneralizedFDF/Illustrations.lean)重新生成首页的三张图，逐字节比对 SVG。脚本还会打印开放命题的定义和选定定理的公理列表。[一般四面体密度证书](../fusion/README.md)另有复核流程。
 
-[核验日志](verify.log) · 2026 年 12 月 15 日在 Linux x86-64 上复测，依赖已按固定版本缓存。从空构建目录重编译本项目并审计 313 个安全声明，共耗时 99.252 秒。
+[核验日志](verify.log) · 2026 年 12 月 15 日在 Linux x86-64 上复测，依赖已按固定版本缓存。从空构建目录重编译本项目并审计 345 个安全声明，共耗时 102.646 秒。
