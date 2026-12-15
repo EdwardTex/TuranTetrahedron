@@ -1,0 +1,12 @@
+/root/tianax/CohesiveLean/TuranNight/work/tensor/old-cert 0.5574600400488529 20239976 -4.831622473135007e-10 -1.0523403724589069 0
+endpoint 557460049 base scan passed
+[1.89863s] AUDIT A2 PASSED: 31,588,352 extensions -> 0 missing, 0 unhit; 500/500 full S_7 orbit uniqueness PASSED!
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+endpoint 1000000000 base scan passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+filters 16 direct-mask and catalog counts agree on all rows
+two-root branch sums agree on every row, 2520 and 5040 scans
+q 557460049 minimum slack 569736942854769973080 / 100800000000000000000000000000 row 0 mask 0
+q 1000000000 minimum slack 26655044002220351088000000000 / 100800000000000000000000000000 row 150 mask 688160833
+exact upper bound 20769645316548114/37257639502403521 decimal 0.5574600429318193 witness 0
+PASS 1295600 at both endpoints, seconds 77.977

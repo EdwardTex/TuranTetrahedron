@@ -1,0 +1,47 @@
+Upstream Brian Daley 55621b5a6453d3f10259356152d9dcf6bf6cc77c
+OpenMP threads 56
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Python 3.12.3 NumPy 1.26.4
+endpoint 557460049 base scan passed
+[1.75367s] AUDIT A2 PASSED: 31,588,352 extensions -> 0 missing, 0 unhit; 500/500 full S_7 orbit uniqueness PASSED!
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+endpoint 1000000000 base scan passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+filters 16 direct-mask and catalog counts agree on all rows
+two-root branch sums agree on every row, 2520 and 5040 scans
+q 557460049 minimum slack 569736942854769973080 / 100800000000000000000000000000 row 0 mask 0
+q 1000000000 minimum slack 26655044002220351088000000000 / 100800000000000000000000000000 row 150 mask 688160833
+exact upper bound 20769645316548114/37257639502403521 decimal 0.5574600429318193 witness 0
+PASS 1295600 at both endpoints, seconds 55.634
+'Affine.recenter' depends on axioms: [propext, Quot.sound]
+'Affine.interpolate' depends on axioms: [propext, Quot.sound]
+'Affine.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine.comparisons' does not depend on any axioms
+Lean replay passed for all 1295600 rows with equality at 0
+'Coupling.spectral' depends on axioms: [propext, Quot.sound]
+'Coupling.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupling.average' depends on axioms: [propext, Quot.sound]
+'Coupling.polar' depends on axioms: [propext, Quot.sound]
+
+real	0m0.551s
+user	0m0.617s
+sys	0m0.064s
+62 templates, directions 25370 zero energy 95
+
+real	0m0.780s
+user	0m1.931s
+sys	0m6.207s
+Total wall seconds 88
+checked 1295600 outside 1292511 discounted 31154
+a483e684bf69890a263049cb7857810c339a269ae9ba8c6e968b7f53739c72e0  /tmp/tmp.smzyZsSMIl/slacks.tsv
+46ab6637e601fe8bf74afed50b9a2d47752c5341ee5f105cc83a09ca6f0abe78  /tmp/tmp.smzyZsSMIl/masks.bin
+'Catalog.cost_sound' depends on axioms: [propext, Quot.sound]
+Lean catalog verified 1295600 rows. Interior 3089. Exterior 1292511. Discounts 31154.
+
+real	0m14.775s
+user	0m14.674s
+sys	0m0.034s
+
+real	1m47.234s
+user	43m7.821s
+sys	0m27.321s

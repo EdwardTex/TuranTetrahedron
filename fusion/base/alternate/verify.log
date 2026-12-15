@@ -1,0 +1,12 @@
+/root/tianax/CohesiveLean/TuranNight/work/tensor/slow-cert 0.5574600502972539 20239976 -5.962556298919346e-10 -1.0523578739867667 2869578
+endpoint 557460059 base scan passed
+[1.89374s] AUDIT A2 PASSED: 31,588,352 extensions -> 0 missing, 0 unhit; 500/500 full S_7 orbit uniqueness PASSED!
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+endpoint 1000000000 base scan passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+filters 16 direct-mask and catalog counts agree on all rows
+two-root branch sums agree on every row, 2520 and 5040 scans
+q 557460059 minimum slack 653457923722120864680 / 100800000000000000000000000000 row 1295599 mask 34358689792
+q 1000000000 minimum slack 26650237985607607560000000000 / 100800000000000000000000000000 row 150 mask 688160833
+exact upper bound 138069400396794280/247675864813760907 decimal 0.5574600516712241 witness 1295599
+PASS 1295600 at both endpoints, seconds 78.263

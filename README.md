@@ -1,12 +1,24 @@
-# Seven-vertex certificates for Turán's tetrahedron problem
+# Seven- and eight-vertex certificates for Turán's tetrahedron problem
 
 **Anxin Tian and Huiwen Yang**<br>
 The Hong Kong University of Science and Technology (HKUST)<br>
-14 December 2026
+15 December 2026
 
 [中文说明](README.zh.md) · [Proof outline](PROOF.md) · [中文证明与实验](20261214_TuranDense.md) · [Verification logs](checks/)
 
-## Revised bound and fixed-matrix separation
+## Computer-assisted bound of 15 December
+
+$$
+\pi(K_4^{(3)})\le
+\frac{6053530130996449121662107919173531119}{10859130661642128402938056554572409752}
+<0.557459921942.
+$$
+
+[Proof outline, reproduction and verification scope](fusion/README.md) · [Chinese proof](fusion/20261215_Fusion.md) · [Lean analytic transfer](fusion/formal/Transfer.lean)
+
+The two endpoint scans and the eight-position joins passed the integer replay. The Lean density theorem requires a certificate for each tetrahedron-free input, including the sampling identity and row bounds. End-to-end formalization is incomplete. [Lidický and Volec, Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) list a lower figure of 0.55733 as a private communication. We make no record claim.
+
+## Affine bound and fixed-matrix separation from 14 December
 
 Our [affine certificate and proof](affine/README.md) for ordinary tetrahedron density give the computer-assisted candidate bound
 
@@ -41,7 +53,7 @@ The smaller of the two earlier certificates improves on the [Jeong–Park–Im�
 | [Hashimoto](https://github.com/ramuza0113-sketch/tetrahedron-turan-lean4/tree/b9599a38c62e0f333ab3509899ddd27a6058dc8a) | 0.557734819949 | Integer verifier and Lean lemmas |
 | [Lidický and Volec, Table 2 and §4.4](https://arxiv.org/pdf/2610.33850#page=4) | 0.557522 | The paper describes interval verification |
 | [Daley](https://github.com/brian-egra/turan-tetrahedron-0557467/tree/55621b5a6453d3f10259356152d9dcf6bf6cc77c) | 0.557466816168 | [Rational certificate summary](https://github.com/brian-egra/turan-tetrahedron-0557467/blob/55621b5a6453d3f10259356152d9dcf6bf6cc77c/verifier/step3_exact_cert.json), integer verifiers and Lean lemmas |
-| [This update](affine/README.md) | 0.557463655394 | Integer scans, full permutation cross-checks and partial Lean lemmas |
+| [Affine certificate](affine/README.md) | 0.557463655394 | Integer scans, full permutation cross-checks and partial Lean lemmas |
 
 We replayed Daley's original verifier and our certificates. Other entries follow their sources. Lidický and Volec also list 0.55733 from Fujisawa, Kiem, Pokutta and Spiegel as a [private communication, reference 30](https://arxiv.org/pdf/2610.33850#page=15). This selection of sources establishes no priority claim.
 

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this repository and the upstream work by Brian Daley and by Jeong, Park, Im, Lee and Yang."
-title: "Seven-vertex certificates for Turán's tetrahedron problem"
+title: "Seven- and eight-vertex certificates for Turán's tetrahedron problem"
 authors:
   - family-names: Tian
     given-names: Anxin
@@ -8,5 +8,5 @@ authors:
   - family-names: Yang
     given-names: Huiwen
     affiliation: The Hong Kong University of Science and Technology (HKUST)
-date-released: 2026-12-14
+date-released: 2026-12-15
 repository-code: "https://github.com/EdwardTex/TuranTetrahedron"

@@ -1,0 +1,8 @@
+'Lift.combine' depends on axioms: [propext]
+'Lift.obstruction' depends on axioms: [propext, Quot.sound]
+'Lift.calibration' does not depend on any axioms
+'Lift.zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m0.923s
+user	0m1.025s
+sys	0m0.073s
