@@ -1,12 +1,27 @@
-# Seven- and eight-vertex certificates for Turán's tetrahedron problem
+# Turán's tetrahedron problem and generalized Fon-der-Flaass models
 
 **Anxin Tian and Huiwen Yang**<br>
 The Hong Kong University of Science and Technology (HKUST)<br>
 15 December 2026
 
-[中文说明](README.zh.md) · [Proof outline](PROOF.md) · [中文证明与实验](20261214_TuranDense.md) · [Verification logs](checks/)
+[中文说明](README.zh.md) · [Ordinary density certificate](fusion/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
 
-## Computer-assisted bound of 15 December
+Turán's conjecture asks whether the maximum asymptotic edge density of a tetrahedron-free 3-uniform hypergraph is $5/9$. We study two questions with different sets of admissible objects.
+
+| Problem | Result in this repository | Verification |
+|---|---|---|
+| [All tetrahedron-free 3-graphs](fusion/README.md) | Computer-assisted upper bound below 0.557459921942 | Integer replay and a conditional Lean reduction |
+| [Weighted oriented models with face deletions](generalized-fdf/README.md) | $p\le 5/9$ for specified ranges of pair density and for all complete multipartite underlying graphs | Lean proofs of these cases and a fractional cover inequality |
+
+Both the unrestricted generalized FDF question and the ordinary Turán conjecture remain open here. The oriented model imposes extra structure. We have no reduction from arbitrary tetrahedron-free 3-graphs to that model.
+
+## Generalized Fon-der-Flaass models
+
+[Flynn Bettens's preprint](https://doi.org/10.5281/zenodo.24508905) studies orientations without induced directed four-cycles and reports the asymptotic $4/9$ lower bound in the covering convention, equivalent to $5/9$ from above for complements. Our finite weighted model allows these cycles. A symmetric face table may discard candidate triples, and the four face values on any four positions must sum to at most three.
+
+[The Lean project](generalized-fdf/README.md) proves $p\le5/9$ when the probability of adjacency of two independent samples is at most $10/21$ or at least $2/3$. It also proves the bound for every complete multipartite underlying graph. These results allow fractional face values. A [five-type example](generalized-fdf/GeneralizedFDF/Separation.lean) rules out covering every such binary table by a full table on the same types. The binary question with arbitrary underlying graph is [defined](generalized-fdf/GeneralizedFDF/Model.lean) as `GeneralizedFDF.Conjecture`. No priority claim is made.
+
+## Ordinary tetrahedron density
 
 $$
 \pi(K_4^{(3)})\le
@@ -16,7 +31,7 @@ $$
 
 [Proof outline, reproduction and verification scope](fusion/README.md) · [Chinese proof](fusion/20261215_Fusion.md) · [Lean analytic transfer](fusion/formal/Transfer.lean)
 
-The two endpoint scans and the eight-position joins passed the integer replay. The Lean density theorem requires a certificate for each tetrahedron-free input, including the sampling identity and row bounds. End-to-end formalization is incomplete. [Lidický and Volec, Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) list a lower figure of 0.55733 as a private communication. We make no record claim.
+The two endpoint scans and the eight-position joins passed the integer replay. The Lean theorem `Fusion.tetrahedron_of_rows` assumes an eight-position row function satisfying both `Priced` (the inequalities for each row) and `Decomposes` (the exact expansion of the mean residual). End-to-end formalization is incomplete. [Lidický and Volec, Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) list a lower figure of 0.55733 as a private communication. We make no record claim.
 
 ## Affine bound and fixed-matrix separation from 14 December
 
@@ -32,6 +47,8 @@ We retain [Brian Daley's Step 3](https://github.com/brian-egra/turan-tetrahedron
 Run **OMP_NUM_THREADS=16 ./affine/run.sh** and **lean affine/Affine.lean** for this update. See [instructions and attribution](affine/README.md) and [replay log](affine/replay.log). Lean checks selected algebraic lemmas.
 
 ## Earlier experiments on the Jeong et al. model
+
+[Proof outline](PROOF.md) · [中文证明与实验](20261214_TuranDense.md) · [Verification logs](checks/)
 
 | Certificate | What varies | Result |
 |---|---|---|

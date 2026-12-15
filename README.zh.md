@@ -1,12 +1,27 @@
-# Turán 四面体问题的七点与八点联合证书
+# Turán 四面体问题与广义 Fon-der-Flaass 模型
 
 **Anxin Tian、Huiwen Yang**<br>
 香港科技大学（HKUST）<br>
 2026 年 12 月 15 日
 
-[English](README.md) · [中文证明与实验](20261214_TuranDense.md) · [英文证明提纲](PROOF.md) · [核验日志](checks/)
+[English](README.md) · [一般密度证书](fusion/20261215_Fusion.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
 
-## 12 月 15 日的计算辅助上界
+Turán 四面体猜想问，无四面体三均匀超图的最大渐近边密度是否等于 $5/9$。这里研究两种不同范围的问题。
+
+|研究对象|本仓库的结论|验证范围|
+|---|---|---|
+|[一般无四面体三图](fusion/20261215_Fusion.md)|计算辅助上界低于 0.557459921942|整数重放和带条件的 Lean 归约|
+|[允许删面的加权定向模型](generalized-fdf/README.zh.md)|满足下述相邻概率条件或完全多部条件时，$p\le5/9$|Lean 核验了这两种情形与分数覆盖不等式|
+
+本仓库仍将不加底图限制的广义 FDF 命题和一般 Turán 四面体猜想列为开放目标。定向表示带有额外结构。我们尚未将任意无四面体三图归约到这种模型。
+
+## 广义 Fon-der-Flaass 模型
+
+[Flynn Bettens 的预印本](https://doi.org/10.5281/zenodo.24508905)讨论没有诱导有向四环的定向图，报告了覆盖密度的渐近下界 $4/9$，取补后对应渐近上界 $5/9$。这里的有限加权模型允许诱导有向四环。对称面表可以删去候选面，并要求任意四个位置上的四个面值之和至多为 3。
+
+[Lean 子项目](generalized-fdf/README.zh.md)证明了两种情形下的 $p\le5/9$。一是独立抽取的两点相邻的概率至多为 $10/21$ 或至少为 $2/3$，二是底图为完全多部图。两种情形都允许分数面值。[五类型反例](generalized-fdf/GeneralizedFDF/Separation.lean)表明，有些零一面表无法由相同类型集上的完整面表覆盖。[模型文件](generalized-fdf/GeneralizedFDF/Model.lean)把任意底图上的零一面表问题定义为 `GeneralizedFDF.Conjecture`。这里不主张首创性。
+
+## 一般四面体密度
 
 $$
 \pi(K_4^{(3)})\le
@@ -16,7 +31,7 @@ $$
 
 [中文证明与核验记录](fusion/20261215_Fusion.md) · [复算命令](fusion/README.md) · [Lean 实数变分与极限证明](fusion/formal/Transfer.lean)
 
-七点端点表和八点拼接已通过整数重放。Lean 的密度定理仍要求为每个无四面体输入构造证书，证明抽样恒等式和逐行界。端到端形式化尚未完成。Lidický 和 Volec 的[表 2 及文献 30](https://arxiv.org/pdf/2610.33850#page=4)另列私人通信中的 0.55733。这里不主张世界纪录。
+七点端点表和八点拼接已通过整数重放。Lean 定理 `Fusion.tetrahedron_of_rows` 要求同一个八位置行函数同时满足 `Priced`（逐行不等式）和 `Decomposes`（期望残差的精确分解）。端到端形式化尚未完成。Lidický 和 Volec 的[表 2 及文献 30](https://arxiv.org/pdf/2610.33850#page=4)另列私人通信中的 0.55733。这里不主张世界纪录。
 
 ## 12 月 14 日的仿射证书及固定矩阵下的分离
 
@@ -32,6 +47,8 @@ $$
 新证书运行 **OMP_NUM_THREADS=16 ./affine/run.sh** 和 **lean affine/Affine.lean**。见[核验记录](affine/replay.log)及[方法来源](affine/README.zh.md)。Lean 覆盖部分代数引理。
 
 ## 早期基于 Jeong 等模型的实验
+
+[中文证明与实验](20261214_TuranDense.md) · [英文证明提纲](PROOF.md) · [核验日志](checks/)
 
 将七点证书中的旗矩阵、全局驻定乘子和归一化固定为 [candidate.json](candidate.json) 的取值。若只调整带根五点类型上的 90 个实数权重，并要求每行分母为正，逐行最大值必然严格大于 $0.557787487$。[64 行见证](barrier.json) 的正整数重数恰好消去全部 90 列，同时保留严格正的加权余量。
 
