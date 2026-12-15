@@ -23,7 +23,7 @@ lean Budget.lean
 bash formal/verify.sh
 ~~~
 
-The last command uses Lake, git and internet access to fetch pinned Mathlib dependencies. The numerical replay uses the bundled inputs and needs no optimizer. Keep assertions enabled. The two computational stages can be run independently. Both are required to audit the bound. [Catalog replay](catalog.log) and [eight-position replay](full.log) took 107.234 and 103.039 seconds respectively on the test machine with 56 OpenMP threads. [The Mathlib file](formal-replay.log) took 6.574 seconds with dependencies cached.
+The last command uses Lake, git and internet access to fetch pinned Mathlib dependencies. The numerical replay uses the bundled inputs and needs no optimizer. Keep assertions enabled. The two computational stages can be run independently. Both are required to audit the bound. [Catalog replay](catalog.log) and [eight-position replay](full.log) took 107.234 and 103.039 seconds respectively on the test machine with 56 OpenMP threads. [The Mathlib file](formal-replay.log) took 7.436 seconds with dependencies cached.
 
 ## Mathematical argument
 
@@ -35,7 +35,7 @@ The cut on the uncorrected seven-position entries keeps 3,089 classes out of 1,2
 
 ## Formal verification boundary
 
-* [Transfer.lean](formal/Transfer.lean) proves the real-valued simplex maximum, cubic expansion and variations, validity of the four correction families, weighted aggregation, uniform sampling identity, and limit transfer. The kernel theorem `Fusion.density_bound` assumes `Certified` for the sequence of tensors. In particular, `Certificate.identity`, `positive` and `price` must still be instantiated for every tetrahedron-free input. The executable data checks below do not supply proof terms for these fields.
+* [Transfer.lean](formal/Transfer.lean) proves the real-valued simplex maximum, cubic expansion and variations, validity of the four correction families, weighted aggregation, uniform sampling identity, and limit transfer. The kernel theorem `Fusion.tetrahedron_of_rows` uses actual symmetric, zero-diagonal, tetrahedron-free adjacency tensors. It proves that samples with replacement remain tetrahedron-free, their product probabilities sum to one, and the limiting ordinary density of any converging sequence obeys the bound **provided that** a single row function satisfies two hypotheses. `Priced` asks for positivity and the upper inequality on every labelled eight-position input. `Decomposes` asks for an exact expansion of the mean residual into the four families throughout every simplex. Constructing the specific row function and proving both hypotheses in Lean remain open. The executable data checks below do not supply proof terms for these hypotheses.
 * [Catalog.lean](Catalog.lean) reads the two slacks and the mask for each of the 1,295,600 rows and independently rebuilds the cut and checks 31,154 discounted exterior entries. [Fusion.lean](Fusion.lean) recomputes the seven-position corrections on the cut and checks the 5,075 interior rows using exported six-position scores and rooted coefficients. These are compiled Lean programs. [Budget.lean](Budget.lean) gives separate kernel proofs of scalar inequalities.
 * Enumerating all inputs up to isomorphism, generating the endpoint slacks, translating graph samples to the coefficient identity, and checking the exterior joins still use mathematical arguments and Python or C++. This is a partial Lean formalization. An unconditional Lean kernel proof of this Turán bound remains open in this repository.
 

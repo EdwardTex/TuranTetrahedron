@@ -1,13 +1,15 @@
 No files to download
 Decompressing 1786 file(s)
-Unpacked in 1408 ms
+Unpacked in 115 ms
 Completed successfully!
 'Fusion.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Fusion.optimal_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Fusion.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Fusion.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Fusion.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fusion.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fusion.tetrahedron_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m6.574s
-user	0m7.575s
-sys	0m0.557s
+real	0m7.436s
+user	0m8.564s
+sys	0m0.550s

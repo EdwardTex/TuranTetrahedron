@@ -270,3 +270,85 @@ theorem density_bound (H : ∀ n : ℕ, Kernel (Fin n)) (π : ℝ)
   exact sampling hn (H n)
 #print axioms density_bound
 end Fusion
+
+namespace Fusion
+/-- A simple tetrahedron-free 3-uniform hypergraph. The four positions in
+    noK need not be distinct. This is equivalent to the distinct version
+    because triples with a repeated vertex have value zero. -/
+structure Free {V : Type} (H : Kernel V) : Prop where
+  bit : ∀ i j k, H i j k = 0 ∨ H i j k = 1
+  repeatZero : ∀ i j, H i i j = 0
+  rotate : ∀ i j k, H i j k = H j k i
+  swap : ∀ i j k, H i j k = H j i k
+  noK : ∀ i j k l, H i j k * H i j l * H i k l * H j k l = 0
+
+def sample {V W : Type} (H : Kernel V) (x : W → V) : Kernel W :=
+  fun i j k => H (x i) (x j) (x k)
+
+theorem pullback {V W : Type} {H : Kernel V} (h : Free H) (x : W → V) :
+    Free (sample H x) where
+  bit _ _ _ := h.bit _ _ _
+  repeatZero _ _ := h.repeatZero _ _
+  rotate _ _ _ := h.rotate _ _ _
+  swap _ _ _ := h.swap _ _ _
+  noK _ _ _ _ := h.noK _ _ _ _
+
+abbrev Eight := Kernel (Fin 8)
+def iid {V : Type} (w : V → ℝ) (x : Fin 8 → V) := ∏ i, w (x i)
+theorem normalized {V : Type} [Fintype V] (w : V → ℝ) (h : w ∈ stdSimplex ℝ V) :
+    ∑ x : Fin 8 → V, iid w x = 1 := by
+  unfold iid
+  rw [← Fintype.sum_pow, h.2, one_pow]
+
+/-- Two obligations on the same table, defined on eight labelled positions.
+    The finite row prices and the expectation identity are separated. -/
+def Priced (R : Eight → Row) : Prop :=
+  ∀ G, Free G → 0 < (R G).den ∧ (R G).num ≤ U * (R G).den
+
+structure Expansion (R : Eight → Row) {V : Type} [Fintype V]
+    (H : Kernel V) (w : V → ℝ) where
+  terms : ℕ
+  t : Fin terms → Term V
+  c : Fin terms → ℝ
+  cpos : ∀ i, 0 ≤ c i
+  identity : (∑ x : Fin 8 → V, iid w x *
+    ((R (sample H x)).num - energy H w * (R (sample H x)).den)) =
+      ∑ j, c j * Term.eval H w (t j)
+
+/-- The decomposition is required throughout the simplex, including
+    distributions with zero weights. No extremality is assumed here. -/
+def Decomposes (R : Eight → Row) : Prop :=
+  ∀ n (H : Kernel (Fin n)), Free H → ∀ w ∈ stdSimplex ℝ (Fin n),
+    Nonempty (Expansion R H w)
+
+theorem certify {R : Eight → Row} (p : Priced R) (a : Decomposes R)
+    {n : ℕ} {H : Kernel (Fin n)} (h : Free H) : Certified H := by
+  intro w ho
+  obtain ⟨z⟩ := a n H h w ho.1
+  let e := (Fintype.equivFin (Fin 8 → Fin n)).symm
+  refine ⟨{ rows := Fintype.card (Fin 8 → Fin n)
+            terms := z.terms
+            r := fun i => R (sample H (e i))
+            μ := fun i => iid w (e i)
+            μpos := fun i => Finset.prod_nonneg fun j _ => ho.1.1 _
+            normalization := ?_
+            positive := fun i => (p _ (pullback h (e i))).1
+            price := fun i => (p _ (pullback h (e i))).2
+            t := z.t
+            c := z.c
+            cpos := z.cpos
+            identity := ?_ }⟩
+  · exact (Equiv.sum_comp e (iid w)).trans (normalized w ho.1)
+  · exact (Equiv.sum_comp e (fun x => iid w x *
+      ((R (sample H x)).num - energy H w * (R (sample H x)).den))).trans z.identity
+
+/-- Reduction of the ordinary asymptotic problem to the price and exact
+    decomposition for one fixed row function. -/
+theorem tetrahedron_of_rows {R : Eight → Row} (p : Priced R) (a : Decomposes R)
+    (H : ∀ n : ℕ, Kernel (Fin n)) (h : ∀ n, Free (H n))
+    (π : ℝ) (lim : Tendsto (fun n => density (H n)) atTop (𝓝 π)) : π ≤ U :=
+  density_bound H π (Eventually.of_forall fun n => certify p a (h n)) lim
+
+#print axioms normalized
+#print axioms tetrahedron_of_rows
+end Fusion
