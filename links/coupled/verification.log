@@ -1,0 +1,33 @@
+legal squares with active first row 6
+cross masks with active late row 6
+couplings on denominator 12 8281
+one-letter XOR: legal, density 1/2
+n : (unrestricted, faces, faces with k on diagonal) -> count
+3 [((0, 0, 0), 1)]
+4 [((0, 0, 1), 1)]
+5 [((0, 0, 1), 1)]
+6 [((0, 0, 0), 1)]
+7 [((1, 1, 1), 4)]
+8 [((0, 1, 2), 1), ((1, 1, 2), 5)]
+9 [((0, 0, 0), 2)]
+10 [((1, 1, 1), 10), ((1, 1, 2), 8), ((2, 2, 3), 1), ((2, 3, 3), 1)]
+11 [((1, 1, 2), 31), ((2, 2, 2), 9)]
+12 [((0, 0, 0), 4)]
+13 [((1, 1, 1), 28), ((1, 1, 2), 60), ((1, 2, 3), 1), ((2, 2, 2), 9), ((2, 2, 3), 23), ((2, 3, 3), 6), ((3, 3, 3), 11)]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Coupled.base' depends on axioms: [propext]
+'Coupled.propagate' depends on axioms: [propext]
+'Coupled.cross' depends on axioms: [propext]
+'Coupled.copy' depends on axioms: [propext]
+'Coupled.mixed' depends on axioms: [propext]
+'Coupled.xorBit' does not depend on any axioms
+'Coupled.rowCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
