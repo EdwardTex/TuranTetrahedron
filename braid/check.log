@@ -1,0 +1,134 @@
+Wed Dec 16 06:01:52 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling Data
+
+real	0m0.921s
+user	0m0.434s
+sys	0m0.163s
+Compiling Rows
+
+real	2m52.021s
+user	2m47.886s
+sys	0m0.464s
+'Braid.coverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.pricesOK' depends on axioms: [propext, Lean.ofReduceBool]
+'Braid.rows' depends on axioms: [propext, Lean.ofReduceBool]
+Compiling Gram
+
+real	0m2.079s
+user	0m1.358s
+sys	0m0.198s
+'Braid.grams' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Sums
+
+real	0m1.799s
+user	0m1.519s
+sys	0m0.255s
+Compiling Mix
+
+real	0m2.163s
+user	0m1.758s
+sys	0m0.241s
+Compiling Proof
+
+real	0m1.798s
+user	0m1.521s
+sys	0m0.243s
+Compiling Result
+
+real	0m2.930s
+user	0m2.222s
+sys	0m0.257s
+'Braid.joint' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.anchored' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.line' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Path
+
+real	0m4.493s
+user	0m4.210s
+sys	0m0.345s
+'Braid.advance' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Scale
+
+real	0m3.677s
+user	0m3.759s
+sys	0m0.323s
+'Braid.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Escape
+
+real	0m2.560s
+user	0m2.326s
+sys	0m0.362s
+'Braid.escape' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Cone
+
+real	0m8.180s
+user	0m7.827s
+sys	0m0.334s
+'Braid.boundary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Consequence
+
+real	0m4.101s
+user	0m3.965s
+sys	0m0.327s
+'Braid.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Braid.reduction' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Masks
+
+real	0m1.768s
+user	0m1.170s
+sys	0m0.209s
+'Braid.legalPack' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.compatible' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.tripleOK' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.countMask' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.coreCount' depends on axioms: [propext]
+Compiling Extension
+
+real	0m2.688s
+user	0m2.188s
+sys	0m0.352s
+'Braid.Extension.allowed' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.Extension.shrink' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.Extension.boundaryBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Repair
+
+real	0m2.801s
+user	0m2.260s
+sys	0m0.276s
+'Braid.clears' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.Raw.accounting' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.Raw.repaired' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Sample
+
+real	0m2.779s
+user	0m2.069s
+sys	0m0.307s
+'Braid.Free.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Braid.Free.charged' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Braid.Free.averaged' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Compiling Layers
+
+real	0m12.034s
+user	0m19.607s
+sys	0m0.555s
+'Braid.Layers.bounded' depends on axioms: [propext, Quot.sound]
+'Braid.Layers.undo' depends on axioms: [propext, Quot.sound]
+'Braid.Layers.uniform' depends on axioms: [propext, Quot.sound]
+'Braid.Layers.monochromatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Coupling
+
+real	0m4.505s
+user	0m4.429s
+sys	0m0.345s
+'Braid.Layers.pairSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Braid.Layers.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Braid.Layers.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Braid.Layers.twoLayerCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
+Wed Dec 16 06:05:46 UTC 2026
+
+real	3m53.661s
+user	3m50.651s
+sys	0m5.631s

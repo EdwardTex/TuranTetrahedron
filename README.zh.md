@@ -4,7 +4,7 @@
 香港科技大学（HKUST）<br>
 2026 年 12 月 16 日
 
-[English](README.md) · [一般密度证书](brook/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
+[English](README.md) · [一般密度证书](cove/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
 
 <!-- bounds:start -->
 ## 普通 Turán 四面体密度 · 国际公开上界排名
@@ -13,7 +13,7 @@
 
 |排名|上界|作者|证明与核验范围|
 |---:|---:|---|---|
-| **1** | **0.557260764050** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 4](brook/README.zh.md)** |
+| **1** | **0.557248268844** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 4](cove/README.zh.md)** |
 | 2 | 0.557466816168 | Brian Daley | [有理数证书](https://github.com/brian-egra/turan-tetrahedron-0557467) |
 | 3 | 0.557522 | Bernard Lidický, Jan Volec | [表 2 上界列](https://arxiv.org/pdf/2610.33850#page=4) |
 | 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [定理 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
@@ -91,7 +91,7 @@
 
 |研究对象|本仓库的结论|验证范围|
 |---|---|---|
-|[一般无四面体三图](brook/README.zh.md)|计算辅助上界低于 0.557260764050|整数重放和 Lean 4 证明|
+|[一般无四面体三图](cove/README.zh.md)|计算辅助上界低于 0.557248268844|整数重放和 Lean 4 证明|
 |[允许删面的加权定向模型](generalized-fdf/README.zh.md)|满足下述相邻概率条件或完全多部条件时，$p\le5/9$|Lean 核验了这两种情形与分数覆盖不等式|
 
 本仓库仍将不加底图限制的广义 FDF 命题和一般 Turán 四面体猜想列为开放目标。定向表示带有额外结构。我们尚未将任意无四面体三图归约到这种模型。
@@ -106,15 +106,17 @@
 
 $$
 \pi(K_4^{(3)})\le
-\frac{1074985655044200422}{1929053190885091829}
-<0.557260764050.
+\frac{219783668420166481}{394408885067163152}
+<0.557248268844.
 $$
 
-[七点证书、证明和复算](brook/README.zh.md) · [Lean 上界定理](brook/formal/Finish.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
+[七点证书、证明和复算](cove/README.zh.md) · [Lean 上界定理](cove/formal/Finish.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
 
-[Lean 4 定理](brook/formal/Finish.lean) 对一般四面体密度给出上界。期望分解与行价格已对同一个分数证明。目录覆盖和全表排列核验使用 `native_decide`，信任 Lean 编译器。[公理与日志](brook/theorem.log) · [联合翻转和随机收益](flips/Joint.md#联合翻转)
+[Lean 4 定理](cove/formal/Finish.lean) 对一般四面体密度给出上界。期望分解与行价格已对同一个分数证明。目录覆盖和全表排列核验使用 `native_decide`，信任 Lean 编译器。[公理与日志](cove/theorem.log) · [联合翻转和随机收益](flips/Joint.md#联合翻转)
 
-[加权度偏差与随机移重](brook/README.zh.md) · [Lean 定理](brook/formal/Strength.lean)
+[加权度偏差与随机移重](cove/README.zh.md) · [Lean 定理](cove/formal/Strength.lean)
+
+[经典三块占比至少 55% 时的移重定理与分层抽样](braid/README.zh.md) · [Lean 定理](braid/Extension.lean)
 
 ### 只做有正收益的翻转，能找到全局最优吗？
 
