@@ -4,7 +4,7 @@
 香港科技大学（HKUST）<br>
 2026 年 12 月 16 日
 
-[English](README.md) · [一般密度证书](sail/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
+[English](README.md) · [一般密度证书](tide/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
 
 <!-- bounds:start -->
 ## 普通 Turán 四面体密度 · 国际公开上界排名
@@ -13,7 +13,7 @@
 
 |排名|上界|作者|证明与核验范围|
 |---:|---:|---|---|
-| **1** | **0.557273690317** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 条件证明](sail/README.zh.md)** |
+| **1** | **0.557263479491** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 条件证明](tide/README.zh.md)** |
 | 2 | 0.557466816168 | Brian Daley | [有理数证书](https://github.com/brian-egra/turan-tetrahedron-0557467) |
 | 3 | 0.557522 | Bernard Lidický, Jan Volec | [表 2 上界列](https://arxiv.org/pdf/2610.33850#page=4) |
 | 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [定理 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
@@ -91,7 +91,7 @@
 
 |研究对象|本仓库的结论|验证范围|
 |---|---|---|
-|[一般无四面体三图](sail/README.zh.md)|计算辅助上界低于 0.557273690317|整数重放和带条件的 Lean 归约|
+|[一般无四面体三图](tide/README.zh.md)|计算辅助上界低于 0.557263479491|整数重放和带条件的 Lean 归约|
 |[允许删面的加权定向模型](generalized-fdf/README.zh.md)|满足下述相邻概率条件或完全多部条件时，$p\le5/9$|Lean 核验了这两种情形与分数覆盖不等式|
 
 本仓库仍将不加底图限制的广义 FDF 命题和一般 Turán 四面体猜想列为开放目标。定向表示带有额外结构。我们尚未将任意无四面体三图归约到这种模型。
@@ -106,13 +106,13 @@
 
 $$
 \pi(K_4^{(3)})\le
-\frac{1383805262713437451}{2483169915895340711}
-<0.557273690317.
+\frac{2473403111829252283}{4438480544411357263}
+<0.557263479491.
 $$
 
-[七点证书、证明和复算](sail/README.zh.md) · [Lean 条件归约](sail/formal/Transfer.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
+[七点证书、证明和复算](tide/README.zh.md) · [Lean 条件归约](tide/formal/Transfer.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
 
-整数程序重新核对了全部 1,295,600 行的两个端点。Lean 编译程序逐行复查，内核另行核验了第 103 行的取等运算。定理 `Sail.tetrahedron_of_rows` 仍假设同一行函数满足 `Priced` 和 `Decomposes`。目录生成与期望展开尚未完成端到端形式化。这里不作排名判断。
+整数程序重新核对了全部 1,295,600 行的两个端点。Lean 编译程序逐行复查，内核另行核验了第 145 行的取等运算。定理 `Tide.tetrahedron_of_rows` 仍假设同一行函数满足 `Priced` 和 `Decomposes`。目录生成与期望展开尚未完成端到端形式化。
 
 ### 只做有正收益的翻转，能找到全局最优吗？
 

@@ -33,6 +33,7 @@ Anxin Tian and Huiwen Yang, HKUST
 
 |Date|Upper bound|Proof and verification|
 |---|---:|---|
+|2026-12-16|0.557263479491|[Refitted seven-position certificate](../tide/README.md)|
 |2026-12-16|0.557273690317|[Seven positions](../sail/README.md)|
 |2026-12-15|0.557459921942|[Joint certificate](../fusion/README.md)|
 |2026-12-14|0.557463655395|[Affine certificate](../affine/README.md)|
