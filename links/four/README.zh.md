@@ -1,5 +1,7 @@
 # 四点共度凸包、四字母有序表与第四个负特征值
 
+[后续的四字母与谱几何证明](../quad/README.zh.md)在普通极值性下排除了共度中心核恰为秩三的情形。第四个正谱方向趋零已足以推出密度与编辑稳定性。
+
 [三点判据与极限论证](../tilt/README.zh.md) · [Lean 定义](Four.lean) · [计算定理](Proof.lean) · [独立复算](audit.py) · [标量枚举](check.cpp) · [日志](verification.log)
 
 [五点组的后续判据](../swaps/README.zh.md)给出权重必须满足两条独立子集等式的条件。

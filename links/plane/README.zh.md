@@ -1,5 +1,7 @@
 # 第三个正特征值趋零时的普通四面体极值序列
 
+[后续的四字母与谱几何证明](../quad/README.zh.md)在普通极值性下排除了共度中心核恰为秩三的情形。第四个正谱方向趋零已足以推出密度与编辑稳定性。
+
 [后续三点平衡定理](../coupled/README.zh.md)使用普通极值性和线性多个不交的低误差三点组即可推出密度结论。无需第二目标、谱秩限制或链接图案假设。
 
 [三字母表的证明](Table.zh.md) · [有序表抽样](../twoletters/Reduction.zh.md) · [谱极限](../trace/README.zh.md) · [Lean 和 Python 核验](verification.log)
