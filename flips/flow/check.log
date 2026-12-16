@@ -1,0 +1,41 @@
+3 1 8 0 0 0
+4 1 16 3 3 0
+5 1 32 10 7 0
+6 1 64 21 0 0
+7 4 512 269 83 6
+8 6 1536 938 270 4
+9 2 1024 639 0 0
+10 20 20480 14968 2597 76
+11 40 81920 63826 8945 75
+12 4 16384 12920 0 0
+13 138 1130496 960930 76883 848
+Nine-point best gain 1
+381304 rotations, 1143912 flow tests passed
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'JointFlow.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlow.strictCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlow.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlow.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlow.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlow.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlow.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.identity' does not depend on any axioms
+'Batch.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.compatibleLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.stage0' depends on axioms: [propext]
+'Nine.initial' depends on axioms: [propext]
+'Nine.stage1' depends on axioms: [propext]
+'Nine.edit1' depends on axioms: [propext]
+'Nine.stage2' depends on axioms: [propext]
+'Nine.edit2' depends on axioms: [propext]
+'Nine.stage3' depends on axioms: [propext]
+'Nine.edit3' depends on axioms: [propext]
+'Nine.stage4' depends on axioms: [propext]
+'Nine.edit4' depends on axioms: [propext]
+'Nine.stage5' depends on axioms: [propext]
+'Nine.edit5' depends on axioms: [propext]
+'Nine.escape' depends on axioms: [propext]
+'checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+PASS
