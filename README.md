@@ -6,6 +6,23 @@ The Hong Kong University of Science and Technology (HKUST)<br>
 
 [中文说明](README.zh.md) · [Ordinary density certificate](sail/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
 
+<!-- bounds:start -->
+## Turán tetrahedron density · International comparison of public upper bounds
+
+2026-12-16 · Smaller is stronger. One entry per team, ordinary density only. Fractions are rounded up to 12 decimals. Coverage is limited to the public sources below.
+
+|Rank|Upper bound|Authors|Proof and scope|
+|---:|---:|---|---|
+| **1** | **0.557273690317** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · conditional Lean proof](sail/README.md)** |
+| 2 | 0.557466816168 | Brian Daley | [Rational certificate](https://github.com/brian-egra/turan-tetrahedron-0557467) |
+| 3 | 0.557522 | Bernard Lidický, Jan Volec | [Table 2, upper bound](https://arxiv.org/pdf/2610.33850#page=4) |
+| 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [Theorem 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
+| 5 | 0.561464687226 | Bitter Lemma | [Exact threshold](https://github.com/bitterlemma/erdos-500) |
+| 6 | 0.5615 | Rahil Baber | [Section 5.1](https://arxiv.org/pdf/1201.3587#page=14) |
+
+**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. This project still needs Lean proofs of catalogue coverage and the expectation expansion. [Ranking checks](comparison/README.md)
+<!-- bounds:end -->
+
 ## Four points, three questions
 
 Write A, B, C and D on a sheet of paper. Circle any three letters to pick a **face**. Order does not matter, so ABC and CBA are the same face. Four points give four possible faces. Together they form a **tetrahedron**, a triangular pyramid.
@@ -98,6 +115,8 @@ $$
 Both endpoints were recomputed for all 1,295,600 rows. A compiled Lean program checked each row and the kernel separately checked the equality arithmetic on row 103. The theorem `Sail.tetrahedron_of_rows` still assumes `Priced` and `Decomposes` for one row function. Catalogue generation and the expectation expansion are outside the formal proof. We make no record claim.
 
 ### Can profitable flips find a global optimum?
+
+[Two tests of greedy updates](flips/README.md) start at the fixed-pair optimum. On nine vertices, taking a largest gain at every step can stop at 52 faces when 54 are possible. On arbitrarily large instances, strictly profitable moves can lead to a suboptimal strict local maximum. [Nine-point Lean checks](flips/Nine.lean) · [Eleven-type Lean checks](flips/Trap.lean)
 
 On 12 points there is a tetrahedron-free example with 118 faces. Removing just one face cannot unlock any new face. Removing two particular faces unlocks four. Another valid choice on the same 12 points has 136 faces. [Example and proof for all sizes](sail/Flips.md) · [Lean checks](sail/formal/Flip.lean)
 

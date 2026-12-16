@@ -1,0 +1,16 @@
+'Nine.stage0' depends on axioms: [propext]
+'Nine.initial' depends on axioms: [propext]
+'Nine.stage1' depends on axioms: [propext]
+'Nine.edit1' depends on axioms: [propext]
+'Nine.stage2' depends on axioms: [propext]
+'Nine.edit2' depends on axioms: [propext]
+'Nine.stage3' depends on axioms: [propext]
+'Nine.edit3' depends on axioms: [propext]
+'Nine.stage4' depends on axioms: [propext]
+'Nine.edit4' depends on axioms: [propext]
+'Nine.stage5' depends on axioms: [propext]
+'Nine.edit5' depends on axioms: [propext]
+
+real	0m8.192s
+user	0m8.157s
+sys	0m0.199s

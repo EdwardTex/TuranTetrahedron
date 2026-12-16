@@ -6,6 +6,23 @@
 
 [English](README.md) · [一般密度证书](sail/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
 
+<!-- bounds:start -->
+## 普通 Turán 四面体密度 · 国际公开上界排名
+
+2026-12-16 · 按所列论文或公开证书的数值从小到大排列，每组作者列一项。分数向上取整至 12 位小数。仅比较普通密度，未穷尽全球结果。
+
+|排名|上界|作者|证明与核验范围|
+|---:|---:|---|---|
+| **1** | **0.557273690317** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 条件证明](sail/README.zh.md)** |
+| 2 | 0.557466816168 | Brian Daley | [有理数证书](https://github.com/brian-egra/turan-tetrahedron-0557467) |
+| 3 | 0.557522 | Bernard Lidický, Jan Volec | [表 2 上界列](https://arxiv.org/pdf/2610.33850#page=4) |
+| 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [定理 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
+| 5 | 0.561464687226 | Bitter Lemma | [精确阈值](https://github.com/bitterlemma/erdos-500) |
+| 6 | 0.5615 | Rahil Baber | [第 5.1 节](https://arxiv.org/pdf/1201.3587#page=14) |
+
+**另有报告值 0.55733。** Katsuki Fujisawa、Aldo Kiem、Sebastian Pokutta、Christoph Spiegel 的结果来自[表 2 和文献 30](https://arxiv.org/pdf/2610.33850#page=4)所列私人通信。未找到公开证明，单列供比较。本项目仍需补全 Lean 的目录与期望展开证明。[排名核对](comparison/README.md)
+<!-- bounds:end -->
+
 ## 四个点，三个问题
 
 在纸上写下 A、B、C、D。每次圈出三个点，就选了一个**面**。比如 ABC 和 CBA 是同一个面。四个点一共能选出四个面，集齐它们就拼成了一个**四面体**。
@@ -98,6 +115,8 @@ $$
 整数程序重新核对了全部 1,295,600 行的两个端点。Lean 编译程序逐行复查，内核另行核验了第 103 行的取等运算。定理 `Sail.tetrahedron_of_rows` 仍假设同一行函数满足 `Priced` 和 `Decomposes`。目录生成与期望展开尚未完成端到端形式化。这里不作排名判断。
 
 ### 只做有正收益的翻转，能找到全局最优吗？
+
+[九点反例与任意规模构造](flips/README.zh.md)从固定点对的最优起点出发。9 个点时，每步都取当前最大收益仍可能停在 52 个面，而 54 个面可行。任意大规模下，只接受严格增益也可能走到无法再改进的较差终点。[九点 Lean 检查](flips/Nine.lean) · [十一类 Lean 检查](flips/Trap.lean)
 
 12 个点上有一张 118 面的无四面体三图。只准删一个旧面时，任何新面都加不进去。若同时删两个特定的面，就能加进四个。同样的 12 个点上还有一张 136 面的合法三图。[例子及任意规模的证明](sail/Flips.md#动态翻转的局部最优障碍) · [Lean 核验](sail/formal/Flip.lean)
 

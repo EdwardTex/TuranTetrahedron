@@ -1,0 +1,15 @@
+'Trap.table' depends on axioms: [propext]
+'Trap.saturated' depends on axioms: [propext]
+'Trap.degrees' depends on axioms: [propext]
+'Trap.affine' depends on axioms: [propext, Quot.sound]
+'Trap.gain' depends on axioms: [propext, Quot.sound]
+'Trap.direction0' depends on axioms: [propext]
+'Trap.direction1' depends on axioms: [propext]
+'Trap.direction2' depends on axioms: [propext]
+'Trap.direction3' depends on axioms: [propext]
+'Trap.direction4' depends on axioms: [propext]
+'Trap.direction5' depends on axioms: [propext]
+
+real	0m22.141s
+user	0m21.564s
+sys	0m0.579s

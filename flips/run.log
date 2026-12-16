@@ -1,0 +1,28 @@
+pair 0 0 strict margin at 3 1
+pair 0 1 strict margin at 3 1
+pair 0 2 strict margin at 3 3
+pair 0 3 strict margin at 3 2
+pair 0 4 strict margin at 3 3
+pair 0 5 strict margin at 3 1
+pair 0 6 strict margin at 3 1
+pair 0 7 strict margin at 3 3
+pair 0 8 strict margin at 3 2
+pair 0 9 strict margin at 3 3
+pair 0 10 strict margin at 3 1
+99 11 start 9313 steps 2173 min gain 7 final 82863
+99 3 start 9313 steps 2017 min gain 31 final 88209
+132 11 start 16771 steps 3940 min gain 10 final 197208
+132 3 start 16771 steps 3656 min gain 42 final 210056
+165 11 start 26407 steps 6229 min gain 13 final 386100
+165 3 start 26407 steps 5779 min gain 53 final 411400
+0 43 3 ((2, 6), (3, 4, 5, 7, 8)) drop [(0, 2, 6), (1, 2, 6)] add [(2, 3, 6), (2, 4, 6), (2, 5, 6), (2, 6, 7), (2, 6, 8)]
+1 46 2 ((2, 8), (3, 4, 5, 6, 7)) drop [(0, 2, 8), (1, 2, 8)] add [(2, 3, 8), (2, 4, 8), (2, 5, 8), (2, 7, 8)]
+2 48 2 ((5, 7), (3, 4, 6, 8)) drop [(0, 5, 7), (1, 5, 7)] add [(3, 5, 7), (4, 5, 7), (5, 6, 7), (5, 7, 8)]
+3 50 1 ((3, 4), (6, 7, 8)) drop [(0, 3, 4), (1, 3, 4)] add [(3, 4, 6), (3, 4, 7), (3, 4, 8)]
+4 51 1 ((0, 1), (2, 6)) drop [] add [(0, 1, 6)]
+5 52 0
+balanced 54
+
+real	0m4.563s
+user	0m4.514s
+sys	0m0.015s
