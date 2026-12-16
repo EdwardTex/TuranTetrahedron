@@ -1,0 +1,11 @@
+order, full, delete one: [(3, 1, 0), (4, 1, 0), (5, 1, 0), (6, 1, 0), (7, 3, 1), (8, 6, 0), (9, 2, 0), (10, 18, 2), (11, 36, 4), (12, 4, 0), (13, 108, 30)]
+22 faces, 3 states, impossible, nodes 95
+23 faces, 7 states, impossible, nodes 3127
+21 vertices, valid double orientation, D-only arcs present
+No seven-state assignment: 37 graphs, 25302983 nodes
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'case_13_137' depends on axioms: [propext]
+'Overlap.price' does not depend on any axioms
+'Overlap.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

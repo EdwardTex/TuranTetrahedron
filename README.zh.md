@@ -122,7 +122,7 @@ $$
 
 [3 至 13 点的 218 个极值同构类共有的三点结构](compensation/README.zh.md) · [Lean 条件性上界](compensation/Anchors.lean) · [无需定向的判据](compensation/Raw.lean)
 
-[218 个极值类的链接二染色](links/mixed/catalogue/README.zh.md) · [混合三角形补偿](links/mixed/README.zh.md) · [七点诱导构型与一般极值序列](links/README.zh.md) · [缺失三环的匹配及联合翻转](links/Cycles.zh.md) · [保面数翻转](links/Trades.zh.md) · [由跨组共邻域恢复有序构造](rows/README.zh.md)
+[至多删一点后精确恢复与双定向界](links/mixed/overlap/README.zh.md) · [218 个极值类的链接二染色](links/mixed/catalogue/README.zh.md) · [混合三角形补偿](links/mixed/README.zh.md) · [七点诱导构型与一般极值序列](links/README.zh.md) · [缺失三环的匹配及联合翻转](links/Cycles.zh.md) · [保面数翻转](links/Trades.zh.md) · [由跨组共邻域恢复有序构造](rows/README.zh.md)
 
 ### 只做有正收益的翻转，能找到全局最优吗？
 
