@@ -1,0 +1,31 @@
+3 1 0
+4 1 0
+5 1 1
+6 1 0
+7 4 4
+8 6 6
+9 2 0
+10 20 20
+11 40 40
+12 4 0
+13 138 137
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Inlet.overlap' does not depend on any axioms
+'Inlet.localAccount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.tailCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.three' does not depend on any axioms
+'Inlet.floorCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inlet.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'allCases' depends on axioms: [propext]
+PASS
