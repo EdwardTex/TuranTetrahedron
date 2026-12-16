@@ -13,3 +13,9 @@ The [proof draft](README.zh.md) uses an exchangeable limit, pairs sampled in sma
 In the [catalogue](roots.txt) of 218 extremal classes through 13 vertices, eight classes contain the patterns. In each, one equal-size pair-neighborhood replacement removes every occurrence and increases the sum of squared codegrees. The [11-type local optimum](../flips/README.md) shows that single-pair optimality alone cannot imply this reduction.
 
 Run `bash links/verify.sh`. Lean checks the 27 labeled orientations, local pricing, finite weighted bounds and parts of a separate single-link criterion. The exchangeable-limit argument, measurable selections, extraction, editing and application of hereditary testing are mathematical arguments in the report. The proof is not formalized end to end. No priority claim is made.
+
+## Joint cycle insertions
+
+[Chinese proof and checks](Cycles.zh.md). In every finite maximum-size example, orient any subset of pairs without digons or a source on a present triple. Each missing directed triangle can be matched to a distinct present triple with exactly one arc, in a common four-set blocked by that triple. This holds even when one such face per blocker is prescribed in advance. A [seven-vertex example](joint.py) passes every single-pair optimization test but admits a joint gain of one, inserting three cycles at a cost of two faces.
+
+A separate conditional argument allows the seven-vertex cycle pattern while replacing three of the other seven-vertex exclusions by stronger six-vertex exclusions. It requires convergence to the unrestricted optimum. Lean checks the abstract matching theorem, local cases, finite weighted packing and the seven-vertex example. The limit and equality arguments remain on paper.

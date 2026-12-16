@@ -1,0 +1,13 @@
+5 1 occurrences [] classes []
+6 1 occurrences [] classes []
+7 4 occurrences [] classes []
+8 6 occurrences [] classes []
+9 2 occurrences [] classes []
+10 20 occurrences [('R3', 2)] classes [('R3', 2)]
+11 40 occurrences [('R3', 2)] classes [('R3', 2)]
+12 4 occurrences [] classes []
+13 138 occurrences [('1', 24), ('R3', 84)] classes [('1', 22), ('R3', 30)]
+All repeated-type tests passed. Seven: [((0, 1, 1, 2, 2, 3, 3), 'cycle')]
+[2, 1, 1, 1] 57/125 -> 51/125 gain -6/125
+[1, 1, 1, 1] 15/32 -> 15/32 gain 0
+[1, 1, 1, 2] 57/125 -> 63/125 gain 6/125
