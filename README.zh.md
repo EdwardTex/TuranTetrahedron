@@ -122,6 +122,8 @@ $$
 
 [3 至 13 点的 218 个极值同构类共有的三点结构](compensation/README.zh.md) · [Lean 条件性上界](compensation/Anchors.lean) · [无需定向的判据](compensation/Raw.lean)
 
+[七点诱导构型与一般极值序列](links/README.zh.md) · [保面数翻转](links/Trades.zh.md) · [由跨组共邻域恢复有序构造](rows/README.zh.md)
+
 ### 只做有正收益的翻转，能找到全局最优吗？
 
 [九点反例与任意规模构造](flips/README.zh.md)从固定点对的最优起点出发。9 个点时，每步都取当前最大收益仍可能停在 52 个面，而 54 个面可行。任意大规模下，只接受严格增益也可能走到无法再改进的较差终点。[九点 Lean 检查](flips/Nine.lean) · [十一类 Lean 检查](flips/Trap.lean)

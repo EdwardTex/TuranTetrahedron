@@ -1,0 +1,15 @@
+# Seven induced hypergraphs in the tetrahedron problem
+
+[中文证明稿](README.zh.md) · [Single-link bounds](One.zh.md) · [Trades and obstruction](Trades.zh.md) · [Reproduce](verify.sh) · [Log](verification.log)
+
+Take a root and three pairs. The link of the root is the octahedral graph with these pairs as parts. Triples meeting all three parts are absent. On the three parts choose an orientation, allowing nonedges. A whole pair from part $i$ together with one vertex of part $j$ is a face precisely for $i\to j$. These rules specify all 35 triples and give [seven isomorphism classes](seven.txt).
+
+**Result for sequences approaching the unrestricted extremal density.** If a tetrahedron-free sequence has density tending to $\pi(K_4^{(3)})$ and the induced densities of all seven classes tend to zero, then $\pi(K_4^{(3)})=5/9$. After removing at most two vertices, the sequence has vanishing normalized edit distance to [ordered sign words](../rows/README.md). In particular, a strict violation of the conjecture would force a uniformly positive combined density of the seven classes in every sufficiently large graph sufficiently close to the unrestricted optimum.
+
+**Open step.** We do not know how to rule out this positive density. The proof needs optimality in the unrestricted problem when changing a vertex link. It gives no standalone $5/9$ bound for the induced avoidance problem.
+
+The [proof draft](README.zh.md) uses an exchangeable limit, pairs sampled in small cells, and a weighted inequality for oriented pairs. A triangle remaining in a link after removing incoming neighbors produces one of the seven patterns by duplicating its vertices. Equality forces the unoriented pairs to behave as an equivalence relation. Hereditary property testing and the earlier ordering argument give stability.
+
+In the [catalogue](roots.txt) of 218 extremal classes through 13 vertices, eight classes contain the patterns. In each, one equal-size pair-neighborhood replacement removes every occurrence and increases the sum of squared codegrees. The [11-type local optimum](../flips/README.md) shows that single-pair optimality alone cannot imply this reduction.
+
+Run `bash links/verify.sh`. Lean checks the 27 labeled orientations, local pricing, finite weighted bounds and parts of a separate single-link criterion. The exchangeable-limit argument, measurable selections, extraction, editing and application of hereditary testing are mathematical arguments in the report. The proof is not formalized end to end. No priority claim is made.
