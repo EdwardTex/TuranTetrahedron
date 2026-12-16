@@ -1,0 +1,17 @@
+n   no exception   one exception
+3 1 0
+4 1 0
+5 1 0
+6 1 0
+7 3 1
+8 6 0
+9 2 0
+10 18 2
+11 36 4
+12 4 0
+13 108 30
+PASS all 218 certificates
+n=7 idx=3, noncyclic mixed triangles and numbers of orientations [(1, 24), (2, 186), (3, 250), (4, 432), (5, 498), (6, 366), (7, 264), (8, 216), (9, 80), (10, 24)]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'g13_137' depends on axioms: [propext]
+PASS all 218 Lean evaluations

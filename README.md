@@ -122,7 +122,7 @@ $$
 
 [Three anchors in all 218 extremal classes through 13 vertices](compensation/README.md) · [Conditional bound in Lean](compensation/Anchors.lean) · [Test without an orientation](compensation/Raw.lean)
 
-[Seven induced patterns in extremal sequences](links/README.md) · [Matching missing cycles](links/Cycles.zh.md) · [Recovering ordered sign words from pair neighborhoods](rows/README.md)
+[Link colourings on 218 classes](links/mixed/catalogue/README.zh.md) · [Mixed triangles](links/mixed/README.zh.md) · [Seven induced patterns in extremal sequences](links/README.md) · [Matching missing cycles](links/Cycles.zh.md) · [Recovering ordered sign words from pair neighborhoods](rows/README.md)
 
 ### Can profitable flips find a global optimum?
 

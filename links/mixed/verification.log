@@ -1,0 +1,13 @@
+s 3 p 1281/4913 Q 115/289 b,e,T,C numerators 4 16 32 48
+s 4 p 117/400 Q 2/5 b,e,T,C numerators 4 16 32 48
+s 12 p 9129/21296 Q 46/121 b,e,T,C numerators 4 16 32 48
+s 100 p 3930057/7304528 Q 2026/5929 b,e,T,C numerators 4 16 32 48
+s 1000 p 3768000057/6804144128 Q 189001/565504 b,e,T,C numerators 4 16 32 48
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Mixed.missing' does not depend on any axioms
+'Mixed.holes' does not depend on any axioms
+'Mixed.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS mixed-triangle checks

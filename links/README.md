@@ -19,3 +19,9 @@ Run `bash links/verify.sh`. Lean checks the 27 labeled orientations, local prici
 [Chinese proof and checks](Cycles.zh.md). In every finite maximum-size example, orient any subset of pairs without digons or a source on a present triple. Each missing directed triangle can be matched to a distinct present triple with exactly one arc, in a common four-set blocked by that triple. This holds even when one such face per blocker is prescribed in advance. A [seven-vertex example](joint.py) passes every single-pair optimization test but admits a joint gain of one, inserting three cycles at a cost of two faces.
 
 A separate conditional argument allows the seven-vertex cycle pattern while replacing three of the other seven-vertex exclusions by stronger six-vertex exclusions. It requires convergence to the unrestricted optimum. Lean checks the abstract matching theorem, local cases, finite weighted packing and the seven-vertex example. The limit and equality arguments remain on paper.
+
+## One common exceptional vertex
+
+In all 218 extremal classes through order 13, there is a partial orientation without digons in which every outdegree is a floor or ceiling of $n/3$ and every out-neighborhood is independent in its link. Remove the incoming neighbors from each link. All resulting graphs can be made bipartite by skipping at most one common vertex as a leaf. That vertex is still tested as a root. [Certificates and verification](mixed/catalogue/README.zh.md).
+
+The [weighted estimate](mixed/README.zh.md) permits even a different exceptional set for each link, with total size $o(n^2)$, and requires only that the remaining mixed triangles be directed cycles. With minimum outdegree at least $n/4$ and average outdegree at least $n/3-o(n)$ this would give the desired asymptotic upper bound. Existence on an unbounded sequence of actual extremizers is open.
