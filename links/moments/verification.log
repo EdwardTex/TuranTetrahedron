@@ -1,0 +1,39 @@
+star 216p [48, 0, 0, 0] 1296S [88, 0, 8, 0, 0] max |216B| 0 max |6K| 1
+stair 216p [120, 0, 0, 0] 1296S [420, 0, 24, 0, -12] max |216B| 2 max |6K| 1
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Line.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Line.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Example.starBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+3 1 1 1 0.001617
+4 4 3 1 0.001694
+5 10 6 1 0.001731
+6 82 35 8 0.001923
+7 2609 949 90 0.0054
+8 19154 2067 349 0.020661
+9 320434 6690 1365 0.150621
+10 1814137 8754 1174 0.872229
+11 8965822 16350 2772 5.37396
+12 49092210 28840 4974 34.4958
+13 77444898 1036 138 87.4802
+order, graphs, 2-point witnesses, 4-point witnesses: 3 1 1 0
+order, graphs, 2-point witnesses, 4-point witnesses: 4 1 1 0
+order, graphs, 2-point witnesses, 4-point witnesses: 5 1 1 0
+order, graphs, 2-point witnesses, 4-point witnesses: 6 1 1 0
+order, graphs, 2-point witnesses, 4-point witnesses: 7 4 3 1
+order, graphs, 2-point witnesses, 4-point witnesses: 8 6 6 0
+order, graphs, 2-point witnesses, 4-point witnesses: 9 2 2 0
+order, graphs, 2-point witnesses, 4-point witnesses: 10 20 20 0
+order, graphs, 2-point witnesses, 4-point witnesses: 11 40 40 0
+order, graphs, 2-point witnesses, 4-point witnesses: 12 4 4 0
+order, graphs, 2-point witnesses, 4-point witnesses: 13 138 138 0
+'checkCatalogue' depends on axioms: [propext, Lean.ofReduceBool]
+PASS
+
+real	2m45.392s
+user	2m20.457s
+sys	0m1.879s

@@ -1,0 +1,12 @@
+matrix identities checked on 127 sign words up to seven rows
+'Twins.rules' does not depend on any axioms
+'Twins.neighbours' does not depend on any axioms
+'Row.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row.constantPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m12.940s
+user	0m4.148s
+sys	0m0.652s
