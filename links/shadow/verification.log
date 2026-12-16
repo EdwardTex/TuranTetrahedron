@@ -1,0 +1,15 @@
+T5 labellings 30 sum with complete support 768
+PASS 5691 labelled pairs, 131 orbits, 34 with zero sum
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'checked' does not depend on any axioms
+'Budget.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.localIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shadow.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shadow.fiveTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shadow.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shadow.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shadow.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shadow.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
