@@ -1,0 +1,2 @@
+n=12 graphs=4 partitions=23100 minima [146,149] minRaw 170 minRainbow 34 witness 3 counts 34 0 6 masks 90 804 3201
+n=13 graphs=138 partitions=10360350 minima [218,229] minRaw 237 minRainbow 30 witness 105 counts 33 27 7 masks 1038 2097 4544

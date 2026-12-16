@@ -4,6 +4,8 @@
 
 All 218 extremal isomorphism classes on 3 through 13 vertices admit the following certificate. Its existence at arbitrarily large orders is **open**. The ordinary Turán density bound remains unchanged.
 
+[Transversal faces in every equal cut](../anchor/README.md) gives a necessary condition for all ordinary face maximizers and studies the limits of a single anchor distribution under reweighting.
+
 ## A criterion using three pairs
 
 [Proof in Chinese](Pairs.zh.md) · [Lean](Pair.lean) · [Tests](pivot.py)
