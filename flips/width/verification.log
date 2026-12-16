@@ -1,0 +1,45 @@
+Maximum sets, original first: [[42, 21, 517, 641], [1925, 1923], [234], [981], [1000], [917, 693], [1372, 1365], [1086], [1402], [1082], [1986, 1985]]
+Positive local cases: [(21, 10), (517, 8), (641, 6), (641, 8)]
+Active edges, allocations after normalizing a largest class to 0, best times 2520
+1 1 -2520
+2 11 -2520
+3 57 0
+4 197 0
+5 552 0
+6 1460 0
+7 3855 0
+8 9962 1260
+9 24667 0
+Checked 3060 four-label multisets, rewritten = False
+Checked 3060 four-label multisets, rewritten = True
+PASS 99 vertices: [82863, 82864] [82863, 82908] expected gain 112/3
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Width.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.cycleEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.identity' does not depend on any axioms
+'Batch.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.compatibleLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trap.table' depends on axioms: [propext]
+'Trap.saturated' depends on axioms: [propext]
+'Trap.degrees' depends on axioms: [propext]
+'Trap.affine' depends on axioms: [propext, Quot.sound]
+'Trap.gain' depends on axioms: [propext, Quot.sound]
+'Trap.direction0' depends on axioms: [propext]
+'Trap.direction1' depends on axioms: [propext]
+'Trap.direction2' depends on axioms: [propext]
+'Trap.direction3' depends on axioms: [propext]
+'Trap.direction4' depends on axioms: [propext]
+'Trap.direction5' depends on axioms: [propext]
+'Width.localTable' depends on axioms: [propext]
+'Width.targets' depends on axioms: [propext]
+'Width.row10' depends on axioms: [propext]
+'Escape.allLabels' depends on axioms: [propext]
+'Escape.rows' depends on axioms: [propext]
+'Escape.ten' does not depend on any axioms
+'Escape.at99' does not depend on any axioms
+PASS
