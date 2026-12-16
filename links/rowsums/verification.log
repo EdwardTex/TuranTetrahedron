@@ -1,0 +1,22 @@
+Diagonal choices, table count 6 9468
+All lines and quadruples passed. Uniform group density 372 /729
+n, classes, min/max qualifying faces, disjoint packing counts 4 1 3 3 {1: 1}
+n, classes, min/max qualifying faces, disjoint packing counts 5 1 5 5 {1: 1}
+n, classes, min/max qualifying faces, disjoint packing counts 6 1 8 8 {2: 1}
+n, classes, min/max qualifying faces, disjoint packing counts 7 4 6 12 {2: 4}
+n, classes, min/max qualifying faces, disjoint packing counts 8 6 6 18 {2: 6}
+n, classes, min/max qualifying faces, disjoint packing counts 9 2 9 27 {3: 2}
+n, classes, min/max qualifying faces, disjoint packing counts 10 20 8 36 {2: 10, 3: 10}
+n, classes, min/max qualifying faces, disjoint packing counts 11 40 4 48 {1: 2, 2: 15, 3: 23}
+n, classes, min/max qualifying faces, disjoint packing counts 12 4 10 64 {4: 4}
+n, classes, min/max qualifying faces, disjoint packing counts 13 138 8 80 {2: 21, 3: 89, 4: 28}
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'allCases' depends on axioms: [propext, Lean.ofReduceBool]
+'Diagonal.dichotomy' depends on axioms: [propext, Lean.ofReduceBool]
+'Lagoon.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lagoon.rowCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lagoon.overlap' depends on axioms: [propext]
+'Lagoon.memberships' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lagoon.packingCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lagoon.repeatCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
