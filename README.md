@@ -120,6 +120,8 @@ $$
 
 [Sharp link bounds for two layers and a reweighting inequality](loom/README.md) · [Lean upper bound](loom/Local.lean) · [Sharpness](loom/Lower.lean)
 
+[Three anchors in all 218 extremal classes through 13 vertices](compensation/README.md) · [Conditional bound in Lean](compensation/Anchors.lean) · [Test without an orientation](compensation/Raw.lean)
+
 ### Can profitable flips find a global optimum?
 
 [Two tests of greedy updates](flips/README.md) start at the fixed-pair optimum. On nine vertices, taking a largest gain at every step can stop at 52 faces when 54 are possible. On arbitrarily large instances, strictly profitable moves can lead to a suboptimal strict local maximum. [Nine-point Lean checks](flips/Nine.lean) · [Eleven-type Lean checks](flips/Trap.lean)
