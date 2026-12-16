@@ -1,0 +1,31 @@
+3 1 3 0 0
+4 1 4 0 0
+5 1 5 0 0
+6 1 6 0 0
+7 4 28 0 0
+8 6 48 0 0
+9 2 18 0 0
+10 20 200 0 0
+First stalled choice 11 24 1 ({0, 10, 3}, {9, 2, 4}, [6, 7], [5, 8]) success {0, 8, 5} {2, 4, 6} [3, 7, 9, 10]
+11 40 440 2 4
+12 4 48 0 0
+13 138 1794 6 8
+Links: 2594
+11 vertices, graph 24, root 1: exact matching deficits 1 and 0
+5c48a257b527733e3b6e9a303355948181c98a66ada4e1a89e0621501131ec56  3.dat
+86c54cdd76e9b7cd666bea5efc98e0da844ab8baee4eb134bbf90357c5cecab0  4.dat
+c452258649a763204c3a335e882dbb5c9ed89b65b12e1e694d8893d2e85b8880  5.dat
+362bcea5ae307fd97132b1ceb5c84d0510b52f24d00fdeaedd4e33e91377cb89  6.dat
+cfcac2303480e810d9b64fd8c1cc1280caec3746d084b6686d28fee2ea914575  7.dat
+81f5a3e66d38e5b40785b0a2157bfd53321a67be26725e48f91d819f445259b7  8.dat
+4cfe1821f31d44ee9902638229189dfc404fc0cb0992a8a02ede9fc24c1f34ee  9.dat
+6fff0dd76f1c9951aa6898471a2e51a1d8556160a2470d31ee7b8272daa11003  10.dat
+449bf9f46302d771720761af8606e87f54b673cf75db2ff57c47629705261325  11.dat
+9a3c504db510d1a5289a7bd47b46577b0a431076125c3f0b665a65d453f5bf2e  12.dat
+e03e95615cf0d7a5208913d88477718a1dee17f194f9ecdb6df8591a1f05c660  13.dat
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Peel.linkBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peel.cloneBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peel.stuck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'case_13_137' depends on axioms: [propext]
+PASS

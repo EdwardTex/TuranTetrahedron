@@ -1,5 +1,7 @@
 # 七点诱导子图与一般极值序列的结构
 
+[2,594 个链接的完全二部子图与缺边分配](peel/README.zh.md)
+
 [218 张极值图的单弧重建、点对价格与联合复制](valve/README.zh.md)
 
 [English](README.md) · [218 个最优解均避开的八点与十二点图案](cliques/README.zh.md) · [链接二染色证书](mixed/catalogue/README.zh.md) · [混合三角形补偿](mixed/README.zh.md) · [单根的独立判据](One.zh.md) · [缺失三环的匹配及联合翻转](Cycles.zh.md) · [掩码与等面数翻转](Trades.zh.md) · [目录逐图数据](roots.txt) · [重算](verify.sh) · [日志](verification.log)
