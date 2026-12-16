@@ -1,0 +1,19 @@
+groups used: [(1, 3), (2, 47), (3, 168)]
+three layers: 405/729, link independence 3/9, positive pivots 6 9/2 4 3 3 9/4
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'TraceRule.opposite' depends on axioms: [propext, Quot.sound]
+'TraceRule.corners' does not depend on any axioms
+'TraceRule.rectangle' does not depend on any axioms
+'TraceRule.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.rodl' does not depend on any axioms
+'TraceRule.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.supportDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.linkGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.signCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.traceGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceRule.integerTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

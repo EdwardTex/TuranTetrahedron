@@ -1,0 +1,3 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'sixStepCheck' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+PASS 8132 orientations, 39962 candidates, 39959 weight contradictions, 2 degree contradictions, 1 flat direction
