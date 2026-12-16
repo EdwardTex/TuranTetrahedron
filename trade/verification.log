@@ -1,0 +1,60 @@
+old Q -20 cubic 36 numerator 5460
+new Q 2 cubic 15 numerator 5571
+positive leading minors [6, 20, 66, 205, 476, 1104, 2560, 5936, 5980, 5819]
+nonzero signed unit directions 25652
+word length 1 cases 2 scores 3 3
+word length 2 cases 4 scores 120 120
+word length 3 cases 8 scores 744 756
+word length 4 cases 16 scores 2580 2640
+word length 5 cases 32 scores 6645 6825
+word length 6 cases 64 scores 14268 14688
+word length 7 cases 128 scores 27090 27930
+word length 8 cases 256 scores 47064 48576
+0 11499247 0 125 0 0 0 0 0 1000
+1 9083758 1 0 0 0 0 0 216 0
+2 7749920 0 0 0 1 0 27 0 0
+3 8150616 0 0 8 0 27 0 0 0
+4 7933817 0 0 0 1 6 8 0 0
+5 7490099 0 0 1 0 1 6 0 0
+6 7689735 0 1 0 0 0 0 15 1
+7 8595980 1 0 0 0 0 0 27 27
+3 1 1 1 0.001001
+4 4 3 1 0.001074
+5 10 6 1 0.001127
+6 82 35 8 0.001289
+7 2609 949 90 0.004652
+8 19154 2067 349 0.019834
+9 320434 6690 1365 0.10664
+10 1814137 8754 1174 0.524018
+11 8965822 16350 2772 3.12367
+12 49092210 28840 4974 20.0789
+13 77444898 1036 138 50.0433
+3 1 0 3 3 nondecreasing 1 minimum monotone width 0
+4 1 0 15 15 nondecreasing 1 minimum monotone width 0
+5 1 0 47 47 nondecreasing 1 minimum monotone width 0
+6 1 0 120 120 nondecreasing 1 minimum monotone width 0
+direct costs 7 [1, 1, 3, 1, 2, 2]
+7 4 2 231 239 nondecreasing 4 minimum monotone width 2
+8 6 1 430 438 nondecreasing 6 minimum monotone width 1
+direct costs 9 [3]
+9 2 3 744 756 nondecreasing 2 minimum monotone width 3
+10 20 1 1153 1185 nondecreasing 17 minimum monotone width 2
+11 40 1 1746 1794 nondecreasing 40 minimum monotone width 1
+direct costs 12 [3, 3, 6, 6, 3, 3]
+12 4 3 2580 2640 nondecreasing 4 minimum monotone width 3
+matching signatures [7, 52, 136, 605] [(0, 2), (1, 3)]
+13 138 1 3574 3690 nondecreasing 129 minimum monotone width 2
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'TradeWord.free' does not depend on any axioms
+'TradeWord.size' does not depend on any axioms
+'TradeWord.prefixFlip' does not depend on any axioms
+'TradeWord.contributions' does not depend on any axioms
+'Trade.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trade.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trade.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trade.pairDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trade.improvingRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trade.finiteGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TradeEleven.legal' depends on axioms: [propext]
+'TradeEleven.witness' depends on axioms: [propext]
+PASS all checks

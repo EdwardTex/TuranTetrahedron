@@ -73,6 +73,7 @@ struct Graph {
     return true;
   }
 };
+#ifndef TRADE_GRAPH_ONLY
 map<vector<vector<int>>, vector<Graph>> nextg;
 M bit[N][N], star[N];
 int x[128], y[128], n, k, need[N];
@@ -202,3 +203,4 @@ int main() {
          << clock() * 1. / CLOCKS_PER_SEC << endl;
   }
 }
+#endif
