@@ -2,6 +2,8 @@
 
 [小图搜索](check.py) · [Lean 证人检查](Catalogue.lean) · [代数和局部计数](Cost.lean) · [拉丁方枚举](Diagonal.lean) · [独立复查](latin_check.py) · [日志](verification.log)
 
+[后续的平均误差判据](../tilt/README.zh.md)允许不等权，去掉最大共度和邻域交集条件，要求线性多个不交组和第二目标。
+
 ## 1　只需一组三点的判据
 
 设 $H$ 是 $n$ 点无四面体简单三图，$N_{ux}=\{y:uxy\in H\}$，$h_{ux}=|N_{ux}|/n$，$h_{xx}=0$。对三个根组成的集合 $A$，令

@@ -1,0 +1,30 @@
+maximal vectors, tests, distinct, reduced: 171 90 53 6
+(0, 0, 0, 18, 0, 24, 0) 84
+(0, 0, 2, 10, 8, 16, 4) 88
+(0, 0, 4, 14, 4, 14, 5) 86
+(2, 4, 2, 4, 12, 12, 5) 89
+(2, 4, 4, 8, 8, 10, 6) 90
+(6, 6, 6, 6, 6, 6, 6) 90
+4 best (squares,index,packing,face packing) (15, 0, 1, 1) all packings [(1, 1)]
+5 best (squares,index,packing,face packing) (47, 0, 1, 1) all packings [(1, 1)]
+6 best (squares,index,packing,face packing) (120, 0, 2, 2) all packings [(2, 1)]
+7 best (squares,index,packing,face packing) (239, 0, 2, 2) all packings [(2, 4)]
+8 best (squares,index,packing,face packing) (438, 0, 2, 2) all packings [(2, 6)]
+9 best (squares,index,packing,face packing) (756, 0, 3, 3) all packings [(3, 2)]
+10 best (squares,index,packing,face packing) (1185, 0, 3, 3) all packings [(2, 2), (3, 18)]
+11 best (squares,index,packing,face packing) (1794, 0, 3, 3) all packings [(2, 9), (3, 31)]
+12 best (squares,index,packing,face packing) (2640, 0, 4, 4) all packings [(4, 4)]
+13 best (squares,index,packing,face packing) (3690, 0, 4, 4) all packings [(2, 8), (3, 41), (4, 89)]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Shoal.prices' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'ShoalGrid.grid' depends on axioms: [Lean.ofReduceBool]
+'Shoal.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.spinMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.squareMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.lexMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.nullSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shoal.gaps' depends on axioms: [propext]
+'Shoal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
