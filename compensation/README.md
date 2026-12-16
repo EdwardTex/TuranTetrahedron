@@ -16,6 +16,14 @@ $$
 
 Thus on an asymptotically degree-regular sequence one face per graph with pair score sum at least $4/3-o(1)$ would suffice. Existence at unbounded orders for extremizers remains open. For each of the 218 finite classes one can find a face where each external vertex extends two of its pairs and at most two unordered external pairs contribute to the three penalties combined.
 
+## Arbitrary triples and link edits
+
+[Chinese report](Levels.zh.md) · [Witness bound](Witness.lean) · [Edit bound](Edit.lean) · [Tests](levels.py)
+
+For any three anchors, let w and t be the probabilities that a random point extends all three or at least two of the anchor pairs, respectively. The preceding bound holds with right side $3+2wt-w^2$, including when the anchors form a missing triple.
+
+Deleting the equal-index rainbow faces of a layered table gives regular examples approaching $5/9$. The pairs with $B\ge4/9$ form a triangle-free graph of density approaching $1/3$. Reaching link density $5/9-o(1)$ from this graph requires deleting a positive mass of old pairs. The examples fail a [six-position test](Six.lean) for optimality under weight changes. The best average recovery of the deficit by two opposite changes of uniform weights tends to $1/4$ in this family. [Wave.lean](Wave.lean) checks the key quadratic bounds. [Levels.lean](Levels.lean) checks the interval arithmetic. [Integer.lean](Integer.lean) gives contrasting bounds for integral perturbations and windows whose two supports overlap in at most two types. The reduction from the construction, perturbation expansion and limit arguments are written proofs.
+
 ## A common finite property
 
 Orient some pairs without loops or opposite arcs. Write $O_x$ for the out-neighbours of x and $N_{xy}$ for the third vertices completing xy to a face.
@@ -59,7 +67,7 @@ bash compensation/verify.sh
 bash compensation/trap.sh
 ```
 
-The first script uses the pinned environment in [fusion/formal](../fusion/formal/lakefile.toml). It builds the finite catalogues in a temporary directory, reproduces [the orientation masks](orientations.txt), checks them independently and replays nine Lean modules. The second script tests the eleven-type example.
+The first script uses the pinned environment in [fusion/formal](../fusion/formal/lakefile.toml). It builds the finite catalogues in a temporary directory, reproduces [the orientation masks](orientations.txt), checks them independently and replays fifteen Lean modules. The second script tests the eleven-type example.
 
 * [Enumeration](enumerate.cpp) deletes a minimum-degree vertex and extends smaller graphs by all admissible links. The lower cutoff at order s−1 from e faces on s vertices is $e-\lfloor3e/s\rfloor$. Isomorphism is checked by full backtracking inside codegree buckets. Saturation of every target-size representative excludes larger graphs by taking subsets of faces.
 * [Search](find.cpp) assigns rows in order of increasing remaining choices. Each saved line gives n, the zero-based representative and one out-neighbour bitmask per vertex. [Independent checks](verify.py) recover the common face, check all repeated four-position words, and exhaust specific negative tests.

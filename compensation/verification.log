@@ -1,21 +1,21 @@
-3 1 1 1 0.001123
-4 4 3 1 0.001192
-5 10 6 1 0.00123
-6 82 35 8 0.001391
-7 2609 949 90 0.004565
-8 19154 2067 349 0.017259
-9 320434 6690 1365 0.10239
-10 1814137 8754 1174 0.513004
-11 8965822 16350 2772 3.08584
-12 49092210 28840 4974 19.9986
-13 77444898 1036 138 49.9813
+3 1 1 1 0.001005
+4 4 3 1 0.001066
+5 10 6 1 0.001101
+6 82 35 8 0.001239
+7 2609 949 90 0.004402
+8 19154 2067 349 0.017223
+9 320434 6690 1365 0.103378
+10 1814137 8754 1174 0.514676
+11 8965822 16350 2772 3.08415
+12 49092210 28840 4974 19.9534
+13 77444898 1036 138 49.8789
 
-real	0m50.162s
-user	0m49.932s
-sys	0m0.053s
+real	0m50.103s
+user	0m49.847s
+sys	0m0.036s
 
-real	0m0.085s
-user	0m0.085s
+real	0m0.086s
+user	0m0.086s
 sys	0m0.000s
 3 1 1 gaps {0: 1}
 4 3 1 gaps {1: 1}
@@ -33,17 +33,17 @@ obstruction 10 17 (10856, 0, 9769)
 13 174 138 gaps {0: 48, 2: 3, 3: 61, 4: 14, 5: 4, 6: 7, 7: 1}
 PASS 218
 
-real	0m2.085s
-user	0m2.068s
-sys	0m0.007s
+real	0m2.053s
+user	0m2.035s
+sys	0m0.010s
 3 243 1 31590 4634/19683 independence upper 188
 4 1024 3 949248 150237/524288 independence upper 639
 5 3125 7 12625000 661098/1953125 independence upper 1624
 6 7776 14 102157200 7864483/20155392 independence upper 3455
 
-real	0m1.423s
-user	0m1.398s
-sys	0m0.018s
+real	0m1.430s
+user	0m1.390s
+sys	0m0.023s
 Ten layered tables attain the three-link bound.
 3 1 1/9 1/9
 4 1 3/64 3/64
@@ -57,9 +57,9 @@ Ten layered tables attain the three-link bound.
 12 4 1/9 1/9
 13 138 215/2197 244/2197
 
-real	0m0.731s
-user	0m0.722s
-sys	0m0.005s
+real	0m0.730s
+user	0m0.716s
+sys	0m0.010s
 3 [(0, 1)] offsets [(0, 1)]
 4 [(0, 1)] offsets [(2, 1)]
 5 [(0, 1)] offsets [(2, 1)]
@@ -76,68 +76,168 @@ Minimum unsupported types in the eleven-type table 2
 Maximum pair score sum in the trap 130 / 121
 The ten layered tables have maximum 4/3.
 
-real	0m1.076s
-user	0m1.067s
-sys	0m0.004s
+real	0m1.079s
+user	0m1.068s
+sys	0m0.007s
+k, n, ordered link size, high degree
+1 3 3 0
+2 6 18 1
+3 9 43 2
+4 12 78 3
+5 15 123 4
+6 18 178 5
+7 21 243 6
+8 24 318 7
+9 27 403 8
+10 30 498 9
+11 33 603 10
+12 36 718 11
+16 48 1278 15
+24 72 2878 23
+32 96 5118 31
+
+real	0m1.440s
+user	0m1.429s
+sys	0m0.005s
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 'Budget.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.localIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.oneSide' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m15.284s
-user	0m7.361s
-sys	0m0.458s
+real	0m14.694s
+user	0m7.644s
+sys	0m0.461s
 'Budget.pay_row' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.reverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.reverse_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m10.269s
-user	0m2.313s
-sys	0m0.418s
+real	0m10.544s
+user	0m2.316s
+sys	0m0.493s
 'Budget.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.anchor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.three_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.cell_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.anchor_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m11.584s
-user	0m4.776s
-sys	0m0.474s
+real	0m11.549s
+user	0m4.709s
+sys	0m0.417s
 'Budget.rawBound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.rawCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m10.036s
-user	0m2.845s
-sys	0m0.416s
+real	0m11.023s
+user	0m2.846s
+sys	0m0.412s
 'Budget.pivotBound' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m9.375s
-user	0m1.766s
-sys	0m0.395s
+real	0m10.364s
+user	0m1.776s
+sys	0m0.414s
 'Budget.faceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m9.921s
-user	0m1.648s
-sys	0m0.423s
+real	0m10.170s
+user	0m1.674s
+sys	0m0.458s
+'Budget.tripleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.triangleMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.502s
+user	0m2.104s
+sys	0m0.456s
+'Budget.editBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.170s
+user	0m1.801s
+sys	0m0.434s
+'Levels.crossDegree' depends on axioms: [propext, Quot.sound]
+'Levels.crossIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.crossSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.sameB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.sameC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.sameCount' depends on axioms: [propext, Quot.sound]
+'Levels.sameSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.noCycle' depends on axioms: [propext, Quot.sound]
+
+real	0m9.757s
+user	0m5.106s
+sys	0m0.369s
+'Budget.sixGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.trialValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.620s
+user	0m1.666s
+sys	0m0.438s
+'Budget.waveBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.cycleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.waveGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.009s
+user	0m1.972s
+sys	0m0.421s
 'Budget.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.lawMass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.lawPos' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m10.565s
-user	0m1.687s
-sys	0m0.377s
+real	0m10.271s
+user	0m1.589s
+sys	0m0.437s
 'Budget.debitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.mixedDebit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Budget.trapGap' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	0m9.965s
-user	0m1.968s
-sys	0m0.394s
+real	0m10.138s
+user	0m1.957s
+sys	0m0.463s
 'Lift.liftFree' does not depend on any axioms
 'Lift.slopeUnique' depends on axioms: [propext, Quot.sound]
 
-real	0m2.424s
-user	0m0.315s
-sys	0m0.111s
+real	0m2.791s
+user	0m0.334s
+sys	0m0.102s
 PASS all checks
+
+Additional clean build for Integer.lean after adding the integral and cut bounds
+'Budget.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.localIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.oneSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m15.429s
+user	0m7.454s
+sys	0m0.487s
+'Budget.waveBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.cycleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.waveGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.915s
+user	0m1.966s
+sys	0m0.443s
+'Budget.integerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.cycleInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.cutBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.twoPartialGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.160s
+user	0m2.011s
+sys	0m0.396s
+PASS additional checks
+Rerun of levels.py with both odd-level cubic counts added
+k, n, ordered link size, high degree
+1 3 3 0
+2 6 18 1
+3 9 43 2
+4 12 78 3
+5 15 123 4
+6 18 178 5
+7 21 243 6
+8 24 318 7
+9 27 403 8
+10 30 498 9
+11 33 603 10
+12 36 718 11
+16 48 1278 15
+24 72 2878 23
+32 96 5118 31
