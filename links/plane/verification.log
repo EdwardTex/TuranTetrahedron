@@ -1,0 +1,30 @@
+pairs of cross states with first row active: 6
+fork legal supports: 4
+path legal supports: 7
+claim graphs after fork, reverse, path and empty-target restrictions: 7
+empty internal tables, deterministic orientations: 2
+signs (1,) density 5/9 nonzero eigenvalues, each twice: 1/9
+signs (1, 2) density 5/9 nonzero eigenvalues, each twice: 1/12 1/36
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Plane.row' depends on axioms: [propext]
+'Plane.flat' depends on axioms: [propext]
+'Plane.large' does not depend on any axioms
+'Plane.copy' does not depend on any axioms
+'Plane.path' depends on axioms: [propext]
+'Plane.checkers' does not depend on any axioms
+'Plane.graphs' depends on axioms: [propext]
+'Plane.cycles' depends on axioms: [propext]
+'Plane.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.twoCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.cutImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.xorFair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.finalRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
