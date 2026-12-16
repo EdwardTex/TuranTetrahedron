@@ -1,0 +1,34 @@
+summary 3 1 1 1
+summary 4 1 1 1
+summary 5 1 1 1
+summary 6 1 1 1
+summary 7 4 3 3
+summary 8 6 6 6
+summary 9 2 2 2
+summary 10 20 19 18
+summary 11 40 39 39
+summary 12 4 4 4
+summary 13 138 126 108
+density 33/64 ordered link sizes [33, 33, 36, 33, 33, 33, 30, 33] blank sizes [2, 2, 3, 2, 2, 2, 1, 2]
+transport 1 -1 2
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Wake.square' does not depend on any axioms
+'Wake.step' does not depend on any axioms
+'Wake.forward3' does not depend on any axioms
+'Wake.forwardLong' does not depend on any axioms
+'Wake.opposite' does not depend on any axioms
+'Wake.predecessor' does not depend on any axioms
+'Wake.fourth' depends on axioms: [propext]
+'Wake.ledger' does not depend on any axioms
+'Wake.rootBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.fourthCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.localCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.localStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.imperfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wake.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
