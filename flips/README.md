@@ -13,6 +13,8 @@ Neither assertion concerns moves that can change arbitrary additional rows in th
 
 [Coordinated flips](Joint.md) can escape this particular strict local optimum. Ten pivots give one extra face. With 99 vertices a larger random update gives a mean gain of $112/3$ faces, and a fixed choice gives 45. [Lean label tests](Escape.lean) · [Enumeration](joint.py)
 
+[Triangle-free pivot sets and reweighting](width/Triangle.zh.md) (in Chinese) show that no matching of any size can gain a face for $m\ge60$ vertices per type. With triangle-free pivots, a gain requires maximum degree greater than $m/60$. A complete bipartite set of pivots permits a gain of $m^3$ faces.
+
 [Equal-size moves](../trade/README.md) connect extremal catalogues through order 13. On 15 vertices we find two closed components at 275 faces. A [simultaneous perturbation of three rows and their weights](../trade/Split.zh.md) also escapes the eleven-type example.
 
 ## The exact update price
