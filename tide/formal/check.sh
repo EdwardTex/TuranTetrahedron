@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 if [[ "${1:-}" == "--cache" ]];then
-  mapfile -t modules < <(awk '$1=="import"{print $2}' *.lean|sort -u)
+  mapfile -t modules < <(awk '$1=="import"{print $2}' Transfer.lean|sort -u)
   lake exe cache get "${modules[@]}"
 fi
 d=$(mktemp -d)

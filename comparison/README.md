@@ -16,7 +16,7 @@ python3 comparison/update.py
 
 This checks the published local manifests, compares fractions, verifies the order and upward rounding in Lean, and reports stale tables. Lean checks only the numerical comparison of the cited inputs.
 
-For a new seven-position release, first replay its integer certificate and Lean files in a new sibling directory using the [Sail layout](../sail/README.md). Store `replay.log`, `formal.log`, `formal/Transfer.lean`, bilingual notes and `SHA256SUMS` with the certificate. The generator selects the smallest exact bound among matching releases. When the external references change, review the source values and date in [update.py](update.py). Run
+For a new seven-position release, first replay its integer certificate and Lean files in a new sibling directory using the [Tide layout](../tide/README.md). Store `replay.log`, `formal.log`, `formal/Transfer.lean`, bilingual notes and `SHA256SUMS` with the certificate. The generator selects the smallest exact bound among matching releases. When the external references change, review the source values and date in [update.py](update.py). Run
 
 ```bash
 python3 comparison/update.py --write

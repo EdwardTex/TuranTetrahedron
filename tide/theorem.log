@@ -1,0 +1,620 @@
+Wed Dec 16 03:10:52 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+112 groups. Sources and nine input modules checked byte-for-byte before assembly.
+First line in each block records the group number, followed by wall, CPU and system time.
+group 0
+
+real	14m10.663s
+user	13m10.843s
+sys	0m9.231s
+group 1
+
+real	14m27.310s
+user	13m27.374s
+sys	0m9.483s
+group 2
+
+real	14m33.335s
+user	13m28.437s
+sys	0m9.916s
+group 3
+
+real	15m0.502s
+user	14m1.486s
+sys	0m8.318s
+group 4
+
+real	14m28.543s
+user	13m28.879s
+sys	0m8.941s
+group 5
+
+real	14m44.337s
+user	13m45.015s
+sys	0m8.390s
+group 6
+
+real	14m58.449s
+user	13m59.414s
+sys	0m8.466s
+group 7
+
+real	14m19.594s
+user	13m15.536s
+sys	0m11.397s
+group 8
+
+real	14m15.419s
+user	13m15.122s
+sys	0m9.632s
+group 9
+
+real	14m18.032s
+user	13m18.230s
+sys	0m9.209s
+group 10
+
+real	13m59.860s
+user	13m1.041s
+sys	0m8.694s
+group 11
+
+real	14m28.301s
+user	13m27.881s
+sys	0m9.601s
+group 12
+
+real	14m16.865s
+user	13m17.977s
+sys	0m8.572s
+group 13
+
+real	14m17.400s
+user	13m17.499s
+sys	0m9.153s
+group 14
+
+real	15m28.753s
+user	14m24.698s
+sys	0m8.631s
+group 15
+
+real	15m44.817s
+user	14m46.096s
+sys	0m7.361s
+group 16
+
+real	15m8.351s
+user	14m4.216s
+sys	0m8.506s
+group 17
+
+real	14m11.286s
+user	13m11.902s
+sys	0m8.628s
+group 18
+
+real	15m8.332s
+user	14m9.265s
+sys	0m8.231s
+group 19
+
+real	14m37.325s
+user	13m38.527s
+sys	0m8.024s
+group 20
+
+real	13m55.592s
+user	12m51.376s
+sys	0m10.193s
+group 21
+
+real	14m45.740s
+user	13m43.184s
+sys	0m7.970s
+group 22
+
+real	14m51.825s
+user	13m49.000s
+sys	0m8.210s
+group 23
+
+real	14m48.500s
+user	13m50.382s
+sys	0m7.291s
+group 24
+
+real	14m38.789s
+user	13m35.529s
+sys	0m8.613s
+group 25
+
+real	14m13.083s
+user	13m13.990s
+sys	0m8.394s
+group 26
+
+real	14m25.478s
+user	13m27.293s
+sys	0m7.632s
+group 27
+
+real	14m38.234s
+user	13m40.128s
+sys	0m7.428s
+group 28
+
+real	14m40.388s
+user	13m35.628s
+sys	0m9.617s
+group 29
+
+real	14m46.125s
+user	13m42.271s
+sys	0m8.667s
+group 30
+
+real	14m21.825s
+user	13m23.586s
+sys	0m7.312s
+group 31
+
+real	14m20.577s
+user	13m23.276s
+sys	0m7.042s
+group 32
+
+real	15m0.777s
+user	14m2.951s
+sys	0m6.950s
+group 33
+
+real	14m32.166s
+user	13m33.688s
+sys	0m7.146s
+group 34
+
+real	14m1.380s
+user	13m3.814s
+sys	0m7.316s
+group 35
+
+real	13m56.377s
+user	12m53.461s
+sys	0m8.054s
+group 36
+
+real	14m35.693s
+user	13m31.531s
+sys	0m9.050s
+group 37
+
+real	14m13.888s
+user	13m10.242s
+sys	0m8.052s
+group 38
+
+real	14m43.814s
+user	13m41.248s
+sys	0m7.394s
+group 39
+
+real	14m33.317s
+user	13m36.517s
+sys	0m6.387s
+group 40
+
+real	14m17.583s
+user	13m14.294s
+sys	0m8.427s
+group 41
+
+real	14m30.007s
+user	13m32.096s
+sys	0m7.277s
+group 42
+
+real	14m34.323s
+user	13m31.581s
+sys	0m7.691s
+group 43
+
+real	14m42.513s
+user	13m38.809s
+sys	0m8.786s
+group 44
+
+real	14m3.080s
+user	13m4.936s
+sys	0m7.938s
+group 45
+
+real	14m40.797s
+user	13m43.395s
+sys	0m6.814s
+group 46
+
+real	14m26.472s
+user	13m23.786s
+sys	0m7.590s
+group 47
+
+real	14m24.062s
+user	13m21.936s
+sys	0m7.777s
+group 48
+
+real	14m12.050s
+user	13m10.399s
+sys	0m7.091s
+group 49
+
+real	13m43.535s
+user	12m43.355s
+sys	0m7.637s
+group 50
+
+real	14m24.132s
+user	13m26.323s
+sys	0m7.183s
+group 51
+
+real	14m15.787s
+user	13m19.023s
+sys	0m6.591s
+group 52
+
+real	14m24.425s
+user	13m21.867s
+sys	0m7.623s
+group 53
+
+real	14m1.498s
+user	13m3.783s
+sys	0m6.862s
+group 54
+
+real	14m21.420s
+user	13m19.301s
+sys	0m7.053s
+group 55
+
+real	15m12.473s
+user	14m10.476s
+sys	0m7.160s
+group 56
+
+real	14m20.908s
+user	13m23.824s
+sys	0m6.339s
+group 57
+
+real	14m16.559s
+user	13m13.875s
+sys	0m7.844s
+group 58
+
+real	15m14.456s
+user	14m17.351s
+sys	0m5.907s
+group 59
+
+real	14m58.137s
+user	13m55.812s
+sys	0m7.495s
+group 60
+
+real	14m46.924s
+user	13m44.094s
+sys	0m7.461s
+group 61
+
+real	14m24.537s
+user	13m22.731s
+sys	0m6.914s
+group 62
+
+real	14m10.381s
+user	13m8.331s
+sys	0m7.052s
+group 63
+
+real	14m22.126s
+user	13m25.369s
+sys	0m6.008s
+group 64
+
+real	14m5.800s
+user	13m3.748s
+sys	0m7.284s
+group 65
+
+real	14m10.787s
+user	13m14.057s
+sys	0m6.441s
+group 66
+
+real	16m25.146s
+user	15m29.560s
+sys	0m4.746s
+group 67
+
+real	14m1.114s
+user	12m59.490s
+sys	0m6.962s
+group 68
+
+real	14m28.337s
+user	13m32.356s
+sys	0m5.242s
+group 69
+
+real	14m45.155s
+user	13m43.967s
+sys	0m6.151s
+group 70
+
+real	14m23.494s
+user	13m21.260s
+sys	0m7.284s
+group 71
+
+real	14m33.429s
+user	13m32.391s
+sys	0m5.884s
+group 72
+
+real	14m24.056s
+user	13m23.825s
+sys	0m5.305s
+group 73
+
+real	14m32.749s
+user	13m31.793s
+sys	0m6.234s
+group 74
+
+real	13m43.084s
+user	12m44.782s
+sys	0m5.835s
+group 75
+
+real	15m13.571s
+user	14m18.134s
+sys	0m4.837s
+group 76
+
+real	14m21.668s
+user	13m20.526s
+sys	0m5.936s
+group 77
+
+real	14m25.932s
+user	13m24.878s
+sys	0m5.821s
+group 78
+
+real	14m15.044s
+user	13m14.449s
+sys	0m5.919s
+group 79
+
+real	14m35.867s
+user	13m34.264s
+sys	0m5.977s
+group 80
+
+real	14m26.371s
+user	13m25.019s
+sys	0m6.375s
+group 81
+
+real	15m16.549s
+user	14m20.937s
+sys	0m4.565s
+group 82
+
+real	14m24.752s
+user	13m24.030s
+sys	0m5.777s
+group 83
+
+real	14m33.173s
+user	13m32.504s
+sys	0m6.041s
+group 84
+
+real	13m51.526s
+user	12m57.561s
+sys	0m4.616s
+group 85
+
+real	13m50.823s
+user	12m56.119s
+sys	0m5.652s
+group 86
+
+real	15m8.474s
+user	14m12.259s
+sys	0m5.577s
+group 87
+
+real	14m37.763s
+user	13m41.277s
+sys	0m5.641s
+group 88
+
+real	14m15.671s
+user	13m13.329s
+sys	0m7.164s
+group 89
+
+real	14m20.145s
+user	13m19.639s
+sys	0m5.791s
+group 90
+
+real	15m9.137s
+user	14m6.324s
+sys	0m7.681s
+group 91
+
+real	13m57.593s
+user	12m56.609s
+sys	0m6.647s
+group 92
+
+real	14m24.344s
+user	13m23.102s
+sys	0m5.706s
+group 93
+
+real	13m53.391s
+user	12m57.918s
+sys	0m5.974s
+group 94
+
+real	14m23.838s
+user	13m28.384s
+sys	0m5.107s
+group 95
+
+real	14m55.515s
+user	13m59.454s
+sys	0m5.044s
+group 96
+
+real	14m3.662s
+user	13m2.721s
+sys	0m5.960s
+group 97
+
+real	14m6.446s
+user	13m4.537s
+sys	0m6.532s
+group 98
+
+real	14m28.910s
+user	13m29.150s
+sys	0m5.197s
+group 99
+
+real	13m50.193s
+user	12m54.978s
+sys	0m5.764s
+group 100
+
+real	14m53.418s
+user	13m53.085s
+sys	0m5.756s
+group 101
+
+real	14m58.923s
+user	14m2.848s
+sys	0m4.993s
+group 102
+
+real	14m30.743s
+user	13m34.940s
+sys	0m5.387s
+group 103
+
+real	14m18.192s
+user	13m21.923s
+sys	0m5.564s
+group 104
+
+real	14m6.179s
+user	13m9.958s
+sys	0m5.806s
+group 105
+
+real	13m51.032s
+user	12m51.290s
+sys	0m5.433s
+group 106
+
+real	14m53.730s
+user	13m57.652s
+sys	0m5.339s
+group 107
+
+real	14m59.270s
+user	14m3.125s
+sys	0m5.412s
+group 108
+
+real	14m24.187s
+user	13m21.944s
+sys	0m6.659s
+group 109
+
+real	14m48.733s
+user	13m52.779s
+sys	0m5.053s
+group 110
+
+real	14m25.807s
+user	13m25.071s
+sys	0m6.351s
+group 111
+
+real	14m37.952s
+user	13m42.469s
+sys	0m4.932s
+'Tide.allBlocks' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+
+real	0m0.678s
+user	0m0.584s
+sys	0m0.164s
+'Tide.fullyIdentified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.fullyPriced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.boundFromSampling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_le' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	0m3.528s
+user	0m3.222s
+sys	0m0.330s
+theorem Tide.tetrahedronDensity_le : Tide.tetrahedronDensity ≤ Tide.U :=
+Tide.upper_of_certificate Tide.fullyPriced Tide.concreteDecomposes
+theorem Tide.tetrahedronDensity_lt : Tide.tetrahedronDensity < 557263479491 / 10 ^ 12 :=
+lt_of_le_of_lt Tide.tetrahedronDensity_le Tide.compare.right.left
+'Tide.tetrahedronDensity_le' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.fullyPriced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.concreteDecomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.piece_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.catalogueCoverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.allBlocks' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Tide.upper_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.819s
+user	0m3.522s
+sys	0m0.310s
+Wed Dec 16 03:11:00 UTC 2026
+'Tide.fullyIdentified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.fullyPriced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.boundFromSampling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_le' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.verifiedUpperBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	0m4.001s
+user	0m3.678s
+sys	0m0.361s
+theorem Tide.tetrahedronDensity_le : Tide.tetrahedronDensity ≤ Tide.U :=
+Tide.upper_of_certificate Tide.fullyPriced Tide.concreteDecomposes
+theorem Tide.tetrahedronDensity_lt : Tide.tetrahedronDensity < 557263479491 / 10 ^ 12 :=
+lt_of_le_of_lt Tide.tetrahedronDensity_le Tide.compare.right.left
+'Tide.tetrahedronDensity_le' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.fullyPriced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.concreteDecomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.piece_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.catalogueCoverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.allBlocks' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Tide.upper_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Tide.verifiedUpperBound : Tide.tetrahedronDensity ≤ 2473403111829252283 / 4438480544411357263 :=
+Tide.tetrahedronDensity_le
+Wed Dec 16 03:12:12 UTC 2026

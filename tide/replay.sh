@@ -28,3 +28,4 @@ python3 -u "$here/verify.py" "$here"
 bash "$here/lean_replay.sh"
 (cd "$here" && python3 witness.py)
 echo "Check and replay elapsed $((SECONDS-begin)) s"
+if [[ "${TIDE_AUDIT:-0}" != 0 ]];then bash "$here/formal/full.sh" "$PWD"; fi

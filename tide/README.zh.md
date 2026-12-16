@@ -2,7 +2,7 @@
 
 Anxin Tian、Huiwen Yang · 香港科技大学（HKUST） · 2026 年 12 月 16 日
 
-[English](README.md) · [动态翻转及局部最优反例](../sail/Flips.md) · [返回中文主页](../README.zh.md)
+[English](README.md) · [动态翻转及局部最优反例](../sail/Flips.md) · [返回中文主页](../README.zh.md) · [环境与耗时](Timing.md)
 
 对任意无四面体三图，计算辅助证明给出
 
@@ -50,20 +50,33 @@ $$U=\max_G\frac{Lh_G-Dl_G}{D(h_G-l_G)}.$$
 $$l_G=5273934285433419867048,\qquad h_G=47161858381970519520000000000.$$
 `Audit.tight` 在 Lean 内核中核验这两个整数。运行 `python3 witness.py` 可仅用 Python 标准库，从原始系数独立复算这张图的全部 5,040 个排列，并核对两个余量和最后的分数。
 
-## 复算与核验范围
+## 形式化范围
 
-从本目录运行以下命令。环境为 Linux x86-64、Bash、GNU 工具、Git、Make、G++ 13、OpenMP、Python 3.12、NumPy 1.26.4、Lean 和 Lake 4.19.0。首次安装固定版本的 Mathlib 依赖需联网，已有编译缓存可省略 `--cache`。
+[Finish.lean](formal/Finish.lean) 中的 `Tide.tetrahedronDensity_le` 给出了无待证前提的上界。[Extremal.lean](formal/Extremal.lean) 用对称的零一张量表示简单三图，重复点位置取零，每个四元组的四个面指示乘积为零。分母是互异有序三元组数，极值密度定义为逐阶密度上确界的上极限。这样无需假设极值序列收敛。
+
+* [Concrete](formal/Concrete.lean) 对实际分数证明 `Decomposes concreteRow`。[PieceEq](formal/PieceEq.lean) 证明快速整数实现与数学定义相等。Lean 直接累加 5,040 个排列，两个余量都按上述口径乘二，分数不变。[具体展开](formal/Verification.zh.md)
+* [Coverage](formal/Coverage.lean) 检查全部 $2^{20}$ 个六点掩码和 $964\cdot 2^{15}$ 个七点扩展。[RawPrice](formal/RawPrice.lean) 用大整数打包和内核计算证明全表价格不等式。[OrbitMatch](formal/OrbitMatch.lean) 将排列和与表中整数连接，最后由 [Finish](formal/Finish.lean) 证明 `Priced concreteRow` 和上界。
+* 目录覆盖和排列遍历使用 `native_decide`，依赖 Lean 编译器。核验脚本仅从随附的 Lean 文件编译这些计算模块。[公理清单与核验日志](theorem.log)列明依赖。外部程序生成输入和同构提示，Lean 验证所需性质。另有 [C++ 交叉检查](formal/audit_concrete.cpp)。
+* [Drift](formal/Drift.lean) 核验随机移重的标量不等式，[drift.py](drift.py) 精确复算四点算例。随机算法的完整论证写在论文中，一般密度上界不依赖随机算法。
+
+## 复算
+
+环境为 Linux x86-64、Bash、Make、G++ 13、OpenMP、Python 3.12、NumPy 1.26.4、Lean 和 Lake 4.19.0。从本目录执行以下命令可进行整数重放。
 
 ```bash
 sha256sum -c SHA256SUMS
+python3 -B witness.py
+python3 -B drift.py
 OMP_NUM_THREADS=8 bash replay.sh
-bash formal/check.sh --cache
 ```
 
-脚本临时工作区约需 1 GB。仓库版在 Xeon Platinum 8480C 上使用 68 个 OpenMP 线程，[整数与 Lean 程序重放](replay.log)耗时 83.011 秒，复用缓存的 [Lean 证明审计](formal.log)耗时 27.292 秒。实际耗时依机器而异。
+完整形式化核验使用下列命令，首次安装固定版本 Mathlib 和缓存需联网。工作文件写入临时目录。`ORBIT_JOBS` 控制 112 组遍历的并发数，每个进程需预留数 GB 内存，另需给构建、目录和缓存留空间。降低并发会延长耗时。
 
-* [Check.lean](Check.lean) 在内核中核验第 145 行两个整数的运算，并编译成程序复查所有行。[Bound.lean](Bound.lean) 核验标量运算。
-* [Transfer.lean](formal/Transfer.lean) 中的 `Tide.tetrahedron_of_rows` 是**带两个明确假设的归约**。`Priced` 要求每个无四面体的七位置输入通过行检查，`Decomposes` 要求同一个行函数满足期望残差展开。
-* 目录覆盖、整数行生成和具体数组到期望展开的衔接仍依靠外部程序和上面的数学论证。一般上界尚未在 Lean 中端到端证明。
+```bash
+bash formal/check.sh --cache
+TIDE_AUDIT=2 ORBIT_JOBS=4 OMP_NUM_THREADS=8 bash replay.sh
+```
+
+`TIDE_AUDIT=1` 只到 [Assembly](formal/Assembly.lean)，最后的表项等式由 C++ 验证。日志包括[数值复核](replay.log)、[分析归约](formal.log)、[中间核验](full.log)和[最终定理](theorem.log)。
 
 上游代码和数据沿用 [Brian Daley 的 MIT 许可](upstream/LICENSE)。第二套核验程序只在临时副本中将验证范围扩为全表。`proof.json` 的旧阈值用于核对基础输入，本次阈值由 `threshold` 给出。

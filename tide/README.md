@@ -2,7 +2,7 @@
 
 Anxin Tian and Huiwen Yang, HKUST · 16 December 2026
 
-[中文证明与复算](README.zh.md) · [Greedy flips in English and Chinese](../sail/Flips.md) · [Home](../README.md)
+[中文证明与复算](README.zh.md) · [Greedy flips in English and Chinese](../sail/Flips.md) · [Home](../README.md) · [Timing](Timing.md)
 
 ## Ordinary tetrahedron density
 
@@ -41,23 +41,34 @@ shows that a value of $q$ above the largest root $(Lh_G-Dl_G)/(D(h_G-l_G))$ woul
 
 The tight graph has just the triples $056,146,236$. Run `python3 witness.py` to recompute its two slacks and fraction from the raw factors using all 5,040 permutations, with only the Python standard library.
 
+## Verification
+
+[Tide.tetrahedronDensity_le](formal/Finish.lean) bounds the limsup of the supremal ordinary densities. Its statement has no unresolved hypotheses. [Extremal.lean](formal/Extremal.lean) uses symmetric 0–1 adjacency tensors with zero on repetitions and a vanishing product on each four-tuple. The denominator counts ordered triples of distinct vertices. No assumption about convergence of extremal densities enters the conclusion.
+
+* [Concrete](formal/Concrete.lean) proves `Decomposes concreteRow` for the actual score. [PieceEq](formal/PieceEq.lean) relates the efficient integer implementation to this definition. The sum over all 5,040 permutations doubles the two endpoint numerators compared with the 2,520 normalization above.
+* [Coverage](formal/Coverage.lean) checks all $2^{20}$ six-position masks and $964\cdot 2^{15}$ extensions. [RawPrice](formal/RawPrice.lean) uses packed natural numbers and kernel reduction to prove the inequalities on the whole table. [OrbitMatch](formal/OrbitMatch.lean) connects the permutation sums to the decoded integers. [Finish](formal/Finish.lean) derives `Priced concreteRow` and the final bound.
+* The finite coverage and permutation sweeps use `native_decide`. This relies on Lean's compiler, including the Lean modules compiled locally by [orbit_build.sh](formal/orbit_build.sh). See the [axiom report](theorem.log). External programs generate data and hints. Their outputs are checked in Lean. The [independent C++ audit](formal/audit_concrete.cpp) supplies an extra check.
+* [Drift](formal/Drift.lean) checks scalar gain inequalities for the randomized argument. [drift.py](drift.py) evaluates the four-vertex example. The full randomized algorithm is a separate mathematical argument and is not needed for the bound.
+
 ## Reproduction
 
-Use Linux x86-64, Bash, GNU tools, Git, Make, G++ 13 with OpenMP, Python 3.12 with NumPy 1.26.4, Lean and Lake 4.19.0. From this directory run
+Use Linux x86-64, Bash, Make, G++ 13 with OpenMP, Python 3.12 with NumPy 1.26.4 and Lean/Lake 4.19.0. Start in this directory. Use the first command group for a quick review. The numerical replay includes a compiled Lean checker and kernel arithmetic on the tight row.
 
 ```bash
 sha256sum -c SHA256SUMS
+python3 -B witness.py
+python3 -B drift.py
 OMP_NUM_THREADS=8 bash replay.sh
-bash formal/check.sh --cache
 ```
 
-The last command requires network access for the first Mathlib setup. Omit `--cache` when the pinned dependency and its compiled modules are available. The integer replay builds in a temporary directory and uses about 1 GB of working space. [Replay log](replay.log) · [Lean audit](formal.log). Timings vary with hardware.
+For the formal theorem, first install the pinned Mathlib dependency and obtain its cache. Then run the second command. The script builds in temporary storage. This is a substantial computation. `ORBIT_JOBS` controls parallelism across 112 groups. Budget several GB per worker, plus space for the build and catalogue. Reducing the number of workers trades time for memory.
 
-## Verification boundary
+```bash
+bash formal/check.sh --cache
+TIDE_AUDIT=2 ORBIT_JOBS=4 OMP_NUM_THREADS=8 bash replay.sh
+```
 
-* [Check.lean](Check.lean) checks the two integers on row 145 in the Lean kernel. Its compiled program reads every row, verifies positivity and cross multiplication, and checks that row 145 matches. [Bound.lean](Bound.lean) verifies the scalar arithmetic.
-* [Transfer.lean](formal/Transfer.lean) proves the analytic reduction `Tide.tetrahedron_of_rows` **under two explicit hypotheses**. `Priced` requires the row inequalities on every free seven-position input. `Decomposes` requires an expansion of the expected score for the same row function.
-* Catalogue coverage, row generation and the correspondence between concrete arrays and that expansion rely on external computation and the argument above. The complete unconditional bound has no end-to-end Lean proof here.
+`TIDE_AUDIT=1` stops at the [conditional assembly](formal/Assembly.lean) with the last equality checked by C++ instead of the Lean sweep. [Numerical replay](replay.log) · [Analytic proof](formal.log) · [Intermediate checks](full.log) · [Full theorem](theorem.log).
 
 ## Inputs and attribution
 

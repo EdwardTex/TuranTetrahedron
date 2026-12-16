@@ -13,7 +13,7 @@
 
 |排名|上界|作者|证明与核验范围|
 |---:|---:|---|---|
-| **1** | **0.557263479491** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 条件证明](tide/README.zh.md)** |
+| **1** | **0.557263479491** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 4](tide/README.zh.md)** |
 | 2 | 0.557466816168 | Brian Daley | [有理数证书](https://github.com/brian-egra/turan-tetrahedron-0557467) |
 | 3 | 0.557522 | Bernard Lidický, Jan Volec | [表 2 上界列](https://arxiv.org/pdf/2610.33850#page=4) |
 | 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [定理 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
@@ -91,7 +91,7 @@
 
 |研究对象|本仓库的结论|验证范围|
 |---|---|---|
-|[一般无四面体三图](tide/README.zh.md)|计算辅助上界低于 0.557263479491|整数重放和带条件的 Lean 归约|
+|[一般无四面体三图](tide/README.zh.md)|计算辅助上界低于 0.557263479491|整数重放和 Lean 4 证明|
 |[允许删面的加权定向模型](generalized-fdf/README.zh.md)|满足下述相邻概率条件或完全多部条件时，$p\le5/9$|Lean 核验了这两种情形与分数覆盖不等式|
 
 本仓库仍将不加底图限制的广义 FDF 命题和一般 Turán 四面体猜想列为开放目标。定向表示带有额外结构。我们尚未将任意无四面体三图归约到这种模型。
@@ -110,9 +110,9 @@ $$
 <0.557263479491.
 $$
 
-[七点证书、证明和复算](tide/README.zh.md) · [Lean 条件归约](tide/formal/Transfer.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
+[七点证书、证明和复算](tide/README.zh.md) · [Lean 上界定理](tide/formal/Finish.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
 
-整数程序重新核对了全部 1,295,600 行的两个端点。Lean 编译程序逐行复查，内核另行核验了第 145 行的取等运算。定理 `Tide.tetrahedron_of_rows` 仍假设同一行函数满足 `Priced` 和 `Decomposes`。目录生成与期望展开尚未完成端到端形式化。
+[Lean 4 定理](tide/formal/Finish.lean) 对一般四面体密度给出上界。期望分解与行价格已对同一个分数证明。目录覆盖和全表排列核验使用 `native_decide`，信任 Lean 编译器。[公理与日志](tide/theorem.log) · [联合翻转和随机收益](flips/Joint.md#联合翻转)
 
 ### 只做有正收益的翻转，能找到全局最优吗？
 

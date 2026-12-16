@@ -36,7 +36,16 @@ def show(v):
     return ("0.%012d"%ceil12(v)).rstrip("0")
 value,folder=min(local())
 rows=[(F(v),name,link,en,cn) for name,v,link,en,cn in sources]
-rows.append((value,"Anxin Tian, Huiwen Yang (HKUST)",None,"Certificate · conditional Lean proof","整数证书 · Lean 条件证明"))
+report=repo/folder/"theorem.log"
+finish=repo/folder/"formal/Finish.lean"
+verified=False
+if report.exists() and finish.exists():
+    raw=report.read_text()
+    verified=("'Tide.tetrahedronDensity_le' depends on axioms:" in raw and
+              "theorem tetrahedronDensity_le : tetrahedronDensity ≤ U" in finish.read_text() and
+              not any(t in raw for t in ["error:", "sorryAx", "admit"]))
+proof=("Certificate · Lean 4","整数证书 · Lean 4") if verified else ("Certificate · conditional Lean proof","整数证书 · Lean 条件证明")
+rows.append((value,"Anxin Tian, Huiwen Yang (HKUST)",None,*proof))
 rows.sort()
 def render(zh):
     title="普通 Turán 四面体密度 · 国际公开上界排名" if zh else "Turán tetrahedron density · International comparison of public upper bounds"

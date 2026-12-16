@@ -13,7 +13,7 @@ The Hong Kong University of Science and Technology (HKUST)<br>
 
 |Rank|Upper bound|Authors|Proof and scope|
 |---:|---:|---|---|
-| **1** | **0.557263479491** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · conditional Lean proof](tide/README.md)** |
+| **1** | **0.557263479491** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · Lean 4](tide/README.md)** |
 | 2 | 0.557466816168 | Brian Daley | [Rational certificate](https://github.com/brian-egra/turan-tetrahedron-0557467) |
 | 3 | 0.557522 | Bernard Lidický, Jan Volec | [Table 2, upper bound](https://arxiv.org/pdf/2610.33850#page=4) |
 | 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [Theorem 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
@@ -91,7 +91,7 @@ For example, AAB passes because both A points point to B. ABB fails because A se
 
 | Problem | Result in this repository | Verification |
 |---|---|---|
-| [All tetrahedron-free 3-graphs](tide/README.md) | Computer-assisted upper bound below 0.557263479491 | Integer replay and a conditional Lean reduction |
+| [All tetrahedron-free 3-graphs](tide/README.md) | Computer-assisted upper bound below 0.557263479491 | Integer replay and Lean 4 proof |
 | [Weighted oriented models with face deletions](generalized-fdf/README.md) | $p\le 5/9$ for specified ranges of pair density and for all complete multipartite underlying graphs | Lean proofs of these cases and a fractional cover inequality |
 
 Both the unrestricted generalized FDF question and the ordinary Turán conjecture remain open here. The oriented model imposes extra structure. We have no reduction from arbitrary tetrahedron-free 3-graphs to that model.
@@ -110,9 +110,9 @@ $$
 <0.557263479491.
 $$
 
-[Seven-position certificate, proof and replay](tide/README.md) · [Conditional Lean reduction](tide/formal/Transfer.lean) · [Earlier joint certificate](fusion/README.md)
+[Seven-position certificate, proof and replay](tide/README.md) · [Lean upper bound](tide/formal/Finish.lean) · [Earlier joint certificate](fusion/README.md)
 
-Both endpoints were recomputed for all 1,295,600 rows. A compiled Lean program checked each row and the kernel separately checked the equality arithmetic on row 145. The theorem `Tide.tetrahedron_of_rows` still assumes `Priced` and `Decomposes` for one row function. Catalogue generation and the expectation expansion are outside the formal proof.
+[The Lean theorem](tide/formal/Finish.lean) proves the ordinary upper bound. It uses one score for the expectation identity and the price bound. Catalogue coverage and full permutation checks use `native_decide` and trust Lean's compiler. [Axioms and logs](tide/theorem.log) · [Joint flips and random gains](flips/Joint.md)
 
 ### Can profitable flips find a global optimum?
 

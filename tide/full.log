@@ -1,0 +1,109 @@
+Wed Dec 16 03:06:07 UTC 2026
+Upstream Brian Daley 55621b5a6453d3f10259356152d9dcf6bf6cc77c
+OpenMP threads 18
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Python 3.12.3 NumPy 1.26.4
+endpoint 557263529 base scan passed
+[3.0156s] AUDIT A2 PASSED: 31,588,352 extensions -> 0 missing, 0 unhit; 500/500 full S_7 orbit uniqueness PASSED!
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+endpoint 1000000000 base scan passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+filters 16 direct-mask and catalog counts agree on all rows
+two-root branch sums agree on every row, 2520 and 5040 scans
+q 557263529 minimum slack 5273934285433419867048 / 100800000000000000000000000000 row 145 mask 687865856
+q 1000000000 minimum slack 27737125953454339464000000000 / 100800000000000000000000000000 row 150 mask 688160833
+exact upper bound 2473403111829252283/4438480544411357263 decimal 0.5572634794904303 witness 145
+PASS 1295600 at both endpoints, seconds 189.32
+'Affine.recenter' depends on axioms: [propext, Quot.sound]
+'Affine.interpolate' depends on axioms: [propext, Quot.sound]
+'Affine.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine.comparisons' does not depend on any axioms
+'Audit.tight' does not depend on any axioms
+Lean replay passed for all 1295600 rows with equality at 145
+Independent witness PASS 687865856 5273934285433419867048 47161858381970519520000000000 2473403111829252283/4438480544411357263
+Check and replay elapsed 233 s
+Catalogue and price proof with 12 jobs
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Tide.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.optimal_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.price_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.tetrahedron_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2578636 words; 4300 factor rows; sha256 5cd39a8a747eb931666f07787d90f0e8827c671b806a29e987e8de68e0752e0f
+
+real	0m5.435s
+user	0m0.409s
+sys	0m0.239s
+
+real	0m6.669s
+user	0m1.341s
+sys	0m0.505s
+
+real	0m7.330s
+user	0m2.497s
+sys	0m0.275s
+'Tide.upper_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.bestProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m10.429s
+user	1m4.939s
+sys	0m0.406s
+
+real	0m8.764s
+user	0m1.419s
+sys	0m0.382s
+'ExactPrice.packedAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.581s
+user	0m1.484s
+sys	0m0.806s
+'Tide.certificate_decomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.certificate_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.tetrahedron_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.pricedLookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.pricedTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.479s
+user	0m1.578s
+sys	0m0.713s
+
+real	0m6.218s
+user	0m0.521s
+sys	0m0.291s
+
+real	0m6.456s
+user	0m0.801s
+sys	0m0.286s
+'Tide.catalogueCoverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	0m16.272s
+user	0m2.359s
+sys	0m0.754s
+'Tide.filters_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.concreteDecomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.concreteInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.concreteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ready, 18 threads, 1.139 s
+Concrete external audit PASS, 1295600 rows x 5040 permutations, 31.857 s
+'Tide.cut_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.piece_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.density_of_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.concreteDecomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.catalogueCoverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.twiceTableAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.priced_of_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedron_of_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS: Lean reduction and external check of Matches.
+
+real	9m32.108s
+user	76m8.434s
+sys	0m42.756s
+Wed Dec 16 03:15:39 UTC 2026
