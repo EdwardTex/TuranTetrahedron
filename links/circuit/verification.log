@@ -1,0 +1,21 @@
+representatives 964 labelled 477965
+upper 6086206181171796055633/12500000000000000000000 at 0
+lower 617927/26634105 after hexagons 33523/639218520
+T6: 30 labellings of the 14-face type
+T6, only forward predecessors required: Counter({'no predecessor': 148366, 'no forward': 19683, 'triangle': 12875, 'hexagon': 4})
+729 words, weighted loads: {0: 1, 4: 6, 6: 12, 8: 27, 9: 12, 10: 54, 11: 48, 12: 88, 13: 108, 14: 114, 15: 64, 16: 72, 17: 36, 18: 24, 20: 27, 21: 12, 22: 6, 28: 6, 30: 12}
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Circuit.sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.mates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.arcSampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.largeDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circuit.tables' does not depend on any axioms
+'Circuit.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots.words' does not depend on any axioms
+Lean verified the six-position inequality on 964 representatives, 477965 labelled graphs.
+PASS
