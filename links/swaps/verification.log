@@ -1,0 +1,12 @@
+active 0 plus 0 maximal 27589 cones 29 tests 330 min slack 0
+active 2 plus 1 maximal 10520 cones 387 tests 2325 min slack 0
+active 3 plus 1 maximal 1543 cones 98 tests 603 min slack 2
+active 4 plus 1 maximal 48 cones 7 tests 80 min slack 0
+active 4 plus 2 maximal 62 cones 52 tests 314 min slack 0
+active 5 plus 1 maximal 1 cones 1 tests 20 min slack 8
+active 5 plus 2 maximal 1 cones 1 tests 56 min slack 8
+six letters: density 120/216, rank 4. Minor ((3, 8, 18, 19), -3)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Swap.restrictions' depends on axioms: [propext, Lean.ofReduceBool]
+'scores' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+PASS
