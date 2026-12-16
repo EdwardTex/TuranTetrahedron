@@ -1,0 +1,26 @@
+Upstream Brian Daley 55621b5a6453d3f10259356152d9dcf6bf6cc77c
+OpenMP threads 68
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Python 3.12.3 NumPy 1.26.4
+endpoint 557273741 base scan passed
+[1.69645s] AUDIT A2 PASSED: 31,588,352 extensions -> 0 missing, 0 unhit; 500/500 full S_7 orbit uniqueness PASSED!
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+endpoint 1000000000 base scan passed
+[CROSS-CHECK PASSED] Bit-for-bit exact __int128 equality asserted on ALL 1295600/1295600 sampled models (0 mismatches)!
+filters 16 direct-mask and catalog counts agree on all rows
+two-root branch sums agree on every row, 2520 and 5040 scans
+q 557273741 minimum slack 5730818221471062543948 / 100800000000000000000000000000 row 281604 mask 17155570688
+q 1000000000 minimum slack 27328135024171339176000000000 / 100800000000000000000000000000 row 150 mask 688160833
+exact upper bound 1383805262713437451/2483169915895340711 decimal 0.5572736903163099 witness 103
+PASS 1295600 at both endpoints, seconds 48.057
+'Affine.recenter' depends on axioms: [propext, Quot.sound]
+'Affine.interpolate' depends on axioms: [propext, Quot.sound]
+'Affine.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Affine.comparisons' does not depend on any axioms
+'Audit.tight' does not depend on any axioms
+Lean replay passed for all 1295600 rows with equality at 103
+Check and replay elapsed 80 s
+
+real	1m20.089s
+user	42m46.000s
+sys	0m8.169s

@@ -1,0 +1,34 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Sail.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.optimal_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.price_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sail.tetrahedron_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.593s
+user	0m8.380s
+sys	0m0.922s
+'Flip.pair' does not depend on any axioms
+'Flip.incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.oldSafe' depends on axioms: [propext]
+'Flip.oldSym' depends on axioms: [propext]
+'Flip.witness' depends on axioms: [propext]
+'Flip.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.newSafe' depends on axioms: [propext]
+'Flip.newSym' depends on axioms: [propext]
+'Flip.changes' depends on axioms: [propext]
+'Flip.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.count' depends on axioms: [propext, Quot.sound]
+'Flip.worse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m13.469s
+user	0m5.082s
+sys	0m0.617s
+
+real	0m37.337s
+user	0m13.692s
+sys	0m1.808s

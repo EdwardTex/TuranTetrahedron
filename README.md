@@ -2,9 +2,9 @@
 
 **Anxin Tian and Huiwen Yang**<br>
 The Hong Kong University of Science and Technology (HKUST)<br>
-15 December 2026
+16 December 2026
 
-[中文说明](README.zh.md) · [Ordinary density certificate](fusion/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
+[中文说明](README.zh.md) · [Ordinary density certificate](sail/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
 
 ## Four points, three questions
 
@@ -74,7 +74,7 @@ For example, AAB passes because both A points point to B. ABB fails because A se
 
 | Problem | Result in this repository | Verification |
 |---|---|---|
-| [All tetrahedron-free 3-graphs](fusion/README.md) | Computer-assisted upper bound below 0.557459921942 | Integer replay and a conditional Lean reduction |
+| [All tetrahedron-free 3-graphs](sail/README.md) | Computer-assisted upper bound below 0.557273690317 | Integer replay and a conditional Lean reduction |
 | [Weighted oriented models with face deletions](generalized-fdf/README.md) | $p\le 5/9$ for specified ranges of pair density and for all complete multipartite underlying graphs | Lean proofs of these cases and a fractional cover inequality |
 
 Both the unrestricted generalized FDF question and the ordinary Turán conjecture remain open here. The oriented model imposes extra structure. We have no reduction from arbitrary tetrahedron-free 3-graphs to that model.
@@ -89,13 +89,17 @@ Both the unrestricted generalized FDF question and the ordinary Turán conjectur
 
 $$
 \pi(K_4^{(3)})\le
-\frac{6053530130996449121662107919173531119}{10859130661642128402938056554572409752}
-<0.557459921942.
+\frac{1383805262713437451}{2483169915895340711}
+<0.557273690317.
 $$
 
-[Proof outline, reproduction and verification scope](fusion/README.md) · [Chinese proof](fusion/20261215_Fusion.md) · [Lean analytic transfer](fusion/formal/Transfer.lean)
+[Seven-position certificate, proof and replay](sail/README.md) · [Conditional Lean reduction](sail/formal/Transfer.lean) · [Earlier joint certificate](fusion/README.md)
 
-The two endpoint scans and the eight-position joins passed the integer replay. The Lean theorem `Fusion.tetrahedron_of_rows` assumes an eight-position row function satisfying both `Priced` (the inequalities for each row) and `Decomposes` (the exact expansion of the mean residual). End-to-end formalization is incomplete. [Lidický and Volec, Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) list a lower figure of 0.55733 as a private communication. We make no record claim.
+Both endpoints were recomputed for all 1,295,600 rows. A compiled Lean program checked each row and the kernel separately checked the equality arithmetic on row 103. The theorem `Sail.tetrahedron_of_rows` still assumes `Priced` and `Decomposes` for one row function. Catalogue generation and the expectation expansion are outside the formal proof. We make no record claim.
+
+### Can profitable flips find a global optimum?
+
+On 12 points there is a tetrahedron-free example with 118 faces. Removing just one face cannot unlock any new face. Removing two particular faces unlocks four. Another valid choice on the same 12 points has 136 faces. [Example and proof for all sizes](sail/Flips.md) · [Lean checks](sail/formal/Flip.lean)
 
 ## Affine bound and fixed-matrix separation from 14 December
 

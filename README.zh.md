@@ -2,9 +2,9 @@
 
 **Anxin Tian、Huiwen Yang**<br>
 香港科技大学（HKUST）<br>
-2026 年 12 月 15 日
+2026 年 12 月 16 日
 
-[English](README.md) · [一般密度证书](fusion/20261215_Fusion.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
+[English](README.md) · [一般密度证书](sail/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
 
 ## 四个点，三个问题
 
@@ -74,7 +74,7 @@
 
 |研究对象|本仓库的结论|验证范围|
 |---|---|---|
-|[一般无四面体三图](fusion/20261215_Fusion.md)|计算辅助上界低于 0.557459921942|整数重放和带条件的 Lean 归约|
+|[一般无四面体三图](sail/README.zh.md)|计算辅助上界低于 0.557273690317|整数重放和带条件的 Lean 归约|
 |[允许删面的加权定向模型](generalized-fdf/README.zh.md)|满足下述相邻概率条件或完全多部条件时，$p\le5/9$|Lean 核验了这两种情形与分数覆盖不等式|
 
 本仓库仍将不加底图限制的广义 FDF 命题和一般 Turán 四面体猜想列为开放目标。定向表示带有额外结构。我们尚未将任意无四面体三图归约到这种模型。
@@ -89,13 +89,17 @@
 
 $$
 \pi(K_4^{(3)})\le
-\frac{6053530130996449121662107919173531119}{10859130661642128402938056554572409752}
-<0.557459921942.
+\frac{1383805262713437451}{2483169915895340711}
+<0.557273690317.
 $$
 
-[中文证明与核验记录](fusion/20261215_Fusion.md) · [复算命令](fusion/README.md) · [Lean 实数变分与极限证明](fusion/formal/Transfer.lean)
+[七点证书、证明和复算](sail/README.zh.md) · [Lean 条件归约](sail/formal/Transfer.lean) · [此前的七八点证书](fusion/20261215_Fusion.md)
 
-七点端点表和八点拼接已通过整数重放。Lean 定理 `Fusion.tetrahedron_of_rows` 要求同一个八位置行函数同时满足 `Priced`（逐行不等式）和 `Decomposes`（期望残差的精确分解）。端到端形式化尚未完成。Lidický 和 Volec 的[表 2 及文献 30](https://arxiv.org/pdf/2610.33850#page=4)另列私人通信中的 0.55733。这里不主张世界纪录。
+整数程序重新核对了全部 1,295,600 行的两个端点。Lean 编译程序逐行复查，内核另行核验了第 103 行的取等运算。定理 `Sail.tetrahedron_of_rows` 仍假设同一行函数满足 `Priced` 和 `Decomposes`。目录生成与期望展开尚未完成端到端形式化。这里不作排名判断。
+
+### 只做有正收益的翻转，能找到全局最优吗？
+
+12 个点上有一张 118 面的无四面体三图。只准删一个旧面时，任何新面都加不进去。若同时删两个特定的面，就能加进四个。同样的 12 个点上还有一张 136 面的合法三图。[例子及任意规模的证明](sail/Flips.md#动态翻转的局部最优障碍) · [Lean 核验](sail/formal/Flip.lean)
 
 ## 12 月 14 日的仿射证书及固定矩阵下的分离
 
