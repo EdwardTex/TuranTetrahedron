@@ -10,9 +10,30 @@ int pc(int x) { return __builtin_popcount(x); }
 int R[n][n], gain[n][n], group[n], mask[3], A[3], rows[n], best = INT_MIN;
 array<int, n + 3> witness;
 long long total;
+int minimum = INT_MAX;
+array<int, n + 3> minimizer;
+vector<array<int, 3>> holes;
+
+// Count distinct missing triples on which the raw inequality loses at least one.
+void check_debit() {
+  int count = 0;
+  for (auto [i,j,k] : holes) {
+    auto wedge = [](int x, int y, int z) {
+      return ((rows[x] >> y) & (rows[x] >> z) & 1) != 0;
+    };
+    if (wedge(i,j,k) || wedge(j,k,i) || wedge(k,i,j)) continue;
+    if (group[i] == group[j] && group[j] == group[k] &&
+        !(((rows[i] >> j) | (rows[j] >> k) | (rows[k] >> i)) & 1)) continue;
+    if (++count >= minimum) return;
+  }
+  minimum = count;
+  copy(A, A + 3, minimizer.begin());
+  copy(group, group + n, minimizer.begin() + 3);
+}
 void dfs(int x, int s) {
   if (x == n) {
     ++total;
+    check_debit();
     for (int i = 0; i < n; i++)
       for (int u = rows[i]; u; u &= u - 1) {
         int j = __builtin_ctz(u);
@@ -47,8 +68,10 @@ int main() {
           ++p;
           for (int w = 0; w < n; w++)
             assert(!face(x, y, w) || !face(x, z, w) || !face(y, z, w));
-        } else
+        } else {
           R[x][y] |= 1 << z;
+          if (x < y && y < z) holes.push_back({x,y,z});
+        }
       }
   for (int x = 0; x < n; x++)
     for (int a = 0; a < n; a++)
@@ -63,5 +86,10 @@ int main() {
   cout << p << " " << total << " " << best << endl;
   for (int i = 0; i < n + 3; ++i)
     cout << (i ? " " : "") << witness[i];
+  cout << endl;
+  assert(minimum == 10);
+  cout << "Minimum missed distinct triples (unordered) " << minimum << endl;
+  for (int i = 0; i < n + 3; ++i)
+    cout << (i ? " " : "") << minimizer[i];
   cout << endl;
 }

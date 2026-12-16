@@ -4,6 +4,18 @@
 
 All 218 extremal isomorphism classes on 3 through 13 vertices admit the following certificate. Its existence at arbitrarily large orders is **open**. The ordinary Turán density bound remains unchanged.
 
+## A criterion using three pairs
+
+[Proof in Chinese](Pairs.zh.md) · [Lean](Pair.lean) · [Tests](pivot.py)
+
+For a pair bc write $d_{bc}$ for its weighted codegree and $r_{bc}$ for the probability that two independent vertices outside its common neighbourhood form an edge of both links, counted with the original weights. Set $B_{bc}=d_{bc}^2-r_{bc}$. With vertex degrees $D_i$ measured on ordered pairs, every face abc satisfies
+
+$$
+D_a+D_b+D_c+B_{bc}+B_{ca}+B_{ab}\le 3.
+$$
+
+Thus on an asymptotically degree-regular sequence one face per graph with pair score sum at least $4/3-o(1)$ would suffice. Existence at unbounded orders for extremizers remains open. For each of the 218 finite classes one can find a face where each external vertex extends two of its pairs and at most two unordered external pairs contribute to the three penalties combined.
+
 ## A common finite property
 
 Orient some pairs without loops or opposite arcs. Write $O_x$ for the out-neighbours of x and $N_{xy}$ for the third vertices completing xy to a face.
@@ -36,7 +48,7 @@ S=\mathbb E[W_x(1-H(x,y,z))-U_{xy}],\qquad
 p+3S+\sum_i s_i^3\le1.
 $$
 
-For a non-monochromatic missing triple with k wedges, the net count is $k-\binom{k}{2}\le1$. Within a class, r is symmetric and a face requires at least one missing anchor triple. Hence $S\ge1/9-\epsilon$ suffices for $p\le5/9+3\epsilon$. The [layered tests](test_raw.py) attain equality. In the [eleven-type local optimum](../flips/README.md), the [maximum](trap.log) over assignments constant on each original type is $120/1331<1/9$. The search permits repeated anchors, fixes the first by translation, and orders the other two by exchanging labels. It does not address fractional assignments.
+For a non-monochromatic missing triple with k wedges, the net count is $k-\binom{k}{2}\le1$. Within a class, r is symmetric and a face requires at least one missing anchor triple. Hence $S\ge1/9-\epsilon$ suffices for $p\le5/9+3\epsilon$. The [layered tests](test_raw.py) attain equality. In the [eleven-type local optimum](../flips/README.md), the [maximum](trap.log) over assignments constant on each original type is $120/1331<1/9$. The search permits repeated anchors, fixes the first by translation, and orders the other two by exchanging labels. [Counting missed triples](Split.lean) with distinct original types gives $3S+\sum_i s_i^3\le 578/1331<4/9$ even under arbitrary splitting of each type among the three labels, with the face table fixed. [Marginal.lean](Marginal.lean) verifies the product sampling identity. The regrouping by original types is a written argument, and the exhaustive lower bound of ten missed unordered triples uses C++.
 
 ## Reproduction and scope
 
@@ -47,7 +59,7 @@ bash compensation/verify.sh
 bash compensation/trap.sh
 ```
 
-The first script uses the pinned environment in [fusion/formal](../fusion/formal/lakefile.toml). It builds the finite catalogues in a temporary directory, reproduces [the orientation masks](orientations.txt), checks them independently and replays five Lean modules. The second script tests the eleven-type example.
+The first script uses the pinned environment in [fusion/formal](../fusion/formal/lakefile.toml). It builds the finite catalogues in a temporary directory, reproduces [the orientation masks](orientations.txt), checks them independently and replays nine Lean modules. The second script tests the eleven-type example.
 
 * [Enumeration](enumerate.cpp) deletes a minimum-degree vertex and extends smaller graphs by all admissible links. The lower cutoff at order s−1 from e faces on s vertices is $e-\lfloor3e/s\rfloor$. Isomorphism is checked by full backtracking inside codegree buckets. Saturation of every target-size representative excludes larger graphs by taking subsets of faces.
 * [Search](find.cpp) assigns rows in order of increasing remaining choices. Each saved line gives n, the zero-based representative and one out-neighbour bitmask per vertex. [Independent checks](verify.py) recover the common face, check all repeated four-position words, and exhaust specific negative tests.

@@ -1,6 +1,8 @@
 693 11691702 120
 0 3 6 1 2 0 2 0 2 1 1 0 1 2
+Minimum missed distinct triples (unordered) 10
+0 1 4 0 2 0 1 1 1 0 1 2 1 2
 
-real	0m3.453s
-user	0m3.433s
-sys	0m0.001s
+real	0m5.421s
+user	0m5.392s
+sys	0m0.002s
