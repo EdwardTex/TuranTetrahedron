@@ -1,0 +1,40 @@
+[((3, 9, 0), 1), ((4, 16, 14), 1), ((5, 26, 13), 1), ((6, 36, 0), 1), ((7, 45, 68), 1), ((7, 49, 32), 3), ((8, 65, 31), 6), ((9, 81, 0), 2), ((10, 99, 59), 1), ((10, 100, 50), 19), ((11, 121, 58), 1), ((11, 122, 49), 39), ((12, 144, 0), 4), ((13, 168, 77), 11), ((13, 169, 68), 127)]
+3 1 9 0 9
+4 1 16 1 13
+5 1 26 3 17
+6 1 36 6 18
+7 4 45 12 9
+8 6 65 13 26
+9 2 81 18 27
+10 20 99 26 21
+11 40 121 32 25
+12 4 144 36 36
+13 138 168 47 27
+five-type star: static optimum 63/125 two bands 127/250
+5c48a257b527733e3b6e9a303355948181c98a66ada4e1a89e0621501131ec56  3.dat
+86c54cdd76e9b7cd666bea5efc98e0da844ab8baee4eb134bbf90357c5cecab0  4.dat
+c452258649a763204c3a335e882dbb5c9ed89b65b12e1e694d8893d2e85b8880  5.dat
+362bcea5ae307fd97132b1ceb5c84d0510b52f24d00fdeaedd4e33e91377cb89  6.dat
+cfcac2303480e810d9b64fd8c1cc1280caec3746d084b6686d28fee2ea914575  7.dat
+81f5a3e66d38e5b40785b0a2157bfd53321a67be26725e48f91d819f445259b7  8.dat
+4cfe1821f31d44ee9902638229189dfc404fc0cb0992a8a02ede9fc24c1f34ee  9.dat
+6fff0dd76f1c9951aa6898471a2e51a1d8556160a2470d31ee7b8272daa11003  10.dat
+449bf9f46302d771720761af8606e87f54b673cf75db2ff57c47629705261325  11.dat
+9a3c504db510d1a5289a7bd47b46577b0a431076125c3f0b665a65d453f5bf2e  12.dat
+e03e95615cf0d7a5208913d88477718a1dee17f194f9ecdb6df8591a1f05c660  13.dat
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Echo.bothDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.rootBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.chargeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Echo.rectangle' does not depend on any axioms
+'Echo.onePair' depends on axioms: [propext]
+'Echo.static' does not depend on any axioms
+'Echo.starMax' depends on axioms: [propext]
+'Echo.starSplit' does not depend on any axioms
+'Echo.localCharge' depends on axioms: [propext]
+'case_13_137' depends on axioms: [propext]
+PASS
