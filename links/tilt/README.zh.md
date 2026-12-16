@@ -2,6 +2,8 @@
 
 [变分和整数界](Tilt.lean) · [有序表](Ordered.lean) · [权重网格](Grid.lean) · [独立计算](audit.py) · [核验记录](verification.log)
 
+[后续的四点判据](../four/README.zh.md)允许任意概率权重、组间重叠，并给出第四个负特征值的充分条件。
+
 ## 1　结论和待证部分
 
 对 $n$ 点无四面体简单三图，记 $d_{ij}$ 为共度，$h_{ij}=d_{ij}/n$，规定 $h_{ii}=0$。取有放回归一化

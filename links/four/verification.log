@@ -1,0 +1,11 @@
+cells ABLV ALUV BCEL BELN BLNV CDEM CELM ELMN LMNU LNUV
+tests 92 pair masks 32
+two layers: p=5/9, S=35/108, spectrum -1/12,-1/36,0 twice each
+assignments 1073741824 candidates 1078 final checks 5624 equalities 2
+witness 79 104 22 22 104 104 0 63 63 0 63
+witness 79 22 104 104 22 22 0 63 63 63 0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'parameters' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'sweep' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'boundary' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+PASS
