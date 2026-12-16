@@ -1,5 +1,7 @@
 # Seven induced hypergraphs in the tetrahedron problem
 
+[Reconstructing the 218 representatives, antisymmetric prices and simultaneous cloning (Chinese)](valve/README.zh.md)
+
 [中文证明稿](README.zh.md) · [Single-link bounds](One.zh.md) · [Trades and obstruction](Trades.zh.md) · [Reproduce](verify.sh) · [Log](verification.log)
 
 Take a root and three pairs. The link of the root is the octahedral graph with these pairs as parts. Triples meeting all three parts are absent. On the three parts choose an orientation, allowing nonedges. A whole pair from part $i$ together with one vertex of part $j$ is a face precisely for $i\to j$. These rules specify all 35 triples and give [seven isomorphism classes](seven.txt).

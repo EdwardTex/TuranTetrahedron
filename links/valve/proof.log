@@ -1,0 +1,26 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Valve.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Valve.pairOfSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Valve.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Valve.winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Valve.integerFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedEdit.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ValvePrice.localPrice' does not depend on any axioms
+'ValvePrice.majority' does not depend on any axioms
+'ValveExamples.example15' does not depend on any axioms
+'ValveExamples.example21' does not depend on any axioms
+'ValveExamples.max15' does not depend on any axioms
+'ValveExamples.max21' does not depend on any axioms
+'ValveExamples.update15' does not depend on any axioms
+'ValveExamples.update21' does not depend on any axioms
+'ValveExamples.tight15' does not depend on any axioms
+'ValveExamples.tight21' does not depend on any axioms
+15 255 {(10, 11): 15, (5, 11): 15}
+15 unique largest independent set at root zero [(1, 2, 6, 7, 12)]
+duplicated [0, 2] removed [6, 8] net 1
+duplicated [6, 8] removed [0, 2] net 0
+21 679 {(10, 11): 21, (8, 10): 21, (4, 10): 21}
+21 unique largest independent set at root zero [(1, 2, 6, 12, 14, 16, 18)]
+duplicated [0, 1] removed [4, 5] net 1
+duplicated [4, 5] removed [0, 1] net 1
+PASS
