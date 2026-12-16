@@ -4,7 +4,7 @@
 The Hong Kong University of Science and Technology (HKUST)<br>
 16 December 2026
 
-[中文说明](README.zh.md) · [Ordinary density certificate](tide/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
+[中文说明](README.zh.md) · [Ordinary density certificate](brook/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
 
 <!-- bounds:start -->
 ## Turán tetrahedron density · International comparison of public upper bounds
@@ -13,14 +13,14 @@ The Hong Kong University of Science and Technology (HKUST)<br>
 
 |Rank|Upper bound|Authors|Proof and scope|
 |---:|---:|---|---|
-| **1** | **0.557263479491** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · Lean 4](tide/README.md)** |
+| **1** | **0.557260764050** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · Lean 4](brook/README.md)** |
 | 2 | 0.557466816168 | Brian Daley | [Rational certificate](https://github.com/brian-egra/turan-tetrahedron-0557467) |
 | 3 | 0.557522 | Bernard Lidický, Jan Volec | [Table 2, upper bound](https://arxiv.org/pdf/2610.33850#page=4) |
 | 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [Theorem 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
 | 5 | 0.561464687226 | Bitter Lemma | [Exact threshold](https://github.com/bitterlemma/erdos-500) |
 | 6 | 0.5615 | Rahil Baber | [Section 5.1](https://arxiv.org/pdf/1201.3587#page=14) |
 
-**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. This project still needs Lean proofs of catalogue coverage and the expectation expansion. [Ranking checks](comparison/README.md)
+**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. [Ranking checks](comparison/README.md)
 <!-- bounds:end -->
 
 ## Four points, three questions
@@ -91,7 +91,7 @@ For example, AAB passes because both A points point to B. ABB fails because A se
 
 | Problem | Result in this repository | Verification |
 |---|---|---|
-| [All tetrahedron-free 3-graphs](tide/README.md) | Computer-assisted upper bound below 0.557263479491 | Integer replay and Lean 4 proof |
+| [All tetrahedron-free 3-graphs](brook/README.md) | Computer-assisted upper bound below 0.557260764050 | Integer replay and Lean 4 proof |
 | [Weighted oriented models with face deletions](generalized-fdf/README.md) | $p\le 5/9$ for specified ranges of pair density and for all complete multipartite underlying graphs | Lean proofs of these cases and a fractional cover inequality |
 
 Both the unrestricted generalized FDF question and the ordinary Turán conjecture remain open here. The oriented model imposes extra structure. We have no reduction from arbitrary tetrahedron-free 3-graphs to that model.
@@ -106,13 +106,15 @@ Both the unrestricted generalized FDF question and the ordinary Turán conjectur
 
 $$
 \pi(K_4^{(3)})\le
-\frac{2473403111829252283}{4438480544411357263}
-<0.557263479491.
+\frac{1074985655044200422}{1929053190885091829}
+<0.557260764050.
 $$
 
-[Seven-position certificate, proof and replay](tide/README.md) · [Lean upper bound](tide/formal/Finish.lean) · [Earlier joint certificate](fusion/README.md)
+[Seven-position certificate, proof and replay](brook/README.md) · [Lean upper bound](brook/formal/Finish.lean) · [Earlier joint certificate](fusion/README.md)
 
-[The Lean theorem](tide/formal/Finish.lean) proves the ordinary upper bound. It uses one score for the expectation identity and the price bound. Catalogue coverage and full permutation checks use `native_decide` and trust Lean's compiler. [Axioms and logs](tide/theorem.log) · [Joint flips and random gains](flips/Joint.md)
+[The Lean theorem](brook/formal/Finish.lean) proves the ordinary upper bound. It uses one score for the expectation identity and the price bound. Catalogue coverage and full permutation checks use `native_decide` and trust Lean's compiler. [Axioms and logs](brook/theorem.log) · [Joint flips and random gains](flips/Joint.md)
+
+[Degree deviation and randomized reweighting](brook/README.md) · [Lean theorem](brook/formal/Strength.lean)
 
 ### Can profitable flips find a global optimum?
 

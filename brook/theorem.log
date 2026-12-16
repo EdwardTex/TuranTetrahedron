@@ -1,0 +1,244 @@
+Wed Dec 16 05:02:13 UTC 2026
+Catalogue and price proof with 24 jobs
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Tide.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.optimal_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.price_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.tetrahedron_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2578636 words; 4300 factor rows; sha256 bbbad9ed9707ac739b2d02f584c0f9b4538b36c9b6c1ccc4ef3d37c8b608faad
+
+real	0m7.102s
+user	0m0.415s
+sys	0m0.279s
+
+real	0m8.330s
+user	0m1.449s
+sys	0m0.558s
+
+real	0m8.741s
+user	0m2.592s
+sys	0m0.320s
+'Tide.upper_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Drift.bestProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m13.327s
+user	1m5.815s
+sys	0m0.567s
+
+real	0m10.356s
+user	0m1.492s
+sys	0m0.438s
+'ExactPrice.packedAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.212s
+user	0m1.690s
+sys	0m0.958s
+
+real	0m6.995s
+user	0m0.507s
+sys	0m0.355s
+
+real	0m7.574s
+user	0m0.812s
+sys	0m0.394s
+'Tide.pricedLookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.pricedTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.657s
+user	0m1.652s
+sys	0m0.777s
+'Tide.certificate_decomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.certificate_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.tetrahedron_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.catalogueCoverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	0m16.892s
+user	1m15.052s
+sys	0m3.815s
+'Tide.filters_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.concreteDecomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.concreteInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.concreteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ready, 80 threads, 1.186 s
+Concrete external audit PASS, 1295600 rows x 5040 permutations, 9.084 s
+'Tide.cut_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.piece_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.density_of_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.concreteDecomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.catalogueCoverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.twiceTableAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.priced_of_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedron_of_matches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS: Lean reduction and external check of Matches.
+
+real	0m7.096s
+user	0m0.518s
+sys	0m0.284s
+
+real	0m7.521s
+user	0m0.832s
+sys	0m0.294s
+
+real	0m7.311s
+user	0m0.579s
+sys	0m0.327s
+
+real	0m10.903s
+user	0m2.277s
+sys	0m0.491s
+
+real	0m17.657s
+user	0m2.119s
+sys	0m0.689s
+
+real	0m6.769s
+user	0m0.354s
+sys	0m0.274s
+'Tide.pricedOfOrbit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	0m16.361s
+user	0m1.562s
+sys	0m0.607s
+Checking group 0 of 0..111
+Checking group 1 of 0..111
+Checking group 3 of 0..111
+Checking group 13 of 0..111
+Checking group 7 of 0..111
+Checking group 12 of 0..111
+Checking group 18 of 0..111
+Checking group 29 of 0..111
+Checking group 11 of 0..111
+Checking group 40 of 0..111
+Checking group 62 of 0..111
+Checking group 4 of 0..111
+Checking group 82 of 0..111
+Checking group 2 of 0..111
+Checking group 75 of 0..111
+Checking group 37 of 0..111
+Checking group 73 of 0..111
+Checking group 65 of 0..111
+Checking group 42 of 0..111
+Checking group 15 of 0..111
+Checking group 34 of 0..111
+Checking group 41 of 0..111
+Checking group 36 of 0..111
+Checking group 45 of 0..111
+Checking group 67 of 0..111
+Checking group 19 of 0..111
+Checking group 24 of 0..111
+Checking group 64 of 0..111
+Checking group 16 of 0..111
+Checking group 68 of 0..111
+Checking group 86 of 0..111
+Checking group 48 of 0..111
+Checking group 76 of 0..111
+Checking group 93 of 0..111
+Checking group 47 of 0..111
+Checking group 27 of 0..111
+Checking group 110 of 0..111
+Checking group 32 of 0..111
+Checking group 77 of 0..111
+Checking group 66 of 0..111
+Checking group 54 of 0..111
+Checking group 61 of 0..111
+Checking group 107 of 0..111
+Checking group 51 of 0..111
+Checking group 31 of 0..111
+Checking group 35 of 0..111
+Checking group 17 of 0..111
+Checking group 56 of 0..111
+Checking group 74 of 0..111
+Checking group 58 of 0..111
+Checking group 79 of 0..111
+Checking group 81 of 0..111
+Checking group 88 of 0..111
+Checking group 44 of 0..111
+Checking group 33 of 0..111
+Checking group 101 of 0..111
+Checking group 71 of 0..111
+Checking group 90 of 0..111
+Checking group 91 of 0..111
+Checking group 21 of 0..111
+Checking group 111 of 0..111
+Checking group 43 of 0..111
+Checking group 30 of 0..111
+Checking group 69 of 0..111
+Checking group 49 of 0..111
+Checking group 6 of 0..111
+Checking group 26 of 0..111
+Checking group 63 of 0..111
+Checking group 99 of 0..111
+Checking group 38 of 0..111
+Checking group 23 of 0..111
+Checking group 96 of 0..111
+Checking group 83 of 0..111
+Checking group 28 of 0..111
+Checking group 60 of 0..111
+Checking group 106 of 0..111
+Checking group 103 of 0..111
+Checking group 20 of 0..111
+Checking group 72 of 0..111
+Checking group 50 of 0..111
+Checking group 92 of 0..111
+Checking group 108 of 0..111
+Checking group 39 of 0..111
+Checking group 14 of 0..111
+Checking group 78 of 0..111
+Checking group 95 of 0..111
+Checking group 46 of 0..111
+Checking group 105 of 0..111
+Checking group 9 of 0..111
+Checking group 97 of 0..111
+Checking group 5 of 0..111
+Checking group 22 of 0..111
+Checking group 10 of 0..111
+Checking group 25 of 0..111
+Checking group 98 of 0..111
+Checking group 100 of 0..111
+Checking group 104 of 0..111
+Checking group 109 of 0..111
+Checking group 87 of 0..111
+Checking group 59 of 0..111
+Checking group 84 of 0..111
+Checking group 102 of 0..111
+Checking group 70 of 0..111
+Checking group 80 of 0..111
+Checking group 55 of 0..111
+Checking group 94 of 0..111
+Checking group 85 of 0..111
+Checking group 8 of 0..111
+Checking group 57 of 0..111
+Checking group 89 of 0..111
+Checking group 53 of 0..111
+Checking group 52 of 0..111
+
+real	16m15.674s
+user	1430m12.959s
+sys	116m12.656s
+'Tide.allBlocks' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+
+real	0m7.074s
+user	0m0.581s
+sys	0m0.291s
+'Tide.fullyIdentified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.fullyPriced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.boundFromSampling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_le' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.verifiedUpperBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS: Tide.tetrahedronDensity_le
+formal/full.sh: line 35: syntax error near unexpected token `do'
+
+real	23m31.632s
+user	1457m8.683s
+sys	117m27.432s
+Wed Dec 16 05:25:45 UTC 2026

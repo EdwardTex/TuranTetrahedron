@@ -1,0 +1,41 @@
+Wed Dec 16 05:26:09 UTC 2026
+'Tide.fullyIdentified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.fullyPriced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.boundFromSampling' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_le' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.tetrahedronDensity_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.verifiedUpperBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS: Tide.tetrahedronDensity_le
+'Tide.Center.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.atMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.linearGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.quadraticGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.weightedSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.selectorGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.degreeGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.slopeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.crossMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.linearSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.gainSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.degreeSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.slopeSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.selectGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.Center.randomGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tide.verifiedDegreeBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Tide.deviationLimit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS: Tide.verifiedDegreeBound
+
+real	1m5.182s
+user	1m28.058s
+sys	0m4.840s
+Wed Dec 16 05:27:14 UTC 2026

@@ -56,11 +56,11 @@ def render(zh):
            "|---:|---:|---|---|"]
     for i,(v,name,link,en,cn) in enumerate(rows,1):
         proof=link or (folder+("/README.zh.md" if zh else "/README.md"))
-        cells=[str(i),show(v),name,"["+(cn if zh else en)+"]("+proof+")"]
+        cells=[str(i),show(v) if link else "0.%012d"%ceil12(v),name,"["+(cn if zh else en)+"]("+proof+")"]
         if link is None:cells=["**"+t+"**" for t in cells]
         table+=["| "+" | ".join(cells)+" |"]
-    table+=["",("**另有报告值 0.55733。** Katsuki Fujisawa、Aldo Kiem、Sebastian Pokutta、Christoph Spiegel 的结果来自[表 2 和文献 30](https://arxiv.org/pdf/2610.33850#page=4)所列私人通信。未找到公开证明，单列供比较。本项目仍需补全 Lean 的目录与期望展开证明。[排名核对](comparison/README.md)" if zh else
-        "**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. This project still needs Lean proofs of catalogue coverage and the expectation expansion. [Ranking checks](comparison/README.md)"),"<!-- bounds:end -->"]
+    table+=["",("**另有报告值 0.55733。** Katsuki Fujisawa、Aldo Kiem、Sebastian Pokutta、Christoph Spiegel 的结果来自[表 2 和文献 30](https://arxiv.org/pdf/2610.33850#page=4)所列私人通信。未找到公开证明，单列供比较。[排名核对](comparison/README.md)" if zh else
+        "**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. [Ranking checks](comparison/README.md)"),"<!-- bounds:end -->"]
     return "\n".join(table)
 def lean():
     out=["import Std","namespace BoundOrder","-- Arithmetic on the cited numbers. See the sources for the actual bounds."]
