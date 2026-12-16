@@ -1,0 +1,25 @@
+cyclic restrictions [(0, 0, 0, 0), (0, 0, 3, 0), (0, 1, 2, 0), (0, 2, 1, 0), (0, 3, 0, 0), (0, 3, 3, 0), (1, 1, 1, 1), (2, 2, 2, 2)]
+signed rows: 23328 rooted orders, no induced pentagon
+7-vertex trap: 012 015 016 023 026 034 036 045 046 056 123 124 125 134 135 136 146 245 246 256 345 356
+shared cost: -026 +024 +236
+graphs 218 links 2594 size 4 observed 11 absent []
+graphs 218 links 2594 size 5 observed 33 absent [220]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'LoopBalance.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.oneWay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopBalance.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopTest.loop' depends on axioms: [propext]
+'LoopTest.pins' depends on axioms: [propext]
+'LoopTest.middle' does not depend on any axioms
+'LoopTest.opposite' depends on axioms: [propext]
+'LoopTest.xorLink' does not depend on any axioms
+'LoopTest.cutLink' does not depend on any axioms
+'Pentagon.seven' depends on axioms: [propext]
+Witness.lean checked separately with the same source and same catalogue input (340.240 s)
+'test_13_137' depends on axioms: [propext]
+PASS
