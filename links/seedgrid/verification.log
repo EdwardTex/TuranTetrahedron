@@ -1,0 +1,19 @@
+rank 2 denominator counts {1: 2, 2: 2}
+rank 3 denominator counts {4: 8}
+rank 4 denominator counts {1: 492, 2: 636, 3: 144, 4: 504, 5: 48, 6: 96}
+transversal test 331/594 all-equal extension makes a tetrahedron
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'SeedGrid.corners' depends on axioms: [propext]
+'SeedGrid.blocks' does not depend on any axioms
+'SeedGrid.grid' does not depend on any axioms
+'SeedGrid.bias' does not depend on any axioms
+'Obstruction.slices' does not depend on any axioms
+'Obstruction.gap' does not depend on any axioms
+'SeedGrid.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGrid.centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGrid.unitEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGrid.removeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGrid.blockValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGrid.criticalValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGrid.fixedRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
