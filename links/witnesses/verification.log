@@ -1,0 +1,33 @@
+5 1 (Fraction(1, 4), 0) 1/4 0 1 1
+6 1 (Fraction(1, 2), 0) 1/2 0 6 6
+7 4 (Fraction(12, 25), 2) 2/5 6 12 15
+8 6 (Fraction(25, 48), 2) 17/48 49 34 36
+9 2 (Fraction(3, 5), 0) 3/10 51 81 81
+10 20 (Fraction(82, 139), 10) 48/145 668 138 144
+11 40 (Fraction(65, 109), 9) 3/8 1802 243 252
+12 4 (Fraction(9, 14), 0) 3/7 258 426 432
+13 138 (Fraction(288, 461), 15) 37/94 11324 639 660
+15 14 forced [(0, 2, 3, 4, 5), (0, 2, 3, 5, 6)] lost [(0, 1, 2, 3, 5), (0, 2, 3, 4, 5), (0, 2, 3, 5, 6)]
+14 15 forced [(0, 2, 3, 4, 6), (0, 2, 4, 5, 6)] lost [(0, 2, 3, 4, 6), (0, 2, 4, 5, 6)]
+representatives 964 labelled 477965
+seven upper 16269099276496095761807/50000000000000000000000 at 0
+lower 1035781/3131802 0.3307300397662432
+representatives 964 labelled 477965
+pairs upper 1483711765975457430739/50000000000000000000000 at 0
+lower 24025/230769 0.10410843744177077
+representatives 964 labelled 477965
+ratio upper 19045093115655387285053/50000000000000000000000 at 0
+lower 1571882/22670325 0.0693365445797535
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Witnesses.unique' does not depend on any axioms
+'Witnesses.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witnesses.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witnesses.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witnesses.taper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witnesses.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witnesses.drop' depends on axioms: [propext, Quot.sound]
+'Witnesses.counted' depends on axioms: [propext, Quot.sound]
+Lean checked seven.txt on 964 representatives, 477965 labelled graphs.
+Lean checked pairs.txt on 964 representatives, 477965 labelled graphs.
+Lean checked ratio.txt on 964 representatives, 477965 labelled graphs.
+PASS
