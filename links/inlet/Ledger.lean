@@ -9,7 +9,7 @@ noncomputable section
 
 -- At the arc x → t, y,z ∈ I_t ∩ M_x, both in S precisely when both booleans hold.
 def bit (x : Bool) : Nat := if x then 1 else 0
-theorem overlap (y z face : Bool) (safe : y && z && face = false) :
+theorem overlap (y z face : Bool) (safe : (y && z && face) = false) :
     bit (!face) = bit (y && z) + bit (!face && !(y && z)) := by
   cases y <;> cases z <;> cases face <;> first | rfl | contradiction
 
