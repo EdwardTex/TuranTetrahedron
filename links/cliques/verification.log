@@ -1,0 +1,36 @@
+unit 472597573284000000
+PASS 1023 labelled graphs, 33 orbits, both endpoints
+k=13, clique=6, q=12, alpha(M)=12, alpha(O+M)=159/13, excess=22
+k=14, clique=7, q=14, alpha(M)=13, alpha(O+M)=14, excess=1393/9
+order classes relaxed-A A B
+3 1 0 0 0
+4 1 0 0 0
+5 1 0 0 0
+6 1 0 0 0
+7 4 0 0 0
+8 6 0 0 0
+9 2 0 0 0
+10 20 12 0 0
+11 40 59 0 0
+12 4 0 0 0
+13 138 1328 0 0
+PASS 218 representatives
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Five.checked' does not depend on any axioms
+'Budget.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.localIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.medium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.fourDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.noFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.largeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.smallSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueCharge.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

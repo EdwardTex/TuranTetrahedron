@@ -1,6 +1,6 @@
 # 七点诱导子图与一般极值序列的结构
 
-[English](README.md) · [链接二染色证书](mixed/catalogue/README.zh.md) · [混合三角形补偿](mixed/README.zh.md) · [单根的独立判据](One.zh.md) · [缺失三环的匹配及联合翻转](Cycles.zh.md) · [掩码与等面数翻转](Trades.zh.md) · [目录逐图数据](roots.txt) · [重算](verify.sh) · [日志](verification.log)
+[English](README.md) · [218 个最优解均避开的八点与十二点图案](cliques/README.zh.md) · [链接二染色证书](mixed/catalogue/README.zh.md) · [混合三角形补偿](mixed/README.zh.md) · [单根的独立判据](One.zh.md) · [缺失三环的匹配及联合翻转](Cycles.zh.md) · [掩码与等面数翻转](Trades.zh.md) · [目录逐图数据](roots.txt) · [重算](verify.sh) · [日志](verification.log)
 
 设 $\pi=\pi(K_4^{(3)})$，$a=5/9$。本文考虑没有预设定向、分组或共度限制的无四面体简单三图。给出一项**关于真实极值序列的必要条件**以及避开指定诱导子图时的稳定性证明。尚未排除这些诱导子图以正密度持续出现，普通猜想仍然开放。极限部分为数学证明稿，核验范围见末节。
 
