@@ -11,6 +11,8 @@ A move chooses a pair x,y and may replace **all** faces containing that pair. Ev
 
 Neither assertion concerns moves that can change arbitrary additional rows in the same step. Both address a limitation of a proof strategy. They leave the Turán conjecture open.
 
+[Coordinated flips](Joint.md) can escape this particular strict local optimum. Ten pivots give one extra face. With 99 vertices a larger random update gives a mean gain of $112/3$ faces, and a fixed choice gives 45. [Lean label tests](Escape.lean) · [Enumeration](joint.py)
+
 ## The exact update price
 
 On the remaining vertices connect u and v if both xuv and yuv are faces. The new set of third vertices for xy must be independent in this conflict graph. This also suffices because any new tetrahedron must contain xy. Thus the best gain is the independence number minus the current row size.

@@ -1,0 +1,3 @@
+Checked 3060 four-label multisets, rewritten = False
+Checked 3060 four-label multisets, rewritten = True
+PASS 99 vertices: [82863, 82864] [82863, 82908] expected gain 112/3
