@@ -1,6 +1,6 @@
 # 等面数联合翻转、共度平方和与 15 点障碍
 
-[English](README.md) · [三组联合移重](Split.zh.md) · [核验日志](verification.log) · [重算脚本](verify.sh)
+[English](README.md) · [三组联合移重](Split.zh.md) · [核验日志](verification.log) · [重算脚本](verify.sh) · [从点对恢复有序构造](../rows/README.zh.md)
 
 **研究问题**　可以先在面数最优解之间移动，再用一个次级目标挑选容易分析的代表吗？有限数据支持这个方向，但也排除了一个很自然的局部版本。下文没有证明普通 Turán 密度的猜想上界。
 

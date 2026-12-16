@@ -1,6 +1,6 @@
 # Moving among extremal tetrahedron-free triple systems
 
-[中文证明与计算细节](README.zh.md) · [Weighted perturbations in Chinese](Split.zh.md) · [Reproduction log](verification.log)
+[中文证明与计算细节](README.zh.md) · [Weighted perturbations in Chinese](Split.zh.md) · [Reproduction log](verification.log) · [Recovering the ordered family](../rows/README.md)
 
 A move of width at most $w$ preserves the number of faces and tetrahedron-freeness. After relabelling, every changed triple must contain one of at most $w$ selected pairs. Pairs may overlap. Put $M=\sum_{x<y}d(x,y)^2$.
 

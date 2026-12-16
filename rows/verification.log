@@ -1,0 +1,38 @@
+3 1 1 1 0.001107
+4 4 3 1 0.001186
+5 10 6 1 0.001233
+6 82 35 8 0.001394
+7 2609 949 90 0.00467
+8 19154 2067 349 0.018174
+9 320434 6690 1365 0.103477
+10 1814137 8754 1174 0.515161
+11 8965822 16350 2772 3.09547
+12 49092210 28840 4974 19.9343
+13 77444898 1036 138 49.7169
+3 1 [(0, 1)]
+4 1 [(0, 1)]
+5 1 [(0, 1)]
+6 1 [(0, 1)]
+7 4 [(0, 4)]
+8 6 [(0, 6)]
+9 2 [(0, 2)]
+10 20 [(0, 20)]
+11 40 [(0, 36), (3, 2), (4, 2)]
+12 4 [(0, 4)]
+13 138 [(0, 108), (4, 4), (5, 2), (6, 23), (8, 1)]
+PASS witnesses and diagonal family for k = 1..12
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Charge.cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charge.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.blocker' does not depend on any axioms
+'Rows.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS all checks
