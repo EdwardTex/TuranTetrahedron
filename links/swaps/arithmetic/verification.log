@@ -1,0 +1,4 @@
+cases 1991 search nodes 826819 feasible 0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'arithmetic' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+PASS

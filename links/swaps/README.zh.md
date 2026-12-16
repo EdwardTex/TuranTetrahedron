@@ -2,6 +2,8 @@
 
 [四点判据](../four/README.zh.md) · [三字母局部检查](Swap.lean) · [五字母整数界](Bounds.lean) · [分割树](Cuts.lean) · [独立复算](audit.py) · [运行记录](verification.log)
 
+[后续的等重关系排除](arithmetic/README.zh.md)进一步把超界极值的独立子集等式数限制到 2 或 3，并排除公分母至多 30 的权重。
+
 ## 1　结论与范围
 
 设 $P=\pi(K_4^{(3)})$。考虑五个字母上一个有序零一表 $T$，要求
