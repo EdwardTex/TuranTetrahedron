@@ -19,7 +19,7 @@ if [[ ! -d .lake/packages/mathlib/.lake/build/lib/lean/Mathlib ]]; then
 fi
 lake env lean --version
 export LEAN_PATH="$tmp:$(lake env printenv LEAN_PATH)"
-for name in Charge Bounds; do
+for name in Charge Bounds Move Exact; do
     lean -R "$tmp" -o "$tmp/$name.olean" "$tmp/$name.lean" | tee "$tmp/$name.log"
     if grep -E 'warning:|sorryAx|error:|Lean.ofReduceBool' "$tmp/$name.log"; then exit 1; fi
 done

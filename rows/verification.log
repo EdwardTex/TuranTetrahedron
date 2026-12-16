@@ -1,14 +1,14 @@
-3 1 1 1 0.001107
-4 4 3 1 0.001186
+3 1 1 1 0.001109
+4 4 3 1 0.001183
 5 10 6 1 0.001233
-6 82 35 8 0.001394
-7 2609 949 90 0.00467
-8 19154 2067 349 0.018174
-9 320434 6690 1365 0.103477
-10 1814137 8754 1174 0.515161
-11 8965822 16350 2772 3.09547
-12 49092210 28840 4974 19.9343
-13 77444898 1036 138 49.7169
+6 82 35 8 0.001381
+7 2609 949 90 0.004596
+8 19154 2067 349 0.017631
+9 320434 6690 1365 0.105615
+10 1814137 8754 1174 0.517602
+11 8965822 16350 2772 3.09385
+12 49092210 28840 4974 19.8768
+13 77444898 1036 138 49.8033
 3 1 [(0, 1)]
 4 1 [(0, 1)]
 5 1 [(0, 1)]
@@ -35,4 +35,14 @@ Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 'Rows.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Rows.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Rows.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.preserve' does not depend on any axioms
+'ExactRows.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRows.few' does not depend on any axioms
 PASS all checks

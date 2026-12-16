@@ -2,6 +2,8 @@
 
 [中文报告与证明](README.zh.md) · [Witnesses](cuts.txt) · [Reproduction](verify.sh) · [Log](verification.log)
 
+[Finite equality theorem and proof in Chinese](Exact.zh.md) · For $3k$ vertices with a complete tripartite orientation covering the faces, write $l=k-\min |X|$ over the three classes. If at most $\max(1,\lfloor l/3\rfloor)$ directed two-edge paths between the two largest classes are missing as faces, then $e\le (5k^3-3k^2)/2$, with equality exactly for ordered sign words. The deletion condition can be dropped when $l\le2$ or the two largest classes have no alternating four-cycle. [Move.lean](Move.lean) checks the local transfers and [Exact.lean](Exact.lean) checks polynomial estimates.
+
 Partition a tetrahedron-free 3-graph on $3k$ vertices into three equal classes. For each pair $x,y$ in different classes, take the smaller number of missing neighbors in the two classes, excluding the endpoints. Sum these numbers over unordered cross pairs to obtain $L$.
 
 For $p=6e/(3k)^3$ and $\Delta=(L+3k^2)/k^3$, the following bound holds for **every** such partition.
