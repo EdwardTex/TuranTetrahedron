@@ -1,0 +1,39 @@
+3 1 1 1
+4 1 1 3
+5 1 1 6
+6 1 0 0
+7 4 4 12
+8 6 5 1
+9 2 0 0
+10 20 18 4
+11 40 34 3
+12 4 0 0
+13 138 120 7
+layers 1 density 5/9 tight 1/3
+layers 2 density 5/9 tight 1/6
+layers 3 density 5/9 tight 1/9
+layers 4 density 5/9 tight 1/12
+layers 5 density 5/9 tight 1/15
+layers 6 density 5/9 tight 1/18
+layers 7 density 5/9 tight 1/21
+layers 8 density 5/9 tight 1/24
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Shore.ordered' depends on axioms: [propext]
+'Shore.account' does not depend on any axioms
+'Shore.noNewTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.resetCost' does not depend on any axioms
+'Shore.mixed' depends on axioms: [propext]
+'Shore.strictDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.charge' does not depend on any axioms
+'Shore.fourClasses' does not depend on any axioms
+'Shore.incomparable' depends on axioms: [propext]
+'Shore.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.cyclic' depends on axioms: [propext]
+'Shore.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.addPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.sameDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shore.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
