@@ -55,3 +55,7 @@ python3 check.py
 [Lean nine-point audit](nine.log) · [Lean support audit](trap.log) · [Independent replay](run.log)
 
 The finite checks and scalar comparisons run in Lean. The interpretation of the support counts and the path proof for general m are the arguments above. The Python replay checks every insertion for 99, 132 and 165 vertices.
+
+## Allowing every compatible orientation
+
+[Two integer certificates](prices/README.zh.md) show that for the eleven-type example with $m\ge3$ vertices per type, deleting $r$ faces allows at most $(1-1/(3m))r$ missing directed triangles to be inserted. This is sharp. The orientation may distinguish individual vertices of one type. It must have no digons and no source on an original face. The deletions are unrestricted. A second bound gives a quadratic loss for edits of positive limiting density.
