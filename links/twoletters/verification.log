@@ -1,0 +1,35 @@
+diagonal: 7 active binary tables, 32/343 pass polarization, 0 survive
+cut heavy [(0, 3, 3, 0)] all third-state tests passed
+xor heavy [(0, 3, 3, 0)] all third-state tests passed
+cycle heavy [(0, 3, 3, 0)] all third-state tests passed
+gap on 1/2 1 >= 1265/147456
+gap on 1/2 2/3 >= 2821/9437184
+n count min_R max_R
+3 1 1/162 1/162
+4 1 41/10240 41/10240
+5 1 4859/1718750 4859/1718750
+6 1 7/648 7/648
+7 4 104450/15647317 1625/235298
+8 6 2579/573440 899/147456
+9 2 359/43740 5/486
+10 20 587/102000 297/40000
+11 40 1375351/311794736 15974631/2416409204
+12 4 35/5184 25/2592
+13 138 25194964/4957132843 28944608/3827659537
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'TwoLetters.binary' depends on axioms: [propext]
+'TwoLetters.threeStates' depends on axioms: [propext]
+'LinkTest.heavy' depends on axioms: [propext]
+'LinkTest.neighbors' depends on axioms: [propext]
+'TwoLetters.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.tournament' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.noLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.biased' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetters.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
