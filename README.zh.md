@@ -118,6 +118,8 @@ $$
 
 [经典三块占比至少 55% 时的移重定理与分层抽样](braid/README.zh.md) · [Lean 定理](braid/Extension.lean)
 
+[双层链接的精确补偿系数与移重公式](loom/README.zh.md) · [Lean 上界](loom/Local.lean) · [达界构造](loom/Lower.lean)
+
 ### 只做有正收益的翻转，能找到全局最优吗？
 
 [九点反例与任意规模构造](flips/README.zh.md)从固定点对的最优起点出发。9 个点时，每步都取当前最大收益仍可能停在 52 个面，而 54 个面可行。任意大规模下，只接受严格增益也可能走到无法再改进的较差终点。[九点 Lean 检查](flips/Nine.lean) · [十一类 Lean 检查](flips/Trap.lean)

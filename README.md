@@ -118,6 +118,8 @@ $$
 
 [Reweighting a cyclic triple of mass at least 55% and sampling layers](braid/README.md) · [Lean theorem](braid/Extension.lean)
 
+[Sharp link bounds for two layers and a reweighting inequality](loom/README.md) · [Lean upper bound](loom/Local.lean) · [Sharpness](loom/Lower.lean)
+
 ### Can profitable flips find a global optimum?
 
 [Two tests of greedy updates](flips/README.md) start at the fixed-pair optimum. On nine vertices, taking a largest gain at every step can stop at 52 faces when 54 are possible. On arbitrarily large instances, strictly profitable moves can lead to a suboptimal strict local maximum. [Nine-point Lean checks](flips/Nine.lean) · [Eleven-type Lean checks](flips/Trap.lean)

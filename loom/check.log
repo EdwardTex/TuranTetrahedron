@@ -1,0 +1,45 @@
+Wed Dec 16 06:42:13 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Wed Dec 16 06:43:12 UTC 2026
+'Loom.Board.legal_iff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Board.free' depends on axioms: [Lean.ofReduceBool]
+'Loom.Board.balanced' depends on axioms: [Lean.ofReduceBool]
+'Loom.Board.corners' depends on axioms: [propext, Lean.ofReduceBool]
+'Loom.cells' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.One.cover' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.One.cells' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.anyPack' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Loom.sparse' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Loom.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.paired' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.single' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.Tie.admissible' depends on axioms: [propext, Lean.ofReduceBool]
+'Loom.Tie.valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Tie.sharp' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.matrix' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.exhaust' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.rule' depends on axioms: [propext, Lean.ofReduceBool]
+'Loom.Ridge.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.Ridge.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.Ridge.upper' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.endpoint' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.segment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.localBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.Witness.valid' depends on axioms: [propext, Lean.ofReduceBool]
+'Loom.Ridge.Witness.ratio' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.Witness.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.Ridge.Witness.strict' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.Family.valid' depends on axioms: [propext, Lean.ofReduceBool]
+'Loom.Ridge.Family.ratio' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Loom.Ridge.Family.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Loom.Ridge.Family.scaled' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+PASS 143 modules
+Wed Dec 16 06:45:41 UTC 2026
+
+real	3m28.620s
+user	10m7.657s
+sys	34m47.795s
