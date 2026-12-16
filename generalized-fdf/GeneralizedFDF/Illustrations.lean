@@ -77,5 +77,17 @@ theorem samples :
     count 3 (candidate (cycle 3)) = 15 ∧
     count 4 (candidate square) = 36 ∧ count 4 repaired = 30 := by decide +kernel
 
+/-- The two rows in the worked example on the home page. -/
+def byRepetition (repeatLabel : Bool) (h : Table Point) : Table Point := fun x y z =>
+  ((x == y || y == z || z == x) == repeatLabel) && h x y z
+
+theorem squareBreakdown :
+    (∀ x y, candidate square x x y = square x y) ∧
+    count 4 (byRepetition false (candidate square)) = 4*6 ∧
+    count 4 (byRepetition false repaired) = 3*6 ∧
+    count 4 (byRepetition true (candidate square)) = 4*3 ∧
+    count 4 (byRepetition true repaired) = 4*3 ∧
+    4*6+4*3 = 36 ∧ 3*6+4*3 = 30 ∧ 4^3 = 64 := by decide +kernel
+
 theorem fractions : 15*9 = 5*27 ∧ 12*9 = 4*27 ∧ 30*9 < 5*64 := by decide
 end GeneralizedFDF.Pictures

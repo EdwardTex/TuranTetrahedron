@@ -46,5 +46,6 @@ run_cmd do
 #print axioms GeneralizedFDF.Pictures.second
 #print axioms GeneralizedFDF.Pictures.third
 #print axioms GeneralizedFDF.Pictures.samples
+#print axioms GeneralizedFDF.Pictures.squareBreakdown
 #print axioms GeneralizedFDF.Pictures.fractions
 #print GeneralizedFDF.Conjecture

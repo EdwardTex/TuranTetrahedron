@@ -1,6 +1,5 @@
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
-✔ [1467/1475] Built GeneralizedFDF.Illustrations
-ℹ [1468/1475] Built GeneralizedFDF.Compensation
+ℹ [1467/1475] Replayed GeneralizedFDF.Compensation
 info: ././././GeneralizedFDF/Compensation.lean:218:0: 'Pivot.Board.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././GeneralizedFDF/Compensation.lean:361:0: 'Pivot.Board.build' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././GeneralizedFDF/Compensation.lean:362:0: 'Pivot.Board.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -10,16 +9,13 @@ info: ././././GeneralizedFDF/Compensation.lean:559:0: 'Pivot.Board.stationary' d
 info: ././././GeneralizedFDF/Compensation.lean:633:0: 'Pivot.Board.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././GeneralizedFDF/Compensation.lean:745:0: 'Pivot.Board.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././GeneralizedFDF/Compensation.lean:754:0: 'Pivot.Board.two_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [1469/1475] Built GeneralizedFDF.Model
-✔ [1470/1475] Built GeneralizedFDF.Separation
-✔ [1471/1475] Built GeneralizedFDF.Sharp
-ℹ [1472/1475] Built GeneralizedFDF.Multipartite
+ℹ [1469/1475] Replayed GeneralizedFDF.Multipartite
 info: ././././GeneralizedFDF/Multipartite.lean:334:0: 'GeneralizedFDF.Model.Parts.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././GeneralizedFDF/Multipartite.lean:335:0: 'GeneralizedFDF.Model.multipartite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [1473/1475] Built GeneralizedFDF.Support
+✔ [1473/1475] Built GeneralizedFDF.Illustrations
 ✔ [1474/1475] Built GeneralizedFDF
 Build completed successfully.
-GeneralizedFDF.Illustrations (32 safe declarations)
+GeneralizedFDF.Illustrations (35 safe declarations)
 GeneralizedFDF.Compensation (121 safe declarations)
 GeneralizedFDF.Model (69 safe declarations)
 GeneralizedFDF.Multipartite (39 safe declarations)
@@ -27,7 +23,7 @@ GeneralizedFDF.Sharp (32 safe declarations)
 GeneralizedFDF.Support (20 safe declarations)
 GeneralizedFDF.Separation (32 safe declarations)
 GeneralizedFDF (0 safe declarations)
-345 safe declarations checked. Axioms [propext, Quot.sound, Classical.choice]
+348 safe declarations checked. Axioms [propext, Quot.sound, Classical.choice]
 'Pivot.Board.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pivot.Board.two_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GeneralizedFDF.Model.counting' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -51,6 +47,7 @@ GeneralizedFDF (0 safe declarations)
 'GeneralizedFDF.Pictures.second' depends on axioms: [propext]
 'GeneralizedFDF.Pictures.third' depends on axioms: [propext]
 'GeneralizedFDF.Pictures.samples' depends on axioms: [propext]
+'GeneralizedFDF.Pictures.squareBreakdown' depends on axioms: [propext]
 'GeneralizedFDF.Pictures.fractions' does not depend on any axioms
 def GeneralizedFDF.Conjecture : Prop :=
 ∀ (V : Type) [inst : Fintype V] (G : GeneralizedFDF.Model V), G.Binary → G.p ≤ 5 / 9

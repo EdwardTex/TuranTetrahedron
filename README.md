@@ -51,9 +51,20 @@ That gives $(6+9)/27=5/9$. As the groups grow, the fraction for three **distinct
 
 Now allow the square on the left. Look at ACD again. This time it is **C → D → A**, so it passes both tests. All four faces qualify, giving a whole tetrahedron! We choose to remove ACD. On a larger graph we must leave at least one face out of every group of four.
 
-**What do we want to prove?** If we allow these cycles and choose any subset of the qualifying faces that avoids tetrahedra, is the fraction we keep still at most $5/9$?
+**What do we want to prove?** Allow directed squares and choose any subset of the qualifying faces. If every four points still miss a face, can we prove that the fraction kept is at most $5/9$ **in the limit as the number of points grows**?
 
-This repository studies the **weighted version**. Think of each letter as a bag of points. A larger bag is more likely to be drawn. Draw a bag three times independently. Repeated draws of a bag stand for different points inside it, with no arrows between them. Every four draws must still miss a face, even when bags repeat. With four equally likely bags in the picture, 36 of the 64 ordered draws qualify. Removing the six orders of ACD leaves 30. The fraction $30/64$ uses a different sample space from $3/4$ on four distinct letters.
+**Try the weighted version.** Think of A, B, C and D as four bags of equal size. Draw a bag three times independently. Drawing the same bag twice represents two different points with no arrow between them. Every four draws must still miss a face, even when bags repeat.
+
+There are $4^3=64$ ordered draws. Which ones pass the arrow tests, and how many survive after we remove ACD?
+
+|Draws|Before removal|After removal|
+|---|---:|---:|
+|Three different letters. Each face has six orders.|$4\times6=24$|$3\times6=18$|
+|One letter twice. For each arrow X → Y, XXY, XYX and YXX pass.|$4\times3=12$|$4\times3=12$|
+|Three copies of one letter. No arrows touch the points.|0|0|
+|**Total**|**36**|**30**|
+
+For example, AAB passes because both A points point to B. ABB fails because A sends two arrows. The picture counts **3 of 4** faces on distinct letters. The bag game counts **30 of 64** ordered draws, including repeated letters.
 
 [Lean checks for the examples](generalized-fdf/GeneralizedFDF/Illustrations.lean) · [Drawings from the same data](generalized-fdf/Render.lean) · [Cases proved so far](generalized-fdf/README.md)
 
