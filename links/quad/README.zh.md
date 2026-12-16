@@ -2,6 +2,8 @@
 
 [四字母有序表](Table.zh.md) · [排除恰好三维的证明](Geometry.zh.md) · [前一版二维判据](../plane/README.zh.md) · [复算日志](verification.log)
 
+[后续的联合翻转与五字母九类型归约](../cap/README.zh.md)
+
 ## 1　结论
 
 设 $P=\pi(K_4^{(3)})$。对 $n$ 点无四面体三图，记

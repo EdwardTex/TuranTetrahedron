@@ -1,0 +1,18 @@
+before 0 ordered tetrahedra
+after 48 ordered tetrahedra
+D [(0, 3), (0, 4), (1, 2), (2, 4), (3, 2), (3, 4), (4, 1)] states [((0, 1), (2, 0)), ((0, 2), (2, 1)), ((3, 1), (2, 1))]
+D [(0, 3), (0, 4), (1, 2), (2, 4), (3, 1), (3, 4), (4, 1)] states [((0, 1), (2, 1)), ((0, 2), (2, 0)), ((3, 2), (2, 1))]
+Counter({'large': 573, 'D': 152, 'weights': 47, 'matching': 5, 'remaining': 2})
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Cap.disjoint' does not depend on any axioms
+'Cap.cross' does not depend on any axioms
+'Cap.flat' does not depend on any axioms
+'Cap.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.weightOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.unitMerge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap.lastTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
