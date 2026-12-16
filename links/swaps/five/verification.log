@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+cases 1991 search nodes 826819 feasible 0
+4559 non-singleton cells, 660861 nodes, 0 unresolved
+'Edit.triangle' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Edit.independent' depends on axioms: [propext]
+'fiveLetterLinkTests' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+PASS
+
+real	1m38.912s
+user	7m41.525s
+sys	0m4.986s
