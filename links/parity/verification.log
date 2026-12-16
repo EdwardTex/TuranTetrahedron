@@ -1,0 +1,35 @@
+even tables Counter({12: 1476, 14: 324, 18: 12})
+Latin factorizations 2
+diagonal-filtered tables 492 compatible pairs 0
+four-row example checked
+quartet 3 1 0 0 0
+quartet 4 1 1 0 1
+quartet 5 1 4 1 -1
+quartet 6 1 12 1 1
+quartet 7 4 26 1 5
+quartet 8 6 50 2 -2
+quartet 9 2 90 2 4
+quartet 10 20 145 2 13
+quartet 11 40 224 3 -2
+quartet 12 4 336 3 10
+quartet 13 138 476 3 26
+partitions 9 2 2 2 2
+partitions 10 20 20 20 16
+partitions 11 40 40 40 40
+partitions 12 4 4 4 4
+partitions 13 138 102 58 58
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Quartet.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartet.switch' depends on axioms: [propext, Quot.sound]
+'Quartet.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartet.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartet.surplus' depends on axioms: [propext, Quot.sound]
+'Quartet.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartet.mixCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartet.atRoot' depends on axioms: [propext, Quot.sound]
+'Quartet.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartet.ordered' does not depend on any axioms
+'Quartet.slice' does not depend on any axioms
+'Quartet.twoDeletions' does not depend on any axioms
+'Collision.incompatible' depends on axioms: [propext]
+PASS
