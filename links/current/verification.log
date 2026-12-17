@@ -1,0 +1,24 @@
+Cyclic second difference zero for all 11 interior twelfths
+64 arc assignments checked
+Repeated-letter cost checked on 21 biases
+Saturation partitions (denominators up to 36): 101 nontrivial passing crude 7/2 bound: 8
+Minimum corrected spread of (7,7,3,1), histogram: [((6, 3), 1), ((7, 4), 2), ((7, 6), 2), ((8, 4), 2), ((8, 5), 2), ((8, 6), 2), ((9, 6), 2), ((10, 6), 3), ((10, 7), 17), ((11, 5), 2), ((11, 6), 2), ((11, 7), 36), ((12, 9), 4), ((13, 7), 2), ((13, 8), 15), ((13, 9), 76), ((13, 10), 45)]
+First zero if present: None
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Current.tailCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.cyclicExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.external' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.arc' does not depend on any axioms
+'Current.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.signCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.totalCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.rootCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.halfBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.equalArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.smallCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
