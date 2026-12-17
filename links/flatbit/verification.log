@@ -1,0 +1,23 @@
+PASS: six placements, extensions, rooted monomials, parity, side sums
+Earlier scalar test admits p=1/9, d=1/4; it cannot certify the result.
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'FlatBit.nullCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.gapUniversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.still' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.noDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.zeroAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.cycleValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.doubleArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.twoDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.forceSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.sign' depends on axioms: [propext, Quot.sound]
+'FlatBit.bothPositiveImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.stationarySum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.integerRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.noInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBit.singlePartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
