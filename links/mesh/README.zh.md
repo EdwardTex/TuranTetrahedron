@@ -2,6 +2,8 @@
 
 [局部移重判据](Local.zh.md) · [交替方向的障碍](Test.zh.md) · [联合翻转](../cap/README.zh.md) · [Lean 检查](Proof.lean) · [重放日志](verification.log)
 
+[后续研究将第五项判据用于五点平衡组，给出多尺度谱下界。](../pulse/README.zh.md)
+
 ## 1　问题与结论
 
 令 $P=\pi(K_4^{(3)})$。设 $H_n$ 是阶数趋于无穷的无四面体简单三图，

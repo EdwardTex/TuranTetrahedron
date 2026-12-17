@@ -2,6 +2,8 @@
 
 [有序表证明](Proof.zh.md) · [有序表归约](../twoletters/Reduction.zh.md) · [小图检验](packing.py) · [复核日志](verification.log)
 
+[五点组在附加谱衰减条件下的推广](../pulse/README.zh.md)
+
 ## 1　条件定理
 
 记 $P=\pi(K_4^{(3)})$。给定 $n$ 点无四面体简单三图，设 $p=6|H|/n^3$，$h_{ix}=d(i,x)/n$，$h_{ii}=0$。对不同点组成的组 $A=(a_1,\ldots,a_m)$ 及概率权 $w$，记
