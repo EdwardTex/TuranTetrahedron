@@ -1,0 +1,11 @@
+PASS: swaps, conditional slots, four orders and both centered degree polynomials
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'TwinFlow.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinFlow.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
