@@ -2,6 +2,8 @@
 
 [任意组长的极限传递](Transfer.zh.md) · [已有三点判据](../coupled/README.zh.md) · [联合改选与异或标签](../coupled/Proof.zh.md) · [Lean 核验](Flow.lean) · [复算日志](verification.log)
 
+[后续的端点分组](../chainlink/Directions.zh.md)与[三色缺面计价](../chainlink/README.zh.md)进一步限制了四字母表中的异或型。
+
 ## 1　结论和适用范围
 
 设 $P=\pi(K_4^{(3)})$。对无四面体三图用 $p=6|H|/n^3$，$h_{ij}=d(i,j)/n$，$h_{ii}=0$。对随机带权组 $A$ 令

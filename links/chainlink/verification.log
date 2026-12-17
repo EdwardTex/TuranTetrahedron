@@ -1,0 +1,33 @@
+direct SAT 1 allow ABC deletions False upper bound 2 UNSAT above bound
+direct SAT 1 allow ABC deletions True upper bound 2 UNSAT above bound
+direct SAT 2 allow ABC deletions False upper bound 9 UNSAT above bound
+direct SAT 2 allow ABC deletions True upper bound 9 UNSAT above bound
+direct SAT 3 allow ABC deletions False upper bound 21 UNSAT above bound
+direct SAT 3 allow ABC deletions True upper bound 21 UNSAT above bound
+direct SAT 4 allow ABC deletions False upper bound 38 UNSAT above bound
+direct SAT 4 allow ABC deletions True upper bound 38 UNSAT above bound
+classical links and all 21 block deletion patterns through m=6 OK
+'Directions.two' depends on axioms: [propext]
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'ChainLink.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.broken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.threeSkips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.imperfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.twoSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.closeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChainLink.closeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
