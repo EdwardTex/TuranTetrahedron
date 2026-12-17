@@ -2,26 +2,20 @@
 
 **Anxin Tian、Huiwen Yang**<br>
 香港科技大学（HKUST）<br>
-2026 年 12 月 16 日
+2026 年 12 月 17 日
 
 [English](README.md) · [一般密度证书](cove/README.zh.md) · [广义 FDF 的 Lean 证明](generalized-fdf/README.zh.md)
 
-<!-- bounds:start -->
-## 普通 Turán 四面体密度 · 国际公开上界排名
+## [研究导航与阶段总结](guide/README.md)
 
-2026-12-16 · 按所列论文或公开证书的数值从小到大排列，每组作者列一项。分数向上取整至 12 位小数。仅比较普通密度，未穷尽全球结果。
+**2026 年 12 月 17 日**　一般猜想仍开放。本仓库的[完整 Lean 上界](cove/formal/Finish.lean)给出 $5/9 \le \pi(K_4^{(3)}) < 0.557248268844$。尚无超界构造。
 
-|排名|上界|作者|证明与核验范围|
-|---:|---:|---|---|
-| **1** | **0.557248268844** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 4](cove/README.zh.md)** |
-| 2 | 0.557466816168 | Brian Daley | [有理数证书](https://github.com/brian-egra/turan-tetrahedron-0557467) |
-| 3 | 0.557522 | Bernard Lidický, Jan Volec | [表 2 上界列](https://arxiv.org/pdf/2610.33850#page=4) |
-| 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [定理 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
-| 5 | 0.561464687226 | Bitter Lemma | [精确阈值](https://github.com/bitterlemma/erdos-500) |
-| 6 | 0.5615 | Rahil Baber | [第 5.1 节](https://arxiv.org/pdf/1201.3587#page=14) |
-
-**另有报告值 0.55733。** Katsuki Fujisawa、Aldo Kiem、Sebastian Pokutta、Christoph Spiegel 的结果来自[表 2 和文献 30](https://arxiv.org/pdf/2610.33850#page=4)所列私人通信。未找到公开证明，单列供比较。[排名核对](comparison/README.md)
-<!-- bounds:end -->
+|从哪里开始|阅读路线|
+|---|---|
+|正面证明|[20 个上界节点](guide/Bounds.zh.md) · [精确分数与降幅](guide/Fractions.zh.md) · [其他工作的证明思路](guide/Related.zh.md)|
+|反例和实例|[218 个小图代表](guide/Examples.zh.md) · [数据与示例](guide/examples/README.md) · [构造与随机搜索](guide/HistoryModels.zh.md) · [已排除的捷径](guide/README.md#已经排除了哪些捷径)|
+|共同结构|[联合翻转与缺面补偿](guide/Flips.zh.md) · [平衡滑窗与五点移重](guide/Balance.zh.md) · [共度谱与平衡组](guide/Structure.zh.md)|
+|复算与接续|[主仓库文档及 Lean 索引](guide/Files.zh.md) · [历史专题与 Lean 重放](guide/history/README.md) · [Cove 完整证明](cove/README.zh.md)|
 
 ## 四个点，三个问题
 
@@ -157,6 +151,23 @@ $$
 |[另行优化矩阵、乘子和权重](comparison.json)，关闭三个筛选|0.5577868036301025|
 
 该障碍针对给定证明方法，无法推出超图密度下界。最后一行说明，一旦允许矩阵改变，方法之间的全局分离仍需另证。
+
+<!-- bounds:start -->
+## 普通 Turán 四面体密度 · 国际公开上界排名
+
+2026-12-16 · 按所列论文或公开证书的数值从小到大排列，每组作者列一项。分数向上取整至 12 位小数。仅比较普通密度，未穷尽全球结果。
+
+|排名|上界|作者|证明与核验范围|
+|---:|---:|---|---|
+| **1** | **0.557248268844** | **Anxin Tian, Huiwen Yang (HKUST)** | **[整数证书 · Lean 4](cove/README.zh.md)** |
+| 2 | 0.557466816168 | Brian Daley | [有理数证书](https://github.com/brian-egra/turan-tetrahedron-0557467) |
+| 3 | 0.557522 | Bernard Lidický, Jan Volec | [表 2 上界列](https://arxiv.org/pdf/2610.33850#page=4) |
+| 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [定理 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
+| 5 | 0.561464687226 | Bitter Lemma | [精确阈值](https://github.com/bitterlemma/erdos-500) |
+| 6 | 0.5615 | Rahil Baber | [第 5.1 节](https://arxiv.org/pdf/1201.3587#page=14) |
+
+**另有报告值 0.55733。** Katsuki Fujisawa、Aldo Kiem、Sebastian Pokutta、Christoph Spiegel 的结果来自[表 2 和文献 30](https://arxiv.org/pdf/2610.33850#page=4)所列私人通信。未找到公开证明，单列供比较。[排名核对](comparison/README.md)
+<!-- bounds:end -->
 
 ## 公开结果的比较
 

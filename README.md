@@ -2,26 +2,20 @@
 
 **Anxin Tian and Huiwen Yang**<br>
 The Hong Kong University of Science and Technology (HKUST)<br>
-16 December 2026
+17 December 2026
 
 [中文说明](README.zh.md) · [Ordinary density certificate](cove/README.md) · [Generalized FDF in Lean](generalized-fdf/README.md)
 
-<!-- bounds:start -->
-## Turán tetrahedron density · International comparison of public upper bounds
+## [研究导航与阶段总结 · Research guide in Chinese](guide/README.md)
 
-2026-12-16 · Smaller is stronger. One entry per team, ordinary density only. Fractions are rounded up to 12 decimals. Coverage is limited to the public sources below.
+**17 December 2026.** The conjecture remains open. The [Lean upper bound](cove/formal/Finish.lean) gives $5/9 \le \pi(K_4^{(3)}) < 0.557248268844$. We have no construction above $5/9$.
 
-|Rank|Upper bound|Authors|Proof and scope|
-|---:|---:|---|---|
-| **1** | **0.557248268844** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · Lean 4](cove/README.md)** |
-| 2 | 0.557466816168 | Brian Daley | [Rational certificate](https://github.com/brian-egra/turan-tetrahedron-0557467) |
-| 3 | 0.557522 | Bernard Lidický, Jan Volec | [Table 2, upper bound](https://arxiv.org/pdf/2610.33850#page=4) |
-| 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [Theorem 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
-| 5 | 0.561464687226 | Bitter Lemma | [Exact threshold](https://github.com/bitterlemma/erdos-500) |
-| 6 | 0.5615 | Rahil Baber | [Section 5.1](https://arxiv.org/pdf/1201.3587#page=14) |
-
-**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. [Ranking checks](comparison/README.md)
-<!-- bounds:end -->
+|Start here|Reading paths|
+|---|---|
+|Upper bounds|[20 milestones](guide/Bounds.zh.md) · [Exact fractions](guide/Fractions.zh.md) · [Related proofs](guide/Related.zh.md)|
+|Examples and counterexamples|[218 small extremizers](guide/Examples.zh.md) · [Data and examples](guide/examples/README.md) · [Construction searches](guide/HistoryModels.zh.md) · [Failed approaches](guide/README.md#已经排除了哪些捷径)|
+|Common structure|[Joint flips](guide/Flips.zh.md) · [Balanced windows and five-point moves](guide/Balance.zh.md) · [Codegree spectra](guide/Structure.zh.md)|
+|Verification|[Reports and Lean sources](guide/Files.zh.md) · [Historical modules](guide/history/README.md) · [Full Cove proof in English](cove/README.md)|
 
 ## Four points, three questions
 
@@ -155,6 +149,23 @@ Run **OMP_NUM_THREADS=16 ./affine/run.sh** and **lean affine/Affine.lean** for t
 | [Reoptimized background](comparison.json) | Change the matrices, global multiplier and weights. Set all filter multipliers to zero | 2229843611709 / 3997662901304 ≈ 0.5577868036301025 |
 
 The obstruction uses 64 extension rows whose positive integer multiplicities cancel all 90 correction columns at the stated threshold. It bounds the power of a particular family of proofs with fixed data. It gives no lower bound on the density and leaves the comparison with freely optimized matrices open.
+
+<!-- bounds:start -->
+## Turán tetrahedron density · International comparison of public upper bounds
+
+2026-12-16 · Smaller is stronger. One entry per team, ordinary density only. Fractions are rounded up to 12 decimals. Coverage is limited to the public sources below.
+
+|Rank|Upper bound|Authors|Proof and scope|
+|---:|---:|---|---|
+| **1** | **0.557248268844** | **Anxin Tian, Huiwen Yang (HKUST)** | **[Certificate · Lean 4](cove/README.md)** |
+| 2 | 0.557466816168 | Brian Daley | [Rational certificate](https://github.com/brian-egra/turan-tetrahedron-0557467) |
+| 3 | 0.557522 | Bernard Lidický, Jan Volec | [Table 2, upper bound](https://arxiv.org/pdf/2610.33850#page=4) |
+| 4 | 0.557788976679 | Gyeongwon Jeong, Seonghun Park, Seonghyuk Im, Joonkyung Lee, Hongseok Yang | [Theorem 1.1 · Lean 4](https://arxiv.org/pdf/2609.27495v2) |
+| 5 | 0.561464687226 | Bitter Lemma | [Exact threshold](https://github.com/bitterlemma/erdos-500) |
+| 6 | 0.5615 | Rahil Baber | [Section 5.1](https://arxiv.org/pdf/1201.3587#page=14) |
+
+**Also reported, 0.55733.** [Table 2 and reference 30](https://arxiv.org/pdf/2610.33850#page=4) cite a private communication by Katsuki Fujisawa, Aldo Kiem, Sebastian Pokutta and Christoph Spiegel. We list it separately because we found no public proof. [Ranking checks](comparison/README.md)
+<!-- bounds:end -->
 
 ## Context as of 14 December 2026
 

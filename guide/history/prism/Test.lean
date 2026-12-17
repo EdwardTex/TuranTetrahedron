@@ -1,0 +1,13 @@
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Algebra.BigOperators.Ring.Finset
+open Finset
+#check Finset.sum_comm
+#check Finset.sum_mul_sum
+#check Finset.sum_eq_zero_iff_of_nonneg
+#check Finset.sum_mul
+#check Finset.sum_congr
+#check Finset.mul_sum
+#check Finset.sum_product

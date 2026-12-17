@@ -1,0 +1,4 @@
+'Swivel.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Swivel.oddPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Swivel.fillTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Swivel.mixedIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]

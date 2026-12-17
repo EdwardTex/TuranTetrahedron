@@ -1,0 +1,17 @@
+import Mathlib.Data.Real.Sqrt
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Positivity
+open Finset
+#check Real.sq_sqrt
+#check Real.sqrt_nonneg
+#check Real.sqrt_le_sqrt
+#check Real.le_sqrt
+#check Real.le_sqrt_of_sq_le
+#check Real.sqrt_pos_of_pos
+#check Real.sqrt_eq_zero_of_nonpos
+#check Real.sqrt_le_left
+#check Real.sqrt_le_iff
+#check Real.sqrt_mul
+#check Finset.sum_le_sum
+#check Finset.sum_comm
